@@ -5054,5 +5054,13 @@
     "https://github.com/mdonaberger/hwh-decompiled",
     "No",
     "Preservation-focused decompilation and static recompilation of Hollywood High (1996)."
+  ],
+  [
+    "pc",
+    "tools",
+    "PipeKnight/dirt3-apple-silicon-launcher",
+    "https://github.com/PipeKnight/dirt3-apple-silicon-launcher",
+    "No",
+    "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later."
   ]
 ]

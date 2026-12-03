@@ -4422,5 +4422,12 @@
     "zh-TW": "面向保存的《好萊塢高中》（1996 教育遊戲，Theatrix Interactive）反編譯與靜態重編譯。可在現代系統原生運行。",
     "ja": "1996年の教育ゲーム『Hollywood High』（Theatrix Interactive）の保存向け逆コンパイルと静的再コンパイル。現代システムでネイティブ動作。",
     "ko": "1996년 교육 게임 《Hollywood High》(Theatrix Interactive)의 보존 중심 디컴파일 및 정적 재컴파일. 현대 시스템에서 네이티브 실행."
+  },
+  "PipeKnight/dirt3-apple-silicon-launcher": {
+    "en": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later.",
+    "zh-CN": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later.",
+    "zh-TW": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later.",
+    "ja": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later.",
+    "ko": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later."
   }
 }
