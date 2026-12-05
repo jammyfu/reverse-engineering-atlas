@@ -6,7 +6,7 @@
 
 按目标、平台和技术整理逆向项目、工具与 Agent 工作流。开始自己动手前，先看看已有成果：游戏反编译与重编译、应用重实现、Android 与 JavaScript 分析、协议、固件及配套工具。
 
-**662 条目录记录 · 656 个 GitHub 仓库 · 10 类 skill 工作流 · 5 种 README 语言**
+**663 条目录记录 · 657 个 GitHub 仓库 · 10 类 skill 工作流 · 5 种 README 语言**
 
 Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累计 Star 快照排序，不是实时趋势；原快照未记录采集时间，缺失计数排在最后。所有条目均保留。
 
@@ -827,7 +827,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 </table>
 
 <details>
-<summary>查看该分类全部项目 (+57)</summary>
+<summary>查看该分类全部项目 (+58)</summary>
 
 <table>
 <tr><th width="170">图片</th><th>项目</th><th>简介</th></tr>
@@ -888,6 +888,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><td>—</td><td><a href="https://github.com/Plastic-time/System35-rs"><b>System35-rs</b></a><br><sub>Plastic-time</sub></td><td>用 Rust 从零重写的 AliceSoft System 3.5 视觉小说引擎，可以运行原版游戏（需要自己提供游戏文件）。</td></tr>
 <tr><td>—</td><td><a href="https://github.com/ErikBergamim/ben10-vilgax-attacks-recomp"><b>ben10-vilgax-attacks-recomp</b></a><br><sub>ErikBergamim</sub></td><td>实验性地把《Ben 10：异形力量 – Vilgax 攻击》静态重编译成原生 Linux 程序（需要自己提供游戏文件）。</td></tr>
 <tr><td>—</td><td><a href="https://github.com/Linkatplug/DoubleTroubleRecomp"><b>DoubleTroubleRecomp</b></a><br><sub>Linkatplug</sub></td><td>把 1996 年的 DOS 冒险游戏《Bud Tucker in Double Trouble》静态重编译成原生 C 代码，支持 HD/4K 和模组（需要自己的游戏副本）。</td></tr>
+<tr><td>—</td><td><a href="https://github.com/PipeKnight/drig-race-driver"><b>drig-race-driver</b></a><br><sub>PipeKnight</sub></td><td>Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.</td></tr>
 </table>
 
 </details>

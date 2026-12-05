@@ -5294,5 +5294,13 @@
     "https://github.com/Linkatplug/DoubleTroubleRecomp",
     "No",
     "Static recompilation of Bud Tucker in Double Trouble (DOS 1996) to native C with HD/4K and mod support."
+  ],
+  [
+    "pc",
+    "remake",
+    "PipeKnight/drig-race-driver",
+    "https://github.com/PipeKnight/drig-race-driver",
+    "No",
+    "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files."
   ]
 ]

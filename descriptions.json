@@ -4632,5 +4632,12 @@
     "zh-TW": "把 1996 年的 DOS 冒險遊戲《Bud Tucker in Double Trouble》靜態重編譯成原生 C 程式碼，支援 HD/4K 和模組（需要自己的遊戲副本）。",
     "ja": "1996 年の DOS アドベンチャー Bud Tucker in Double Trouble をネイティブ C に静的再コンパイルしたもの。HD/4K と Mod 対応（ゲームは自分で用意）。",
     "ko": "1996년 DOS 어드벤처 Bud Tucker in Double Trouble를 네이티브 C로 정적 재컴파일한 것. HD/4K와 모드 지원 (게임은 직접 준비)."
+  },
+  "PipeKnight/drig-race-driver": {
+    "en": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "zh-CN": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "zh-TW": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "ja": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "ko": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files."
   }
 }
