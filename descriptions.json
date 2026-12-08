@@ -4996,5 +4996,12 @@
     "zh-TW": "一套給 Claude Code 用的技能包，教 AI 代理怎麼做遊戲的逐位元組匹配反編譯，讓重寫的程式碼編譯出來和原版二進位完全一致。",
     "ja": "Claude Code 用のスキルセット。AIエージェントがゲームのバイト単位一致デコンパイルを作るのを助け、再構築したコードが元のバイナリと完全に一致するように導く。",
     "ko": "Claude Code용 스킬 모음. AI 에이전트가 게임의 바이트 단위 매칭 디컴파일을 만들 수 있도록 도와, 재작성한 코드가 원본 바이너리와 정확히 일치하도록 안내한다."
+  },
+  "PipeKnight/dirt3-apple-silicon-launcher": {
+    "en": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later.",
+    "zh-CN": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later.",
+    "zh-TW": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later.",
+    "ja": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later.",
+    "ko": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later."
   }
 }

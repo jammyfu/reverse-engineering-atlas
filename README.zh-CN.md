@@ -6,7 +6,7 @@
 
 按目标、平台和技术整理逆向项目、工具与 Agent 工作流。开始自己动手前，先看看已有成果：游戏反编译与重编译、应用重实现、Android 与 JavaScript 分析、协议、固件及配套工具。
 
-**714 条目录记录 · 708 个 GitHub 仓库 · 10 类 skill 工作流 · 5 种 README 语言**
+**715 条目录记录 · 709 个 GitHub 仓库 · 10 类 skill 工作流 · 5 种 README 语言**
 
 Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累计 Star 快照排序，不是实时趋势；原快照未记录采集时间，缺失计数排在最后。所有条目均保留。
 
@@ -958,6 +958,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><td><a href="https://github.com/rodneypantonial/sims3-modernization"><img src="https://upload.wikimedia.org/wikipedia/en/6/6f/Sims3cover.jpg" width="160" alt="rodneypantonial/sims3-modernization"></a></td><td><a href="https://github.com/rodneypantonial/sims3-modernization"><b>sims3-modernization</b></a><br><sub>rodneypantonial</sub></td><td>让模拟人生 3 在新电脑上少卡顿、少崩溃</td></tr>
 <tr><td></td><td><a href="https://github.com/s-b-repo/nfsmw-2005-re"><b>nfsmw-2005-re</b></a><br><sub>s-b-repo</sub></td><td>《极品飞车：最高通缉》（2005 PC版）的逆向工程笔记和工具。记录闭源游戏内部如何运作，破解属性哈希，并包含示例模组。不包含游戏文件。</td></tr>
 <tr><td><a href="https://github.com/N0zoM1z0/touhou-reconstruction-factory"><img src="https://opengraph.githubassets.com/1/N0zoM1z0/touhou-reconstruction-factory" width="160" alt="N0zoM1z0/touhou-reconstruction-factory"></a></td><td><a href="https://github.com/N0zoM1z0/touhou-reconstruction-factory"><b>touhou-reconstruction-factory</b></a><br><sub>N0zoM1z0</sub></td><td>东方系列重建背后的智能体流水线</td></tr>
+<tr><td><a href="https://github.com/PipeKnight/dirt3-apple-silicon-launcher"><img src="images/badged/icons/macos.webp" alt="PipeKnight/dirt3-apple-silicon-launcher (macOS)"></a></td><td><a href="https://github.com/PipeKnight/dirt3-apple-silicon-launcher"><b>dirt3-apple-silicon-launcher</b></a><br><sub>PipeKnight</sub></td><td>macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later.</td></tr>
 </table>
 
 <a id="atlas-app"></a>

@@ -6,7 +6,7 @@
 
 A curated map of reverse-engineering projects, tools and agent workflows. Find existing work before starting your own: game decompilations and recompilations, application reimplementations, Android and JavaScript analysis, protocols, firmware and supporting tools.
 
-**714 catalog entries · 708 GitHub repositories · 10 skill workflows · 5 README languages**
+**715 catalog entries · 709 GitHub repositories · 10 skill workflows · 5 README languages**
 
 Switch 2 is an editorial priority, not a measured popularity claim. Within each section, projects use the existing cumulative Star snapshot, not live trending data. The snapshot has no capture timestamp; missing counts sort last. All entries remain available below.
 
@@ -958,6 +958,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/rodneypantonial/sims3-modernization"><img src="https://upload.wikimedia.org/wikipedia/en/6/6f/Sims3cover.jpg" width="160" alt="rodneypantonial/sims3-modernization"></a></td><td><a href="https://github.com/rodneypantonial/sims3-modernization"><b>sims3-modernization</b></a><br><sub>rodneypantonial</sub></td><td>Make The Sims 3 stutter and crash less on modern PCs</td></tr>
 <tr><td></td><td><a href="https://github.com/s-b-repo/nfsmw-2005-re"><b>nfsmw-2005-re</b></a><br><sub>s-b-repo</sub></td><td>Reverse engineering notes and tools for Need for Speed: Most Wanted (2005 PC). Documents how the closed-source game works inside, cracks attribute hashes, and includes sample mods. No game files included.</td></tr>
 <tr><td><a href="https://github.com/N0zoM1z0/touhou-reconstruction-factory"><img src="https://opengraph.githubassets.com/1/N0zoM1z0/touhou-reconstruction-factory" width="160" alt="N0zoM1z0/touhou-reconstruction-factory"></a></td><td><a href="https://github.com/N0zoM1z0/touhou-reconstruction-factory"><b>touhou-reconstruction-factory</b></a><br><sub>N0zoM1z0</sub></td><td>The agent pipeline behind the Touhou reconstructions</td></tr>
+<tr><td><a href="https://github.com/PipeKnight/dirt3-apple-silicon-launcher"><img src="images/badged/icons/macos.webp" alt="PipeKnight/dirt3-apple-silicon-launcher (macOS)"></a></td><td><a href="https://github.com/PipeKnight/dirt3-apple-silicon-launcher"><b>dirt3-apple-silicon-launcher</b></a><br><sub>PipeKnight</sub></td><td>macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later.</td></tr>
 </table>
 
 <a id="atlas-app"></a>
