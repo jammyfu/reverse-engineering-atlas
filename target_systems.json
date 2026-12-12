@@ -5065,6 +5065,17 @@
       "kind": "research",
       "source": "catalog",
       "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "PipeKnight/drig-race-driver": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
     }
   }
 }

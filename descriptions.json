@@ -5360,5 +5360,12 @@
     "zh-TW": "從零乾淨重寫了一個類似著名十六進位編輯器HxD的開源Rust版本，支援超大檔案、現代介面、資料檢查、尋找取代和校驗和。",
     "ja": "人気のHxDヘックスエディタのクリーンルームRust版。超大容量ファイル対応、モダンなUI、データインスペクタ、検索・置換、チェックサム機能付き。",
     "ko": "인기 있는 HxD 헥스 에디터의 클린룸 Rust 버전. 초대형 파일 지원, 현대적인 인터페이스, 데이터 검사, 찾기/바꾸기, 체크섬 기능 포함."
+  },
+  "PipeKnight/drig-race-driver": {
+    "en": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "zh-CN": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "zh-TW": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "ja": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "ko": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files."
   }
 }
