@@ -6126,5 +6126,53 @@
     "https://github.com/azlan/hhd",
     "No",
     "Clean-room Rust clone of the HxD hex editor workflow with piece-table core for multi-GB files and egui frontend."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "klNuno/pk-decomp",
+    "https://github.com/klNuno/pk-decomp",
+    "No",
+    "Matching decompilation of Disney's PK: Out of the Shadows (PS2, 2002 European release), rebuilding the retail executable byte-for-byte from C and C++."
+  ],
+  [
+    "pc",
+    "remake",
+    "DarkArshyn/reJade",
+    "https://github.com/DarkArshyn/reJade",
+    "No",
+    "Open-source from-scratch reimplementation of Ubisoft's Jade Engine in Rust and Vulkan, aimed at preserving Prince of Persia: The Sands of Time and other Jade Engine games."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "PopeyeP1ay/Dead-Island-Riptide-Recompiled",
+    "https://github.com/PopeyeP1ay/Dead-Island-Riptide-Recompiled",
+    "No",
+    "Static recompilation of Dead Island: Riptide (Xbox 360, 2013) to native Windows x64 with Vulkan graphics; opening level playable without Wine or Steam."
+  ],
+  [
+    "pc",
+    "recomp",
+    "xeij/strongholdcrusader-recomp",
+    "https://github.com/xeij/strongholdcrusader-recomp",
+    "No",
+    "Static recompilation of Stronghold Crusader HD (Windows, 2002) to native Apple silicon Macs: x86 machine code lifted to C++ then compiled to arm64, with DirectDraw mapped to Metal."
+  ],
+  [
+    "firmware",
+    "decomp",
+    "maci0/ad5m-decomp",
+    "https://github.com/maci0/ad5m-decomp",
+    "No",
+    "Byte-identical from-scratch reconstruction of the stock firmware and OS for FlashForge Adventurer 5M / 5M Pro 3D printers (Allwinner T113-S3)."
+  ],
+  [
+    "tooling",
+    "",
+    "mweinbach/apple-silicon-port-factory",
+    "https://github.com/mweinbach/apple-silicon-port-factory",
+    "No",
+    "Experimental clean-room runtime and toolkit for porting Windows x86-64 games you already own to Apple Silicon, with native Metal graphics and ARM64 execution."
   ]
 ]

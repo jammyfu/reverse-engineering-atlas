@@ -5360,5 +5360,47 @@
     "zh-TW": "從零乾淨重寫了一個類似著名十六進位編輯器HxD的開源Rust版本，支援超大檔案、現代介面、資料檢查、尋找取代和校驗和。",
     "ja": "人気のHxDヘックスエディタのクリーンルームRust版。超大容量ファイル対応、モダンなUI、データインスペクタ、検索・置換、チェックサム機能付き。",
     "ko": "인기 있는 HxD 헥스 에디터의 클린룸 Rust 버전. 초대형 파일 지원, 현대적인 인터페이스, 데이터 검사, 찾기/바꾸기, 체크섬 기능 포함."
+  },
+  "klNuno/pk-decomp": {
+    "en": "Matching decompilation that rebuilds Disney's PK: Out of the Shadows (PS2, 2002) byte-for-byte from C and C++.",
+    "zh-CN": "把迪士尼的《PK：暗影之外》（PS2，2002）逐字节还原成可编译的 C 和 C++ 源码的匹配反编译项目。",
+    "zh-TW": "把迪士尼的《PK：暗影之外》（PS2，2002）逐位元組還原成可編譯的 C 和 C++ 原始碼的匹配反編譯專案。",
+    "ja": "ディズニーの『PK: Out of the Shadows』（PS2、2002年）をバイト単位で一致するC/C++に戻すマッチングデコンパイル。",
+    "ko": "디즈니의 PK: Out of the Shadows (PS2, 2002)를 바이트 단위로 일치하는 C/C++로 재구성하는 매칭 디컴파일."
+  },
+  "DarkArshyn/reJade": {
+    "en": "From-scratch open-source reimplementation of Ubisoft's Jade Engine so classic games like Prince of Persia: The Sands of Time can run on modern systems without the original closed-source runtime.",
+    "zh-CN": "从零重写育碧 Jade 引擎的开源实现，让《波斯王子：时之砂》等经典游戏能在现代系统上运行，不再依赖原来的闭源引擎。",
+    "zh-TW": "從零重寫育碧 Jade 引擎的開源實作，讓《波斯王子：時之砂》等經典遊戲能在現代系統上執行，不再依賴原來的閉源引擎。",
+    "ja": "ユービーアイのJadeエンジンをゼロからオープンソースで再実装し、プリンス・オブ・ペルシャ 砂の時などのクラシックゲームを現代のシステムで動かせるようにする。",
+    "ko": "유비소프트의 Jade 엔진을 처음부터 오픈소스로 재구현하여 프린스 오브 페르시아: 시간의 모래 같은 클래식 게임을 현대 시스템에서 원본 폐쇄형 런타임 없이 실행할 수 있게 함."
+  },
+  "PopeyeP1ay/Dead-Island-Riptide-Recompiled": {
+    "en": "Static recompilation that turns the Xbox 360 version of Dead Island: Riptide (2013) into a native Windows program with Vulkan graphics, so you can play the closed-source console game on PC without emulators.",
+    "zh-CN": "把 Xbox 360 版《死亡岛：激流》（2013）通过静态重编译转成原生 Windows 程序（Vulkan 渲染），无需模拟器就能玩这款闭源主机游戏。",
+    "zh-TW": "把 Xbox 360 版《死亡島：激流》（2013）透過靜態重編譯轉成原生 Windows 程式（Vulkan 渲染），無需模擬器就能玩這款閉源主機遊戲。",
+    "ja": "Xbox 360版『デッドアイランド：リプタイド』（2013）を静的再コンパイルでネイティブWindowsプログラム（Vulkan）に変換し、エミュレータなしでクローズドソースのコンソールゲームをPCで遊べるようにする。",
+    "ko": "Xbox 360 버전 데드 아일랜드: 립타이드(2013)를 정적 재컴파일로 네이티브 Windows 프로그램(Vulkan 그래픽)으로 변환하여 에뮬레이터 없이 폐쇄형 콘솔 게임을 PC에서 플레이."
+  },
+  "xeij/strongholdcrusader-recomp": {
+    "en": "Static recompilation that ports the Windows strategy game Stronghold Crusader HD (2002) to native Apple silicon Macs by lifting x86 code to C++ then arm64, mapping old DirectDraw to Metal.",
+    "zh-CN": "通过静态重编译把 Windows 策略游戏《要塞十字军东征 HD》（2002）移植到苹果芯片 Mac：把 x86 代码提升成 C++ 再编译成 arm64，并用 Metal 替代老的 DirectDraw。",
+    "zh-TW": "透過靜態重編譯把 Windows 策略遊戲《要塞十字軍東征 HD》（2002）移植到蘋果晶片 Mac：把 x86 程式碼提升成 C++ 再編譯成 arm64，並用 Metal 替代老的 DirectDraw。",
+    "ja": "Windows戦略ゲーム『Stronghold Crusader HD』（2002）を静的再コンパイルでAppleシリコンMacに移植：x86コードをC++に持ち上げてarm64にコンパイルし、古いDirectDrawをMetalに対応。",
+    "ko": "Windows 전략 게임 Stronghold Crusader HD(2002)를 정적 재컴파일로 Apple Silicon Mac에 포팅: x86 코드를 C++로 올린 후 arm64로 컴파일하고 오래된 DirectDraw를 Metal로 매핑."
+  },
+  "maci0/ad5m-decomp": {
+    "en": "Byte-identical from-scratch reconstruction of the closed-source stock firmware and operating system for FlashForge Adventurer 5M / 5M Pro 3D printers.",
+    "zh-CN": "从零重写并实现字节级完全一致的 FlashForge Adventurer 5M / 5M Pro 3D 打印机原版闭源固件和操作系统重建。",
+    "zh-TW": "從零重寫並實現位元組級完全一致的 FlashForge Adventurer 5M / 5M Pro 3D 印表機原版閉源韌體和作業系統重建。",
+    "ja": "FlashForge Adventurer 5M / 5M Pro 3Dプリンターのクローズドソース純正ファームウェアとOSをバイト単位で一致するようゼロから再構築。",
+    "ko": "FlashForge Adventurer 5M / 5M Pro 3D 프린터의 폐쇄형 스톡 펌웨어와 OS를 바이트 단위로 완전히 일치하도록 처음부터 재구성."
+  },
+  "mweinbach/apple-silicon-port-factory": {
+    "en": "Experimental clean-room toolkit that helps port Windows x86-64 games you already own to Apple Silicon Macs with native Metal graphics and ARM64 runtime, without using the original closed-source code.",
+    "zh-CN": "实验性的干净室工具包，帮助把你已拥有的 Windows x86-64 游戏移植到苹果芯片 Mac，使用原生 Metal 图形和 ARM64 运行时，不依赖原闭源代码。",
+    "zh-TW": "實驗性的乾淨室工具包，幫助把你已擁有的 Windows x86-64 遊戲移植到蘋果晶片 Mac，使用原生 Metal 圖形和 ARM64 執行時，不依賴原閉源程式碼。",
+    "ja": "実験的なクリーンルームツールキット。すでに所有しているWindows x86-64ゲームをAppleシリコンMacに、ネイティブMetalグラフィックスとARM64ランタイムで移植するためのもの（元のクローズドソースコードは使用しない）。",
+    "ko": "실험적인 클린룸 툴킷. 이미 소유한 Windows x86-64 게임을 Apple Silicon Mac으로 네이티브 Metal 그래픽과 ARM64 런타임으로 포팅하는 데 도움 (원본 폐쇄형 코드 사용 안 함)."
   }
 }
