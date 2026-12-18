@@ -5927,5 +5927,12 @@
     "zh-TW": "戴爾 Vostro 1550 閉源 Alps 觸控板的開源 Windows 驅動，用 REA 從廠商驅動逆向而來，已在真機測試。",
     "ja": "クローズドソースの Dell Vostro 1550 Alps タッチパッド用オープンソース Windows ドライバー。REA でベンダードライバーから逆解析し、実機でテスト済み。",
     "ko": "클로즈드 소스인 Dell Vostro 1550 Alps 터치패드용 오픈소스 Windows 드라이버. REA로 벤더 드라이버에서 역공학했으며 실제 하드웨어에서 테스트됨."
+  },
+  "PipeKnight/dirt3-apple-silicon-launcher": {
+    "en": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later.",
+    "zh-CN": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later.",
+    "zh-TW": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later.",
+    "ja": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later.",
+    "ko": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later."
   }
 }

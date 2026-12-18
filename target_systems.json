@@ -5065,6 +5065,14 @@
       "kind": "research",
       "source": "catalog",
       "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "PipeKnight/dirt3-apple-silicon-launcher": {
+      "systems": [
+        "macos"
+      ],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Catalog text names the tool's own runtime, not an analysis subject."
     }
   }
 }
