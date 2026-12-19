@@ -6,7 +6,7 @@
 
 依目標、平台與技術整理逆向專案、工具及 Agent 工作流程。開始實作前先查看既有成果：遊戲反編譯與重編譯、應用程式重新實作、Android 與 JavaScript 分析、協定、韌體及配套工具。
 
-**872 筆目錄記錄 · 866 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
+**873 筆目錄記錄 · 867 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
 
 Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內沿用累計 Star 快照排序，並非即時趨勢；原快照未記錄擷取時間，缺少數據者排在最後。所有項目皆保留。
 
@@ -975,7 +975,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+71)</summary>
+<summary>查看此分類的所有專案 (+72)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
@@ -1050,6 +1050,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td></td><td><a href="https://github.com/maluramichael/re-freelancer"><b>re-freelancer</b></a><br><sub>maluramichael</sub></td><td>從零重寫的引擎，讓你用自己的《自由空間》（Freelancer，2003）遊戲檔在現代 Windows 上玩這款太空模擬遊戲。</td></tr>
 <tr><td></td><td><a href="https://github.com/roxas458/XRay-Rust"><b>XRay-Rust</b></a><br><sub>roxas458</sub></td><td>用 Rust 從零重寫《潛行者》（S.T.A.L.K.E.R.）三部曲使用的 X-Ray 引擎，目標是在現代平台上執行這些遊戲。</td></tr>
 <tr><td><a href="https://github.com/loremipsum1077/NSD3Recomp"><img src="https://opengraph.githubassets.com/1/loremipsum1077/NSD3Recomp" width="160" alt="loremipsum1077/NSD3Recomp"></a></td><td><a href="https://github.com/loremipsum1077/NSD3Recomp"><b>NSD3Recomp</b></a><br><sub>loremipsum1077</sub></td><td>從反編譯出的原始碼重新建構閉源的《暗黑破壞神III：永恆之戰收藏版》（暴雪的動作角色扮演遊戲），支援現代平台。</td></tr>
+<tr><td><a href="https://github.com/PipeKnight/drig-race-driver"><img src="images/badged/icons/windows-linux-macos-android.webp" alt="PipeKnight/drig-race-driver (Windows, Linux, macOS, Android)"></a></td><td><a href="https://github.com/PipeKnight/drig-race-driver"><b>drig-race-driver</b></a><br><sub>PipeKnight</sub></td><td>Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.</td></tr>
 </table>
 
 </details>

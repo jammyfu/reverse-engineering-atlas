@@ -6,7 +6,7 @@
 
 역공학 프로젝트, 도구와 에이전트 작업 흐름을 대상·플랫폼·기술별로 모은 목록입니다. 게임 디컴파일과 리컴파일, 앱 재구현, Android·JavaScript 분석, 프로토콜과 펌웨어 분야에서 기존 작업을 먼저 찾아보세요.
 
-**목록 872개 · GitHub 저장소 866개 · skill 작업 흐름 10종 · README 5개 언어**
+**목록 873개 · GitHub 저장소 867개 · skill 작업 흐름 10종 · README 5개 언어**
 
 Switch 2는 편집상 우선순위이며 실측 인기 순위가 아닙니다. 분류 내에서는 기존 누적 Star 스냅샷을 사용하며 실시간 추세가 아닙니다. 수집 시각은 기록되지 않았으며 수치가 없는 항목은 마지막에 표시합니다. 모든 항목은 유지됩니다.
 
@@ -975,7 +975,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+71)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+72)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
@@ -1050,6 +1050,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td></td><td><a href="https://github.com/maluramichael/re-freelancer"><b>re-freelancer</b></a><br><sub>maluramichael</sub></td><td>2003년 우주 시뮬 『Freelancer』를 자신의 게임 파일로 현대 Windows에서 돌릴 수 있게 처음부터 다시 만든 엔진.</td></tr>
 <tr><td></td><td><a href="https://github.com/roxas458/XRay-Rust"><b>XRay-Rust</b></a><br><sub>roxas458</sub></td><td>『S.T.A.L.K.E.R.』 3부작을 구동하는 X-Ray 엔진을 Rust로 처음부터 다시 만든 프로젝트. 현대 플랫폼에서 돌리는 게 목표.</td></tr>
 <tr><td><a href="https://github.com/loremipsum1077/NSD3Recomp"><img src="https://opengraph.githubassets.com/1/loremipsum1077/NSD3Recomp" width="160" alt="loremipsum1077/NSD3Recomp"></a></td><td><a href="https://github.com/loremipsum1077/NSD3Recomp"><b>NSD3Recomp</b></a><br><sub>loremipsum1077</sub></td><td>디컴파일된 소스 코드에서 클로즈드 소스인 《디아블로 III: 이터널 컬렉션》(블리자드 ARPG)을 네이티브로 재구축한 프로젝트입니다.</td></tr>
+<tr><td><a href="https://github.com/PipeKnight/drig-race-driver"><img src="images/badged/icons/windows-linux-macos-android.webp" alt="PipeKnight/drig-race-driver (Windows, Linux, macOS, Android)"></a></td><td><a href="https://github.com/PipeKnight/drig-race-driver"><b>drig-race-driver</b></a><br><sub>PipeKnight</sub></td><td>Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.</td></tr>
 </table>
 
 </details>

@@ -6102,5 +6102,12 @@
     "zh-TW": "原生 Android 遊戲重編譯、原始碼移植和已驗證模擬器的目錄與啟動器。收錄數百個把閉源主機/PC 遊戲重編譯為可在 Android 上原生運行的專案。",
     "ja": "ネイティブ Android 向けゲームリコンパイル、ソースポート、検証済みエミュレータのカタログ兼ランチャー。クローズドソースのコンソール/PCゲームを Android でネイティブに動かす数百のプロジェクトを索引化。",
     "ko": "네이티브 안드로이드 게임 리컴파일, 소스 포트, 검증된 에뮬레이터를 위한 카탈로그 및 런처. 클로즈드 소스 콘솔/PC 게임을 안드로이드에서 네이티브로 실행하도록 재구축한 수백 개 프로젝트를 색인합니다."
+  },
+  "PipeKnight/drig-race-driver": {
+    "en": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "zh-CN": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "zh-TW": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "ja": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "ko": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files."
   }
 }
