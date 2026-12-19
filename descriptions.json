@@ -6102,5 +6102,47 @@
     "zh-TW": "原生 Android 遊戲重編譯、原始碼移植和已驗證模擬器的目錄與啟動器。收錄數百個把閉源主機/PC 遊戲重編譯為可在 Android 上原生運行的專案。",
     "ja": "ネイティブ Android 向けゲームリコンパイル、ソースポート、検証済みエミュレータのカタログ兼ランチャー。クローズドソースのコンソール/PCゲームを Android でネイティブに動かす数百のプロジェクトを索引化。",
     "ko": "네이티브 안드로이드 게임 리컴파일, 소스 포트, 검증된 에뮬레이터를 위한 카탈로그 및 런처. 클로즈드 소스 콘솔/PC 게임을 안드로이드에서 네이티브로 실행하도록 재구축한 수백 개 프로젝트를 색인합니다."
+  },
+  "KurigohantoKamehameha/ccc-decomp": {
+    "en": "Byte-for-byte matching decompilation of the PSP game Fate/Extra CCC into C/C++ that rebuilds the original EBOOT exactly.",
+    "zh-CN": "把 PSP 游戏《Fate/Extra CCC》的闭源代码逐字节还原成能重新编译出一模一样可执行文件的 C/C++。",
+    "zh-TW": "把 PSP 遊戲《Fate/Extra CCC》的閉源程式逐位元組還原成能重新編譯出一模一樣執行檔的 C/C++。",
+    "ja": "PSP ゲーム『フェイト/エクストラ CCC』の非公開ソースを、元の EBOOT とバイト単位で一致する C/C++ に復元。",
+    "ko": "PSP 게임 Fate/Extra CCC의 비공개 소스를 원본 EBOOT와 바이트 단위로 같은 C/C++로 복원."
+  },
+  "golem-and-kiln/N64-007-the-world-is-not-enough": {
+    "en": "Matching decompilation and native PC port of the N64 game 007: The World Is Not Enough, built from your own dump.",
+    "zh-CN": "把 N64 游戏《007：末日危机》的闭源代码反编译成可匹配的 C，并做成能在电脑上原生运行的移植版。",
+    "zh-TW": "把 N64 遊戲《007：末日危機》的閉源程式反編譯成可匹配的 C，並做成能在電腦上原生執行的移植版。",
+    "ja": "N64 ゲーム『007 ワールド・イズ・ノット・イナフ』の非公開ソースを一致する C に復元し、PC でネイティブに動く移植版を作成。",
+    "ko": "N64 게임 007: The World Is Not Enough의 비공개 소스를 매칭 가능한 C로 복원하고 PC에서 네이티브로 실행되는 포트를 만듦."
+  },
+  "nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo": {
+    "en": "Native Windows version of the Xbox game Crimson Skies: High Road to Revenge, made by statically recompiling its machine code ahead of time.",
+    "zh-CN": "把 Xbox 游戏《赤色空战：复仇之路》的机器码提前静态重编译，做成能在 Windows 上原生运行的版本。",
+    "zh-TW": "把 Xbox 遊戲《赤色空戰：復仇之路》的機器碼提前靜態重編譯，做成能在 Windows 上原生執行的版本。",
+    "ja": "Xbox ゲーム『クリムゾン・スカイズ：ハイロード・トゥ・リベンジ』の機械語を静的に再コンパイルして、Windows でネイティブに動く版を作成。",
+    "ko": "Xbox 게임 Crimson Skies: High Road to Revenge의 기계어를 정적으로 재컴파일하여 Windows에서 네이티브로 실행되는 버전을 만듦."
+  },
+  "anyalink99/OpenCossacks3": {
+    "en": "Fully matching decompilation and modern 64-bit open-source engine rewrite of the PC strategy game Cossacks 3.",
+    "zh-CN": "把电脑策略游戏《哥萨克 3》的闭源可执行文件完全逐字节还原，并重写成现代的 64 位开源引擎。",
+    "zh-TW": "把電腦策略遊戲《哥薩克 3》的閉源可執行檔完全逐位元組還原，並重寫成現代的 64 位元開源引擎。",
+    "ja": "PC ストラテジーゲーム『Cossacks 3』の非公開実行ファイルを完全にバイト一致で復元し、現代の 64 ビットオープンソースエンジンに書き直し。",
+    "ko": "PC 전략 게임 Cossacks 3의 비공개 실행 파일을 완전히 바이트 단위로 복원하고 현대적인 64비트 오픈소스 엔진으로 재작성."
+  },
+  "MetalSJ13/RecompStation": {
+    "en": "A simple launcher that gathers many native recompilation projects of old console games into one controller-friendly library.",
+    "zh-CN": "把各种老主机游戏的静态重编译项目收集到一个可以用手柄操作的统一启动器里。",
+    "zh-TW": "把各種老主機遊戲的靜態重編譯專案收集到一個可以用手把操作的統一啟動器裡。",
+    "ja": "古いコンソールゲームの静的再コンパイルプロジェクトを、コントローラーで操作できる一つのライブラリーにまとめるランチャー。",
+    "ko": "오래된 콘솔 게임의 정적 재컴파일 프로젝트를 컨트롤러로 조작할 수 있는 하나의 라이브러리에 모으는 런처."
+  },
+  "albertoha94/Rust.Recomp.RE4": {
+    "en": "Native PC port of the iOS version of Resident Evil 4, created by statically recompiling its ARM code into a modern program.",
+    "zh-CN": "把 iOS 版《生化危机 4》的 ARM 机器码静态重编译，做成能在电脑上原生运行的版本。",
+    "zh-TW": "把 iOS 版《惡靈古堡 4》的 ARM 機器碼靜態重編譯，做成能在電腦上原生執行的版本。",
+    "ja": "iOS 版『バイオハザード4』の ARM 機械語を静的に再コンパイルして、PC でネイティブに動く版を作成。",
+    "ko": "iOS 버전 Resident Evil 4의 ARM 기계어를 정적으로 재컴파일하여 PC에서 네이티브로 실행되는 버전을 만듦."
   }
 }

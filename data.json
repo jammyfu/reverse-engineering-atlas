@@ -6974,5 +6974,53 @@
     "https://github.com/MooPuu/droid-recomp",
     "No",
     "Catalog and launcher for native Android game recompilations, source ports and emulators."
+  ],
+  [
+    "psp",
+    "decomp",
+    "KurigohantoKamehameha/ccc-decomp",
+    "https://github.com/KurigohantoKamehameha/ccc-decomp",
+    "No",
+    "Matching decompilation of Fate/Extra CCC (PSP) to byte-identical C/C++; AI-assisted with Claude, bring your own dump."
+  ],
+  [
+    "n64",
+    "decomp",
+    "golem-and-kiln/N64-007-the-world-is-not-enough",
+    "https://github.com/golem-and-kiln/N64-007-the-world-is-not-enough",
+    "No",
+    "Kiln matching decompilation and Golem PC port of 007: The World Is Not Enough (N64). Clean-room, bring your own dump."
+  ],
+  [
+    "xbox",
+    "remake",
+    "nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo",
+    "https://github.com/nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo",
+    "No",
+    "Native Windows port of Crimson Skies: High Road to Revenge (Xbox) via static recompilation with Xbox XBE Recomp. AI-assisted, bring your own disc."
+  ],
+  [
+    "pc",
+    "decomp",
+    "anyalink99/OpenCossacks3",
+    "https://github.com/anyalink99/OpenCossacks3",
+    "No",
+    "100% byte-exact decompilation and native 64-bit Object Pascal engine port of Cossacks 3. Uses your Steam/GOG assets."
+  ],
+  [
+    "tooling",
+    "",
+    "MetalSJ13/RecompStation",
+    "https://github.com/MetalSJ13/RecompStation",
+    "No",
+    "Controller-first launcher and library manager for native recompilation projects of classic console games. Bring your own dumps."
+  ],
+  [
+    "pc",
+    "remake",
+    "albertoha94/Rust.Recomp.RE4",
+    "https://github.com/albertoha94/Rust.Recomp.RE4",
+    "No",
+    "Native PC port of Resident Evil 4 (iOS) via static recompilation of the ARM binary. Bring your own IPA."
   ]
 ]
