@@ -6,7 +6,7 @@
 
 逆解析プロジェクト、ツール、エージェントのワークフローを対象・プラットフォーム・技術別に整理したカタログです。ゲームの逆コンパイルと再コンパイル、アプリの再実装、Android・JavaScript 解析、プロトコル、ファームウェアの既存成果を探せます。
 
-**878 件の項目 · 872 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
+**881 件の項目 · 875 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
 
 Switch 2 は編集上の優先項目であり、人気の実測順位ではありません。各分類は既存の累計 Star スナップショット順で、リアルタイムのトレンドではありません。取得日時は未記録、件数不明の項目は末尾です。全項目を保持しています。
 
@@ -875,7 +875,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 </table>
 
 <details>
-<summary>このカテゴリをすべて表示 (+72)</summary>
+<summary>このカテゴリをすべて表示 (+73)</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
@@ -903,6 +903,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td><a href="https://github.com/cheviman/segasonic-decomp"><img src="https://raw.githubusercontent.com/cheviman/segasonic-decomp/main/docs/screenshots/title.png" width="160" alt="SegaSonic The Hedgehog decomp"></a></td><td><a href="https://github.com/cheviman/segasonic-decomp"><b>SegaSonic The Hedgehog decomp</b></a></td><td>1993 年のセガ System 32 アーケードゲーム『セガソニック・ザ・ヘッジホッグ』をゼロから可読な C にデコンパイルし、エミュレータなしのネイティブポートも用意（ROM は自分で用意）。</td></tr>
 <tr><td><a href="https://github.com/0xd34db8/LF2-decomp"><img src="https://raw.githubusercontent.com/0xd34db8/LF2-decomp/main/assets/hero.png" width="160" alt="0xd34db8/LF2-decomp"></a></td><td><a href="https://github.com/0xd34db8/LF2-decomp"><b>LF2-decomp</b></a><br><sub>0xd34db8</sub></td><td>クローズドソースの『Little Fighter 2』を現代の C++20 ソースに完全に逆コンパイルしたもの。元の x86 機械語とバイト単位で一致する。</td></tr>
 <tr><td><a href="https://github.com/N0zoM1z0/th105"><img src="https://raw.githubusercontent.com/N0zoM1z0/th105/main/resources/title-screen.jpg" width="160" alt="N0zoM1z0/th105"></a></td><td><a href="https://github.com/N0zoM1z0/th105"><b>th105</b></a><br><sub>N0zoM1z0</sub></td><td>東方緋想天をソースコードとして再構築</td></tr>
+<tr><td></td><td><a href="https://github.com/NightSightProductions/DOOM-The-Dark-Ages-Recomp"><b>DOOM-The-Dark-Ages-Recomp</b></a><br><sub>NightSightProductions</sub></td><td>新しいクローズドソースの『DOOM: The Dark Ages』（2025年Windows版）を、自分のSteam版を使ってAppleシリコンMacでMetalグラフィックスによりネイティブ動作させるもの。</td></tr>
 <tr><td></td><td><a href="https://github.com/CanuckAussieKev/thug2-decomp"><b>thug2-decomp</b></a></td><td>Tony Hawk&#x27;s Underground 2（PC）を読みやすいC++で再実装し、自分のゲームデータでビルド・プレイできるようにしたプロジェクト。現代的なグラフィックスも。</td></tr>
 <tr><td><a href="https://github.com/kazuyette/senjin-recomped"><img src="images/badged/icons/windows-linux.webp" alt="kazuyette/senjin-recomped (Windows, Linux)"></a></td><td><a href="https://github.com/kazuyette/senjin-recomped"><b>senjin-recomped</b></a><br><sub>kazuyette</sub></td><td>クローズドソースのアーケードゲーム『戦刃』/Senjin Aleste（APM3）を静的再コンパイルして Linux x86-64 ネイティブバイナリにしたもの。Windows 用の置換 DLL も付属。</td></tr>
 <tr><td><a href="https://github.com/MarquitoK/TTTRecomp"><img src="images/badged/MarquitoK-TTTRecomp.webp" alt="MarquitoK/TTTRecomp (Windows)" width="160"></a></td><td><a href="https://github.com/MarquitoK/TTTRecomp"><b>TTTRecomp</b></a><br><sub>MarquitoK</sub></td><td>クローズドソースのDragon Ball Z: Tenkaichi Tag Team（PSP）の無料オープンソースネイティブWindows静的再コンパイル。自分のISOが必要。ゲームデータなし。</td></tr>

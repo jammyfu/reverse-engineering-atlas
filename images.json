@@ -3064,5 +3064,26 @@
     "readme",
     "https://github.com/user-attachments/assets/1738ccc5-4349-4f33-9f30-97c9d2e30c14",
     "Title screen screenshot from the project README"
+  ],
+  "PotatoRecomp/HCTP-PS2Recomp": [
+    [
+      "og",
+      "images/hctp-ps2recomp-og.png",
+      "GitHub OpenGraph image for PotatoRecomp/HCTP-PS2Recomp"
+    ]
+  ],
+  "NightSightProductions/DOOM-The-Dark-Ages-Recomp": [
+    [
+      "og",
+      "images/doom-dark-ages-recomp-og.png",
+      "GitHub OpenGraph image for NightSightProductions/DOOM-The-Dark-Ages-Recomp"
+    ]
+  ],
+  "BigDaddyJRich/hctp-recomp": [
+    [
+      "og",
+      "images/hctp-recomp-og.png",
+      "GitHub OpenGraph image for BigDaddyJRich/hctp-recomp"
+    ]
   ]
 }

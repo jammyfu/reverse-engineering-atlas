@@ -6,7 +6,7 @@
 
 A curated map of reverse-engineering projects, tools and agent workflows. Find existing work before starting your own: game decompilations and recompilations, application reimplementations, Android and JavaScript analysis, protocols, firmware and supporting tools.
 
-**878 catalog entries · 872 GitHub repositories · 10 skill workflows · 5 README languages**
+**881 catalog entries · 875 GitHub repositories · 10 skill workflows · 5 README languages**
 
 Switch 2 is an editorial priority, not a measured popularity claim. Within each section, projects use the existing cumulative Star snapshot, not live trending data. The snapshot has no capture timestamp; missing counts sort last. All entries remain available below.
 
@@ -875,7 +875,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+72)</summary>
+<summary>Browse the complete category (+73)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
@@ -903,6 +903,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/cheviman/segasonic-decomp"><img src="https://raw.githubusercontent.com/cheviman/segasonic-decomp/main/docs/screenshots/title.png" width="160" alt="SegaSonic The Hedgehog decomp"></a></td><td><a href="https://github.com/cheviman/segasonic-decomp"><b>SegaSonic The Hedgehog decomp</b></a></td><td>From-scratch decompilation of the 1993 Sega System 32 arcade game SegaSonic The Hedgehog into readable C, plus a native port that runs without an emulator (bring your own ROM).</td></tr>
 <tr><td><a href="https://github.com/0xd34db8/LF2-decomp"><img src="https://raw.githubusercontent.com/0xd34db8/LF2-decomp/main/assets/hero.png" width="160" alt="0xd34db8/LF2-decomp"></a></td><td><a href="https://github.com/0xd34db8/LF2-decomp"><b>LF2-decomp</b></a><br><sub>0xd34db8</sub></td><td>A true 1:1 decompilation of the closed-source Little Fighter 2 into modern C++20 source that matches the original x86 machine code.</td></tr>
 <tr><td><a href="https://github.com/N0zoM1z0/th105"><img src="https://raw.githubusercontent.com/N0zoM1z0/th105/main/resources/title-screen.jpg" width="160" alt="N0zoM1z0/th105"></a></td><td><a href="https://github.com/N0zoM1z0/th105"><b>th105</b></a><br><sub>N0zoM1z0</sub></td><td>Touhou 10.5: Scarlet Weather Rhapsody, reconstructed as source</td></tr>
+<tr><td></td><td><a href="https://github.com/NightSightProductions/DOOM-The-Dark-Ages-Recomp"><b>DOOM-The-Dark-Ages-Recomp</b></a><br><sub>NightSightProductions</sub></td><td>Makes the new closed-source DOOM: The Dark Ages (2025 Windows version) run natively on Apple Silicon Macs with Metal graphics, using your own Steam copy of the game.</td></tr>
 <tr><td></td><td><a href="https://github.com/CanuckAussieKev/thug2-decomp"><b>thug2-decomp</b></a></td><td>Readable C++ source that rebuilds Tony Hawk&#x27;s Underground 2 (PC) so you can play it with your own game files, plus modern graphics and tools.</td></tr>
 <tr><td><a href="https://github.com/kazuyette/senjin-recomped"><img src="images/badged/icons/windows-linux.webp" alt="kazuyette/senjin-recomped (Windows, Linux)"></a></td><td><a href="https://github.com/kazuyette/senjin-recomped"><b>senjin-recomped</b></a><br><sub>kazuyette</sub></td><td>Static recompilation of the closed-source arcade game Senjin Aleste (APM3) into a native Linux x86-64 binary, plus a Windows replacement DLL.</td></tr>
 <tr><td><a href="https://github.com/MarquitoK/TTTRecomp"><img src="images/badged/MarquitoK-TTTRecomp.webp" alt="MarquitoK/TTTRecomp (Windows)" width="160"></a></td><td><a href="https://github.com/MarquitoK/TTTRecomp"><b>TTTRecomp</b></a><br><sub>MarquitoK</sub></td><td>A free open-source native Windows static recompilation of the closed-source Dragon Ball Z: Tenkaichi Tag Team (PSP). Bring your own ISO; no game data included.</td></tr>

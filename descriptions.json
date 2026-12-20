@@ -6144,5 +6144,26 @@
     "zh-TW": "把 iOS 版《惡靈古堡 4》的 ARM 機器碼靜態重編譯，做成能在電腦上原生執行的版本。",
     "ja": "iOS 版『バイオハザード4』の ARM 機械語を静的に再コンパイルして、PC でネイティブに動く版を作成。",
     "ko": "iOS 버전 Resident Evil 4의 ARM 기계어를 정적으로 재컴파일하여 PC에서 네이티브로 실행되는 버전을 만듦."
+  },
+  "PotatoRecomp/HCTP-PS2Recomp": {
+    "en": "Turns the old PS2 wrestling game WWE SmackDown! Here Comes the Pain into a native Windows and Android app you can play on modern PCs and phones, using your own game disc.",
+    "zh-CN": "把老 PS2 摔跤游戏《WWE SmackDown! Here Comes the Pain》变成能在现代电脑和安卓手机上原生运行的程序，自己提供游戏光盘即可。",
+    "zh-TW": "把老 PS2 摔角遊戲《WWE SmackDown! Here Comes the Pain》變成能在現代電腦和安卓手機上原生執行的程式，自己提供遊戲光碟即可。",
+    "ja": "昔のPS2レスリングゲーム『WWE SmackDown! Here Comes the Pain』を、自分のディスクを使って現代のPCやAndroidスマホでネイティブに遊べるアプリにしたもの。",
+    "ko": "오래된 PS2 레슬링 게임 WWE SmackDown! Here Comes the Pain을 자신의 게임 디스크로 현대 PC와 안드로이드 폰에서 네이티브로 플레이할 수 있게 만든 프로젝트."
+  },
+  "NightSightProductions/DOOM-The-Dark-Ages-Recomp": {
+    "en": "Makes the new closed-source DOOM: The Dark Ages (2025 Windows version) run natively on Apple Silicon Macs with Metal graphics, using your own Steam copy of the game.",
+    "zh-CN": "把新出的闭源游戏《DOOM: The Dark Ages》（2025 Windows 版）变成能在苹果芯片 Mac 上用 Metal 原生运行的版本，自己提供 Steam 正版即可。",
+    "zh-TW": "把新出的閉源遊戲《DOOM: The Dark Ages》（2025 Windows 版）變成能在蘋果晶片 Mac 上用 Metal 原生執行的版本，自己提供 Steam 正版即可。",
+    "ja": "新しいクローズドソースの『DOOM: The Dark Ages』（2025年Windows版）を、自分のSteam版を使ってAppleシリコンMacでMetalグラフィックスによりネイティブ動作させるもの。",
+    "ko": "새로 나온 클로즈드 소스 게임 DOOM: The Dark Ages(2025 Windows 버전)를 자신의 Steam 정품으로 Apple Silicon Mac에서 Metal 그래픽으로 네이티브 실행되게 만든 프로젝트."
+  },
+  "BigDaddyJRich/hctp-recomp": {
+    "en": "Another community port that turns the classic PS2 wrestling game WWE SmackDown! Here Comes the Pain into a native Windows program, built from your own disc with static recompilation.",
+    "zh-CN": "另一个社区项目：把经典 PS2 摔跤游戏《WWE SmackDown! Here Comes the Pain》用静态重编译变成能在 Windows 上原生运行的程序，自己提供光盘。",
+    "zh-TW": "另一個社群專案：把經典 PS2 摔角遊戲《WWE SmackDown! Here Comes the Pain》用靜態重編譯變成能在 Windows 上原生執行的程式，自己提供光碟。",
+    "ja": "もう一つのコミュニティ版：クラシックなPS2レスリングゲーム『WWE SmackDown! Here Comes the Pain』を静的再コンパイルでWindowsネイティブプログラムにしたもの。自分のディスクを使う。",
+    "ko": "또 다른 커뮤니티 포트: 클래식 PS2 레슬링 게임 WWE SmackDown! Here Comes the Pain을 정적 재컴파일로 Windows 네이티브 프로그램으로 만든 것. 자신의 디스크를 사용."
   }
 }
