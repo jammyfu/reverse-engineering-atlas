@@ -7046,5 +7046,53 @@
     "https://github.com/BigDaddyJRich/hctp-recomp",
     "No",
     "Native Windows port of the closed-source WWE SmackDown! Here Comes the Pain (PS2) via static recompilation with PS2Recomp. Bring your own disc."
+  ],
+  [
+    "pc",
+    "remake",
+    "ZoliQua/Prehistorik-2-Reboot",
+    "https://github.com/ZoliQua/Prehistorik-2-Reboot",
+    "No",
+    "Faithful reverse-engineered port of Prehistorik 2 (Titus, 1993 DOS) for macOS and browser. Bring your own game data."
+  ],
+  [
+    "3ds",
+    "recomp",
+    "vVKamiVv/New-Persona-3D",
+    "https://github.com/vVKamiVv/New-Persona-3D",
+    "No",
+    "Persona Q and Persona Q2 (3DS) recompiled to native PC code with 3dsrecomp. Bring your own game."
+  ],
+  [
+    "tooling",
+    "",
+    "codefather-labs/autoreverse",
+    "https://github.com/codefather-labs/autoreverse",
+    "No",
+    "Deterministic multi-platform reverse-engineering studio for APK, ELF, PE, Mach-O and Electron apps."
+  ],
+  [
+    "tooling",
+    "",
+    "Sarks0/binary-mcp",
+    "https://github.com/Sarks0/binary-mcp",
+    "No",
+    "MCP server giving AI assistants static analysis (Ghidra), debugging (x64dbg/WinDbg) and .NET decompilation tools."
+  ],
+  [
+    "tooling",
+    "",
+    "kidoz/sleuthre",
+    "https://github.com/kidoz/sleuthre",
+    "No",
+    "Open-source Rust reverse-engineering desktop app with disassembler, decompiler, recompile-diff and built-in MCP server."
+  ],
+  [
+    "tooling",
+    "",
+    "hammerill/universal-decompiler",
+    "https://github.com/hammerill/universal-decompiler",
+    "No",
+    "AI agent skills and CLI to point at any binary and produce a buildable C++ reconstruction. Inspired by universal-modder."
   ]
 ]

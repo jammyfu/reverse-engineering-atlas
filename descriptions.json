@@ -6165,5 +6165,47 @@
     "zh-TW": "另一個社群專案：把經典 PS2 摔角遊戲《WWE SmackDown! Here Comes the Pain》用靜態重編譯變成能在 Windows 上原生執行的程式，自己提供光碟。",
     "ja": "もう一つのコミュニティ版：クラシックなPS2レスリングゲーム『WWE SmackDown! Here Comes the Pain』を静的再コンパイルでWindowsネイティブプログラムにしたもの。自分のディスクを使う。",
     "ko": "또 다른 커뮤니티 포트: 클래식 PS2 레슬링 게임 WWE SmackDown! Here Comes the Pain을 정적 재컴파일로 Windows 네이티브 프로그램으로 만든 것. 자신의 디스크를 사용."
+  },
+  "ZoliQua/Prehistorik-2-Reboot": {
+    "en": "Free open-source port of the 1993 DOS game Prehistorik 2 that runs on macOS and in the browser. Bring your own game files.",
+    "zh-CN": "把 1993 年的 DOS 游戏《Prehistorik 2》做成了可以在 macOS 和浏览器里玩的免费开源移植版。需要自备游戏数据。",
+    "zh-TW": "把 1993 年的 DOS 遊戲《Prehistorik 2》做成了可以在 macOS 和瀏覽器裡玩的免費開源移植版。需要自備遊戲資料。",
+    "ja": "1993年のDOSゲーム『Prehistorik 2』をmacOSとブラウザで遊べる無料のオープンソース移植。ゲームデータは自分で用意。",
+    "ko": "1993년 DOS 게임 Prehistorik 2를 macOS와 브라우저에서 플레이할 수 있는 무료 오픈소스 포트. 게임 데이터는 직접 준비하세요."
+  },
+  "vVKamiVv/New-Persona-3D": {
+    "en": "Native PC ports of the 3DS games Persona Q and Persona Q2, made by statically recompiling the original code. Needs your own game dump.",
+    "zh-CN": "把 3DS 游戏《Persona Q》和《Persona Q2》通过静态重编译做成了能在电脑上原生运行的版本。需要自备游戏ROM。",
+    "zh-TW": "把 3DS 遊戲《Persona Q》和《Persona Q2》透過靜態重編譯做成了能在電腦上原生執行的版本。需要自備遊戲ROM。",
+    "ja": "3DSゲーム『ペルソナQ』と『ペルソナQ2』を静的再コンパイルしてPCでネイティブに動かすポート。自分のゲームROMが必要。",
+    "ko": "3DS 게임 Persona Q와 Persona Q2를 정적 재컴파일하여 PC에서 네이티브로 실행하는 포트. 자신의 게임 덤프가 필요합니다."
+  },
+  "codefather-labs/autoreverse": {
+    "en": "An open-source tool that helps reverse-engineer Android APKs, Linux programs, Windows apps, macOS apps and Electron apps in a structured way.",
+    "zh-CN": "一个开源的逆向工程工具，能有条理地分析安卓APK、Linux程序、Windows程序、macOS程序和Electron应用。",
+    "zh-TW": "一個開源的逆向工程工具，能有條理地分析安卓APK、Linux程式、Windows程式、macOS程式和Electron應用。",
+    "ja": "Android APK、Linux、Windows、macOS、Electronアプリを体系的に解析するためのオープンソース逆向エンジニアリングツール。",
+    "ko": "Android APK, Linux, Windows, macOS, Electron 앱을 체계적으로 분석하는 오픈소스 리버스 엔지니어링 도구."
+  },
+  "Sarks0/binary-mcp": {
+    "en": "An MCP server that lets AI coding agents use Ghidra for static analysis, x64dbg/WinDbg for debugging, and ILSpy for .NET decompilation.",
+    "zh-CN": "一个MCP服务器，让AI编程助手能调用Ghidra做静态分析、用x64dbg/WinDbg做调试，以及用ILSpy反编译.NET程序。",
+    "zh-TW": "一個MCP伺服器，讓AI程式助手能呼叫Ghidra做靜態分析、用x64dbg/WinDbg做除錯，以及用ILSpy反編譯.NET程式。",
+    "ja": "AIコーディングエージェントがGhidraで静的解析、x64dbg/WinDbgでデバッグ、ILSpyで.NET逆コンパイルできるようにするMCPサーバー。",
+    "ko": "AI 코딩 에이전트가 Ghidra로 정적 분석, x64dbg/WinDbg로 디버깅, ILSpy로 .NET 디컴파일을 할 수 있게 하는 MCP 서버."
+  },
+  "kidoz/sleuthre": {
+    "en": "A free open-source desktop app written in Rust for reverse engineering binaries, with its own decompiler that can check if the output matches the original by recompiling.",
+    "zh-CN": "用Rust写的免费开源桌面逆向工程软件，自带反编译器，还能把反编译结果重新编译来检查是否和原程序一致。",
+    "zh-TW": "用Rust寫的免費開源桌面逆向工程軟體，自帶反編譯器，還能把反編譯結果重新編譯來檢查是否和原程式一致。",
+    "ja": "Rustで書かれた無料のオープンソースデスクトップ逆向エンジニアリングアプリ。独自のデコンパイラを持ち、再コンパイルして元のバイナリと一致するか確認できる。",
+    "ko": "Rust로 작성된 무료 오픈소스 데스크톱 리버스 엔지니어링 앱. 자체 디컴파일러를 갖고, 재컴파일로 원본과 일치하는지 확인할 수 있음."
+  },
+  "hammerill/universal-decompiler": {
+    "en": "A set of AI agent skills and a CLI that guide an AI to reverse-engineer any binary you own and turn it into buildable C++ source code.",
+    "zh-CN": "一套给AI代理用的技能和命令行工具，指导AI把你拥有的任意二进制程序逆向成可以编译的C++源代码。",
+    "zh-TW": "一套給AI代理用的技能和命令列工具，指導AI把你擁有的任意二進位程式逆向成可以編譯的C++原始碼。",
+    "ja": "AIエージェント向けのスキルとCLIで、所有する任意のバイナリをビルド可能なC++ソースコードに逆エンジニアリングする。",
+    "ko": "AI 에이전트용 스킬과 CLI로, 소유한 임의의 바이너리를 빌드 가능한 C++ 소스 코드로 리버스 엔지니어링함."
   }
 }
