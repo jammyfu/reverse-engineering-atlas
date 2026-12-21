@@ -6976,6 +6976,198 @@
     "Catalog and launcher for native Android game recompilations, source ports and emulators."
   ],
   [
+    "psp",
+    "decomp",
+    "KurigohantoKamehameha/ccc-decomp",
+    "https://github.com/KurigohantoKamehameha/ccc-decomp",
+    "No",
+    "Matching decompilation of Fate/Extra CCC (PSP) to byte-identical C/C++; AI-assisted with Claude, bring your own dump."
+  ],
+  [
+    "n64",
+    "decomp",
+    "golem-and-kiln/N64-007-the-world-is-not-enough",
+    "https://github.com/golem-and-kiln/N64-007-the-world-is-not-enough",
+    "No",
+    "Kiln matching decompilation and Golem PC port of 007: The World Is Not Enough (N64). Clean-room, bring your own dump."
+  ],
+  [
+    "xbox",
+    "remake",
+    "nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo",
+    "https://github.com/nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo",
+    "No",
+    "Native Windows port of Crimson Skies: High Road to Revenge (Xbox) via static recompilation with Xbox XBE Recomp. AI-assisted, bring your own disc."
+  ],
+  [
+    "pc",
+    "decomp",
+    "anyalink99/OpenCossacks3",
+    "https://github.com/anyalink99/OpenCossacks3",
+    "No",
+    "100% byte-exact decompilation and native 64-bit Object Pascal engine port of Cossacks 3. Uses your Steam/GOG assets."
+  ],
+  [
+    "tooling",
+    "",
+    "MetalSJ13/RecompStation",
+    "https://github.com/MetalSJ13/RecompStation",
+    "No",
+    "Controller-first launcher and library manager for native recompilation projects of classic console games. Bring your own dumps."
+  ],
+  [
+    "pc",
+    "remake",
+    "albertoha94/Rust.Recomp.RE4",
+    "https://github.com/albertoha94/Rust.Recomp.RE4",
+    "No",
+    "Native PC port of Resident Evil 4 (iOS) via static recompilation of the ARM binary. Bring your own IPA."
+  ],
+  [
+    "ps2",
+    "recomp",
+    "PotatoRecomp/HCTP-PS2Recomp",
+    "https://github.com/PotatoRecomp/HCTP-PS2Recomp",
+    "No",
+    "Native PC and Android port of the closed-source WWE SmackDown! Here Comes the Pain (PS2) via static recompilation. Bring your own ISO."
+  ],
+  [
+    "pc",
+    "decomp",
+    "NightSightProductions/DOOM-The-Dark-Ages-Recomp",
+    "https://github.com/NightSightProductions/DOOM-The-Dark-Ages-Recomp",
+    "No",
+    "Native Apple Silicon port of the closed-source DOOM: The Dark Ages (2025 Windows version) by static recompilation on Metal 4. Bring your own copy."
+  ],
+  [
+    "ps2",
+    "recomp",
+    "BigDaddyJRich/hctp-recomp",
+    "https://github.com/BigDaddyJRich/hctp-recomp",
+    "No",
+    "Native Windows port of the closed-source WWE SmackDown! Here Comes the Pain (PS2) via static recompilation with PS2Recomp. Bring your own disc."
+  ],
+  [
+    "pc",
+    "remake",
+    "ZoliQua/Prehistorik-2-Reboot",
+    "https://github.com/ZoliQua/Prehistorik-2-Reboot",
+    "No",
+    "Faithful reverse-engineered port of Prehistorik 2 (Titus, 1993 DOS) for macOS and browser. Bring your own game data."
+  ],
+  [
+    "3ds",
+    "recomp",
+    "vVKamiVv/New-Persona-3D",
+    "https://github.com/vVKamiVv/New-Persona-3D",
+    "No",
+    "Persona Q and Persona Q2 (3DS) recompiled to native PC code with 3dsrecomp. Bring your own game."
+  ],
+  [
+    "tooling",
+    "",
+    "codefather-labs/autoreverse",
+    "https://github.com/codefather-labs/autoreverse",
+    "No",
+    "Deterministic multi-platform reverse-engineering studio for APK, ELF, PE, Mach-O and Electron apps."
+  ],
+  [
+    "tooling",
+    "",
+    "Sarks0/binary-mcp",
+    "https://github.com/Sarks0/binary-mcp",
+    "No",
+    "MCP server giving AI assistants static analysis (Ghidra), debugging (x64dbg/WinDbg) and .NET decompilation tools."
+  ],
+  [
+    "tooling",
+    "",
+    "kidoz/sleuthre",
+    "https://github.com/kidoz/sleuthre",
+    "No",
+    "Open-source Rust reverse-engineering desktop app with disassembler, decompiler, recompile-diff and built-in MCP server."
+  ],
+  [
+    "tooling",
+    "",
+    "hammerill/universal-decompiler",
+    "https://github.com/hammerill/universal-decompiler",
+    "No",
+    "AI agent skills and CLI to point at any binary and produce a buildable C++ reconstruction. Inspired by universal-modder."
+  ],
+  [
+    "tooling",
+    "",
+    "kalil0321/reverse-api-engineer",
+    "https://github.com/kalil0321/reverse-api-engineer",
+    "No",
+    "CLI that captures browser network traffic and uses AI coding agents to generate typed API clients for websites without public APIs."
+  ],
+  [
+    "tooling",
+    "",
+    "huangzhuzhu75-bit/game-release-guard",
+    "https://github.com/huangzhuzhu75-bit/game-release-guard",
+    "No",
+    "Offline single-file tool that strips debug symbols, obfuscates builds and hardens game packages for Unity, Godot, Unreal, Cocos and GameMaker against easy unpacking and AI reverse-engineering tools."
+  ],
+  [
+    "tooling",
+    "",
+    "imjustprism/borer",
+    "https://github.com/imjustprism/borer",
+    "No",
+    "Pure Rust reverse-engineering engine that provides a desktop app, CLI and MCP server so AI agents can decompile and analyze binaries without relying on external tools like Ghidra."
+  ],
+  [
+    "snes",
+    "decomp",
+    "verdite-project/secret-of-mana-decomp",
+    "https://github.com/verdite-project/secret-of-mana-decomp",
+    "No",
+    "Secret of Mana (SNES, USA) disassembly: byte-identical ca65 source, WIP. Needs your own ROM."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Byrgenwerth-Labs/sev2-decomp",
+    "https://github.com/Byrgenwerth-Labs/sev2-decomp",
+    "No",
+    "Matching decompilation of Sniper Elite V2's PC dedicated server (Debug build of 2012-01-12). Needs the original exe+pdb."
+  ],
+  [
+    "xbox",
+    "decomp",
+    "Zekken01/prey360-decomp",
+    "https://github.com/Zekken01/prey360-decomp",
+    "No",
+    "Byte-matching decompilation of Prey (2006) for Xbox 360. Needs your own XEX and XDK."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "mchughalex/skate3recomp",
+    "https://github.com/mchughalex/skate3recomp",
+    "No",
+    "Native recompilation of Skate 3 (Xbox 360) to Windows/Linux/macOS with native D3D12/Vulkan renderer. Needs your own dump."
+  ],
+  [
+    "ps1",
+    "remake",
+    "Feerdus95/dw3-native-port",
+    "https://github.com/Feerdus95/dw3-native-port",
+    "No",
+    "Native PC port of Digimon World 2003 (PS1, Europe) built from the dw3_decomp C code. Needs your own disc."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "ch3mic4l/mega_man_legends_1_decompiled",
+    "https://github.com/ch3mic4l/mega_man_legends_1_decompiled",
+    "No",
+    "Matching decompilation of Mega Man Legends (PS1, NTSC-U) with a native PC port. Needs your own disc."
+  ],
+  [
     "pc",
     "remake",
     "PipeKnight/drig-race-driver",
