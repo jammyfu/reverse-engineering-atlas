@@ -7094,5 +7094,77 @@
     "https://github.com/hammerill/universal-decompiler",
     "No",
     "AI agent skills and CLI to point at any binary and produce a buildable C++ reconstruction. Inspired by universal-modder."
+  ],
+  [
+    "tooling",
+    "",
+    "kalil0321/reverse-api-engineer",
+    "https://github.com/kalil0321/reverse-api-engineer",
+    "No",
+    "CLI that captures browser network traffic and uses AI coding agents to generate typed API clients for websites without public APIs."
+  ],
+  [
+    "tooling",
+    "",
+    "huangzhuzhu75-bit/game-release-guard",
+    "https://github.com/huangzhuzhu75-bit/game-release-guard",
+    "No",
+    "Offline single-file tool that strips debug symbols, obfuscates builds and hardens game packages for Unity, Godot, Unreal, Cocos and GameMaker against easy unpacking and AI reverse-engineering tools."
+  ],
+  [
+    "tooling",
+    "",
+    "imjustprism/borer",
+    "https://github.com/imjustprism/borer",
+    "No",
+    "Pure Rust reverse-engineering engine that provides a desktop app, CLI and MCP server so AI agents can decompile and analyze binaries without relying on external tools like Ghidra."
+  ],
+  [
+    "snes",
+    "decomp",
+    "verdite-project/secret-of-mana-decomp",
+    "https://github.com/verdite-project/secret-of-mana-decomp",
+    "No",
+    "Secret of Mana (SNES, USA) disassembly: byte-identical ca65 source, WIP. Needs your own ROM."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Byrgenwerth-Labs/sev2-decomp",
+    "https://github.com/Byrgenwerth-Labs/sev2-decomp",
+    "No",
+    "Matching decompilation of Sniper Elite V2's PC dedicated server (Debug build of 2012-01-12). Needs the original exe+pdb."
+  ],
+  [
+    "xbox",
+    "decomp",
+    "Zekken01/prey360-decomp",
+    "https://github.com/Zekken01/prey360-decomp",
+    "No",
+    "Byte-matching decompilation of Prey (2006) for Xbox 360. Needs your own XEX and XDK."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "mchughalex/skate3recomp",
+    "https://github.com/mchughalex/skate3recomp",
+    "No",
+    "Native recompilation of Skate 3 (Xbox 360) to Windows/Linux/macOS with native D3D12/Vulkan renderer. Needs your own dump."
+  ],
+  [
+    "ps1",
+    "remake",
+    "Feerdus95/dw3-native-port",
+    "https://github.com/Feerdus95/dw3-native-port",
+    "No",
+    "Native PC port of Digimon World 2003 (PS1, Europe) built from the dw3_decomp C code. Needs your own disc."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "ch3mic4l/mega_man_legends_1_decompiled",
+    "https://github.com/ch3mic4l/mega_man_legends_1_decompiled",
+    "No",
+    "Matching decompilation of Mega Man Legends (PS1, NTSC-U) with a native PC port. Needs your own disc."
   ]
 ]

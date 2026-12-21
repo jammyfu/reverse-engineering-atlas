@@ -6207,5 +6207,68 @@
     "zh-TW": "一套給AI代理用的技能和命令列工具，指導AI把你擁有的任意二進位程式逆向成可以編譯的C++原始碼。",
     "ja": "AIエージェント向けのスキルとCLIで、所有する任意のバイナリをビルド可能なC++ソースコードに逆エンジニアリングする。",
     "ko": "AI 에이전트용 스킬과 CLI로, 소유한 임의의 바이너리를 빌드 가능한 C++ 소스 코드로 리버스 엔지니어링함."
+  },
+  "kalil0321/reverse-api-engineer": {
+    "en": "A command-line tool that watches what a website does in the browser, then asks an AI agent to write a ready-to-use typed client for the hidden APIs it finds. Works with Claude Code, Codex, Cursor and others. MIT.",
+    "zh-CN": "一个命令行工具，观察网站在浏览器里的网络请求，然后让 AI 编程助手把发现的隐藏接口写成可以直接调用的类型安全客户端。支持 Claude Code、Codex、Cursor 等。MIT 协议。",
+    "zh-TW": "一個命令列工具，觀察網站在瀏覽器裡的網路請求，然後讓 AI 程式助手把發現的隱藏介面寫成可以直接呼叫的型別安全用戶端。支援 Claude Code、Codex、Cursor 等。MIT 授權。",
+    "ja": "ブラウザでサイトがどんな通信をしているかを観察し、見つかった隠れた API を AI エージェントに型付きクライアントとして書かせるコマンドラインツール。Claude Code、Codex、Cursor などに対応。MIT。",
+    "ko": "브라우저에서 웹사이트가 하는 네트워크 요청을 관찰한 뒤, 발견된 숨은 API를 AI 에이전트가 바로 쓸 수 있는 타입 안전한 클라이언트로 만들어 주는 명령줄 도구. Claude Code, Codex, Cursor 등 지원. MIT."
+  },
+  "huangzhuzhu75-bit/game-release-guard": {
+    "en": "A small offline tool that prepares game builds for shipping: it strips debug symbols, checks for accidentally included source or assets, and adds light hardening for Unity, Godot, Unreal, Cocos and GameMaker so simple unpackers and AI reverse-engineering tools have a harder time. MIT.",
+    "zh-CN": "一个小巧的离线工具，发版前帮你清理游戏包：剥离调试符号、检查是否误带了源码或资源，并对 Unity、Godot、Unreal、Cocos、GameMaker 做轻度加固，让简单的解包工具和 AI 逆向工具更难下手。MIT。",
+    "zh-TW": "一個小巧的離線工具，發版前幫你清理遊戲包：剝離除錯符號、檢查是否誤帶了原始碼或資源，並對 Unity、Godot、Unreal、Cocos、GameMaker 做輕度加固，讓簡單的解包工具和 AI 逆向工具更難下手。MIT。",
+    "ja": "リリース前にゲームビルドを整える小さなオフラインツール。デバッグシンボルを除去し、誤って含まれるソースやアセットを確認し、Unity、Godot、Unreal、Cocos、GameMaker 向けに軽いハードニングを加えて、簡単なアンパックツールや AI リバースエンジニアリングツールを邪魔する。MIT。",
+    "ko": "출시 전에 게임 빌드를 정리하는 작은 오프라인 도구. 디버그 심볼을 제거하고, 실수로 포함된 소스나 에셋을 확인하며, Unity, Godot, Unreal, Cocos, GameMaker용으로 가벼운 경화를 넣어 단순한 언패커와 AI 역공학 도구를 방해한다. MIT."
+  },
+  "imjustprism/borer": {
+    "en": "A reverse-engineering engine written entirely in Rust. It loads binaries, finds functions, decompiles them to C-like code, and can be driven from a desktop app, a command line, or an MCP server so AI agents can analyze programs without needing Ghidra or IDA. Early stage, AGPL.",
+    "zh-CN": "完全用 Rust 写的逆向工程引擎。能加载二进制、找出函数、反编译成类似 C 的代码，可以通过桌面程序、命令行或 MCP 服务器驱动，让 AI 助手在不依赖 Ghidra 或 IDA 的情况下分析程序。早期阶段，AGPL。",
+    "zh-TW": "完全用 Rust 寫的逆向工程引擎。能載入二進位、找出函式、反編譯成類似 C 的程式碼，可以透過桌面程式、命令列或 MCP 伺服器驅動，讓 AI 助手在不依賴 Ghidra 或 IDA 的情況下分析程式。早期階段，AGPL。",
+    "ja": "すべて Rust で書かれたリバースエンジニアリングエンジン。バイナリを読み込み、関数を見つけ、C に近いコードに逆コンパイルし、デスクトップアプリ、コマンドライン、または MCP サーバーから操作できるため、AI エージェントが Ghidra や IDA なしでプログラムを分析できる。初期段階、AGPL。",
+    "ko": "전부 Rust로 작성된 역공학 엔진. 바이너리를 로드하고 함수를 찾아 C와 비슷한 코드로 디컴파일하며, 데스크톱 앱, 명령줄 또는 MCP 서버로 구동할 수 있어 AI 에이전트가 Ghidra나 IDA 없이 프로그램을 분석할 수 있다. 초기 단계, AGPL."
+  },
+  "verdite-project/secret-of-mana-decomp": {
+    "en": "A full named disassembly of the SNES game Secret of Mana that rebuilds a byte-identical ROM from your own copy",
+    "zh-CN": "把 SNES 经典《圣剑传说2》做成带名字的完整反汇编，用你自己的 ROM 就能重新编译出逐字节一样的游戏",
+    "zh-TW": "把 SNES 經典《聖劍傳說2》做成帶名字的完整反組譯，用你自己的 ROM 就能重新編譯出逐位元組一樣的遊戲",
+    "ja": "SNESの聖剣伝説2を名前付きの完全な逆アセンブルにし、自分のROMからバイト単位で同じROMを再構築できる",
+    "ko": "SNES 클래식 성검전설 2를 이름이 붙은 완전한 디스어셈블리로 만들어, 본인 ROM으로 바이트 단위 동일한 게임을 다시 빌드할 수 있음"
+  },
+  "Byrgenwerth-Labs/sev2-decomp": {
+    "en": "Matching decompilation of the dedicated server from Sniper Elite V2 so the C++ builds back to the original binary",
+    "zh-CN": "把狙击精英V2的专用服务器做成逐函数匹配的反编译，C++ 重新编译后和原版二进制一样",
+    "zh-TW": "把狙擊精英V2的專用伺服器做成逐函式匹配的反編譯，C++ 重新編譯後和原版二進位一樣",
+    "ja": "スナイパーエリートV2の専用サーバーを関数単位で一致する逆コンパイルにし、C++が元のバイナリと同じになる",
+    "ko": "스나이퍼 엘리트 V2 전용 서버를 함수 단위로 매칭되는 디컴파일로 만들어 C++가 원본 바이너리와 같아지게 함"
+  },
+  "Zekken01/prey360-decomp": {
+    "en": "Byte-matching decompilation of the Xbox 360 version of Prey so the source builds back to the retail executable",
+    "zh-CN": "把 Xbox 360 版《掠食》做成字节匹配的反编译，源代码重新编译后和零售版可执行文件一样",
+    "zh-TW": "把 Xbox 360 版《掠食》做成位元組匹配的反編譯，原始碼重新編譯後和零售版執行檔一樣",
+    "ja": "Xbox 360版Preyをバイト単位で一致する逆コンパイルにし、ソースが小売版実行ファイルと同じになる",
+    "ko": "Xbox 360 버전 Prey를 바이트 매칭 디컴파일로 만들어 소스가 소매 실행 파일과 같아지게 함"
+  },
+  "mchughalex/skate3recomp": {
+    "en": "Native PC recompilation of the Xbox 360 game Skate 3 with a modern D3D12/Vulkan renderer; bring your own dump",
+    "zh-CN": "把 Xbox 360 的《滑板3》做成原生 PC 重编译，带现代 D3D12/Vulkan 渲染器，需要你自己的游戏转储",
+    "zh-TW": "把 Xbox 360 的《滑板3》做成原生 PC 重編譯，帶現代 D3D12/Vulkan 渲染器，需要你自己的遊戲轉儲",
+    "ja": "Xbox 360のSkate 3をネイティブPC再コンパイルにし、現代のD3D12/Vulkanレンダラー付き。自分のダンプが必要",
+    "ko": "Xbox 360 Skate 3를 네이티브 PC 리컴파일로 만들고 현대적인 D3D12/Vulkan 렌더러 포함. 본인 덤프 필요"
+  },
+  "Feerdus95/dw3-native-port": {
+    "en": "Native Windows port of Digimon World 2003 built from its decompilation; the game runs as real PC code from your own disc",
+    "zh-CN": "从反编译出发，把 PS1 的《数码宝贝世界3》做成原生 Windows 移植，游戏以真正的 PC 代码运行，需要你自己的光盘",
+    "zh-TW": "從反編譯出發，把 PS1 的《數碼寶貝世界3》做成原生 Windows 移植，遊戲以真正的 PC 程式碼執行，需要你自己的光碟",
+    "ja": "逆コンパイルからPS1のデジモンワールド3をネイティブWindows移植にし、ゲームが本物のPCコードとして動く。自分のディスクが必要",
+    "ko": "디컴파일에서 출발해 PS1 디지몬 월드 3를 네이티브 Windows 포트로 만들어 게임이 진짜 PC 코드로 실행됨. 본인 디스크 필요"
+  },
+  "ch3mic4l/mega_man_legends_1_decompiled": {
+    "en": "Matching decompilation of Mega Man Legends for PlayStation with a native PC port built from the same source",
+    "zh-CN": "把 PS1 的《洛克人传奇》做成匹配反编译，同时用同一份源码做成原生 PC 移植",
+    "zh-TW": "把 PS1 的《洛克人傳奇》做成匹配反編譯，同時用同一份原始碼做成原生 PC 移植",
+    "ja": "PS1のロックマンDASHをマッチング逆コンパイルにし、同じソースからネイティブPC移植も作る",
+    "ko": "PS1 록맨 대시를 매칭 디컴파일로 만들고 같은 소스로 네이티브 PC 포트도 제공"
   }
 }
