@@ -7166,5 +7166,13 @@
     "https://github.com/ch3mic4l/mega_man_legends_1_decompiled",
     "No",
     "Matching decompilation of Mega Man Legends (PS1, NTSC-U) with a native PC port. Needs your own disc."
+  ],
+  [
+    "pc",
+    "remake",
+    "PipeKnight/drig-race-driver",
+    "https://github.com/PipeKnight/drig-race-driver",
+    "No",
+    "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files."
   ]
 ]

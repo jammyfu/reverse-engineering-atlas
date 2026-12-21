@@ -6270,5 +6270,12 @@
     "zh-TW": "把 PS1 的《洛克人傳奇》做成匹配反編譯，同時用同一份原始碼做成原生 PC 移植",
     "ja": "PS1のロックマンDASHをマッチング逆コンパイルにし、同じソースからネイティブPC移植も作る",
     "ko": "PS1 록맨 대시를 매칭 디컴파일로 만들고 같은 소스로 네이티브 PC 포트도 제공"
+  },
+  "PipeKnight/drig-race-driver": {
+    "en": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "zh-CN": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "zh-TW": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "ja": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "ko": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files."
   }
 }
