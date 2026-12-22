@@ -7198,5 +7198,45 @@
     "https://github.com/Seren0721/FE",
     "No",
     "Pure-Rust Android APK static analysis, decompilation, SAST auditing and repackaging workbench with CLI, MCP server and desktop GUI. No JVM or Android SDK required."
+  ],
+  [
+    "pc",
+    "remake",
+    "hruayala/openkami",
+    "https://github.com/hruayala/openkami",
+    "No",
+    "Open-source engine reimplementation of Okami HD (PC). Runs your own legal copy with a portable SDL3 renderer; game logic lifted and rewritten from decompiled binaries. No assets included."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "ManoloEightBits/timesplitters-fp-ps2-decomp",
+    "https://github.com/ManoloEightBits/timesplitters-fp-ps2-decomp",
+    "No",
+    "Matching decompilation of TimeSplitters: Future Perfect (PS2 NTSC-U, SLUS_211.48) into clean C/C++ that rebuilds the original executable. Early progress (~5% code matched). Bring your own disc."
+  ],
+  [
+    "tooling",
+    "",
+    "chaosen3/open-decomp-library",
+    "https://github.com/chaosen3/open-decomp-library",
+    "No",
+    "Open Decompilation Library: zero-dependency compiler-verified knowledge base, multi-ISA diff tools, MCP server and air-gapped verification farm for matching decompilation projects."
+  ],
+  [
+    "n64",
+    "remake",
+    "wootbeer/millianhero",
+    "https://github.com/wootbeer/millianhero",
+    "No",
+    "Native PC and Android port of Bomberman Hero (N64, 1998) via static recompilation with N64Recomp + RT64. Supports USA and Japanese ROMs. Early work; no game data included."
+  ],
+  [
+    "pc",
+    "remake",
+    "FrankHardman/Recompiled-At-Dawn",
+    "https://github.com/FrankHardman/Recompiled-At-Dawn",
+    "No",
+    "Static recompilation of God of War: Origins Collection (PS3 US, Chains of Olympus + Ghost of Sparta) to native Windows x64 with Direct3D 12, up to 5K, FSR/DLSS options. Requires your own decrypted disc."
   ]
 ]

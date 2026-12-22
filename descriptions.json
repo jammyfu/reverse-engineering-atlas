@@ -6298,5 +6298,40 @@
     "zh-TW": "純 Rust 寫的 Android APK 逆向工作台，不用 JVM 也不用 Android SDK 就能反編譯、安全稽核和重打包 APK，帶桌面介面和給 AI 用的 MCP 介面。",
     "ja": "JVM も Android SDK も不要で、Android APK を逆コンパイル・セキュリティ監査・再パッケージできる純粋な Rust のワークベンチ。デスクトップ GUI と AI エージェント用 MCP 付き。",
     "ko": "JVM이나 Android SDK 없이 Android APK를 디컴파일·보안 감사·재패키징할 수 있는 순수 Rust 워크벤치. 데스크톱 GUI와 AI 에이전트용 MCP 포함."
+  },
+  "hruayala/openkami": {
+    "en": "Free open-source reimplementation of the Okami HD game engine that runs your own legal PC copy with a modern SDL3 renderer.",
+    "zh-CN": "从零重写的大神 HD 免费开源引擎，能直接跑你自己的正版 PC 版游戏文件，用 SDL3 做渲染。",
+    "zh-TW": "從零重寫的大神 HD 免費開源引擎，能直接跑你自己的正版 PC 版遊戲檔案，用 SDL3 做渲染。",
+    "ja": "大神 HD のゲームエンジンをゼロから書き直した無料オープンソース実装。自分の正規PC版で動作し、SDL3 レンダラーを使用。",
+    "ko": "오카미 HD 게임 엔진을 처음부터 다시 작성한 무료 오픈소스 구현. 자신의 정품 PC판 파일을 사용해 SDL3 렌더러로 실행."
+  },
+  "ManoloEightBits/timesplitters-fp-ps2-decomp": {
+    "en": "Early matching decompilation of TimeSplitters: Future Perfect (PS2) aiming for byte-identical rebuild of the original executable.",
+    "zh-CN": "时光危机：未来完美（PS2）的早期匹配反编译项目，目标是用干净 C/C++ 重建出与原版完全一致的可执行文件。",
+    "zh-TW": "時光危機：未來完美（PS2）的早期匹配反編譯專案，目標是用乾淨 C/C++ 重建出與原版完全一致的可執行檔。",
+    "ja": "タイムスプリッターズ：フューチャーパーフェクト（PS2）の初期マッチング逆コンパイル。元の実行ファイルとバイト単位で一致する再構築を目指す。",
+    "ko": "타임스플리터스: 퓨처 퍼펙트(PS2)의 초기 매칭 디컴파일 프로젝트. 원본 실행 파일과 바이트 단위로 동일한 재빌드를 목표."
+  },
+  "chaosen3/open-decomp-library": {
+    "en": "Open toolkit for matching decompilation: compiler-verified knowledge base, multi-ISA diff tools, MCP server and air-gapped verification farm.",
+    "zh-CN": "匹配反编译用的开放工具库：编译器验证过的知识库、多架构差异分析、MCP 服务器和隔离验证农场。",
+    "zh-TW": "匹配反編譯用的開放工具庫：編譯器驗證過的知識庫、多架構差異分析、MCP 伺服器和隔離驗證農場。",
+    "ja": "マッチング逆コンパイル用のオープンツールキット：コンパイラ検証済み知識ベース、多ISA差分ツール、MCPサーバー、エアギャップ検証ファーム。",
+    "ko": "매칭 디컴파일용 오픈 툴킷: 컴파일러 검증 지식 베이스, 다중 ISA 차이 분석, MCP 서버 및 에어갭 검증 팜."
+  },
+  "wootbeer/millianhero": {
+    "en": "Native PC and Android port of the 1998 N64 game Bomberman Hero, made by static recompilation. Bring your own ROM.",
+    "zh-CN": "用静态重编译把 1998 年 N64 游戏《炸弹人英雄》做成原生 PC 和安卓移植版。需要自己提供 ROM。",
+    "zh-TW": "用靜態重編譯把 1998 年 N64 遊戲《炸彈人英雄》做成原生 PC 和安卓移植版。需要自己提供 ROM。",
+    "ja": "1998年のN64ゲーム『ボンバーマンヒーロー』を静的再コンパイルでネイティブPC/Android移植。自分のROMが必要。",
+    "ko": "1998년 N64 게임 봄버맨 히어로를 정적 재컴파일로 만든 네이티브 PC/안드로이드 포트. 자신의 ROM 필요."
+  },
+  "FrankHardman/Recompiled-At-Dawn": {
+    "en": "Static recompilation of God of War: Origins Collection (PS3) to native Windows x64, covering Chains of Olympus and Ghost of Sparta. Requires your own decrypted disc.",
+    "zh-CN": "把 PS3 上的《战神：起源合集》（奥林匹斯之链 + 斯巴达之魂）静态重编译成原生 Windows x64 版。需要自己的解密光盘。",
+    "zh-TW": "把 PS3 上的《戰神：起源合集》（奧林匹斯之鏈 + 斯巴達之魂）靜態重編譯成原生 Windows x64 版。需要自己的解密光碟。",
+    "ja": "PS3版『ゴッド・オブ・ウォー：オリジンズ・コレクション』（オリンポスの鎖 + スパルタの魂）をネイティブWindows x64へ静的再コンパイル。自分の復号済みディスクが必要。",
+    "ko": "PS3의 갓 오브 워: 오리진스 컬렉션(체인의 올림푸스 + 스파르타의 유령)을 네이티브 Windows x64로 정적 재컴파일. 자신의 복호화된 디스크 필요."
   }
 }
