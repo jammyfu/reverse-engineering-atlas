@@ -6,7 +6,7 @@
 
 A curated map of reverse-engineering projects, tools and agent workflows. Find existing work before starting your own: game decompilations and recompilations, application reimplementations, Android and JavaScript analysis, protocols, firmware and supporting tools.
 
-**896 catalog entries · 890 GitHub repositories · 10 skill workflows · 5 README languages**
+**900 catalog entries · 894 GitHub repositories · 10 skill workflows · 5 README languages**
 
 Switch 2 is an editorial priority, not a measured popularity claim. Within each section, projects use the existing cumulative Star snapshot, not live trending data. The snapshot has no capture timestamp; missing counts sort last. All entries remain available below.
 
@@ -499,6 +499,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td><a href="https://github.com/tangerineturtle1/Faceship"><img src="https://opengraph.githubassets.com/1/tangerineturtle1/Faceship" width="160" alt="FaceShip: Super Mario Galaxy 2"></a></td><td><a href="https://github.com/tangerineturtle1/Faceship"><b>FaceShip: Super Mario Galaxy 2</b></a></td><td>Play Super Mario Galaxy 2 natively on PC by statically recompiling the original Wii game code. Bring your own disc.</td></tr>
 <tr><td><a href="https://github.com/snailspeed3/mkw"><img src="https://upload.wikimedia.org/wikipedia/en/d/d6/Mario_Kart_Wii.png" width="160" alt="snailspeed3/mkw"></a></td><td><a href="https://github.com/snailspeed3/mkw"><b>mkw</b></a><br><sub>snailspeed3</sub></td><td>WIP matching decompilation of Mario Kart Wii (PAL RMCP01). Formerly hosted as riidefi/mkw. CC0-1.0. Bring your own disc.</td></tr>
 <tr><td><a href="https://github.com/zeldaret/ss"><img src="https://upload.wikimedia.org/wikipedia/en/9/99/Legend_of_Zelda_Skyward_Sword_boxart.png" width="160" alt="zeldaret/ss"></a></td><td><a href="https://github.com/zeldaret/ss"><b>ss</b></a><br><sub>zeldaret</sub></td><td>Zelda: Skyward Sword, decompiled to C</td></tr>
 <tr><td><a href="https://github.com/DarkRTA/rb3"><img src="https://upload.wikimedia.org/wikipedia/en/3/3b/Rock_Band_3_Game_Cover.jpg" width="160" alt="DarkRTA/rb3"></a></td><td><a href="https://github.com/DarkRTA/rb3"><b>rb3</b></a><br><sub>DarkRTA</sub></td><td>Rock Band 3 (Wii), decompiled to C++</td></tr>
@@ -678,7 +679,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+16)</summary>
+<summary>Browse the complete category (+17)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
@@ -695,6 +696,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td></td><td><a href="https://github.com/MoAttic/TimeSplittersDecomp"><b>TimeSplittersDecomp</b></a><br><sub>MoAttic</sub></td><td>Matching decompilation of the closed-source TimeSplitters (PlayStation 2, 2000) into readable C.</td></tr>
 <tr><td><a href="https://github.com/gekoii/grandia_xtreme"><img src="images/badged/gekoii-grandia_xtreme.webp" alt="gekoii/grandia_xtreme (Windows)" width="160"></a></td><td><a href="https://github.com/gekoii/grandia_xtreme"><b>grandia_xtreme</b></a><br><sub>gekoii</sub></td><td>From-scratch decompilation of the closed-source PS2 game Grandia Xtreme that rebuilds almost the whole game in C, plus a native Windows port. Bring your own disc.</td></tr>
 <tr><td></td><td><a href="https://github.com/ObeseCatLord/Galaxy-Angel-II-Decompilation"><b>Galaxy-Angel-II-Decompilation</b></a><br><sub>ObeseCatLord</sub></td><td>Function-by-function native C++ decompilation of the Galaxy Angel II PlayStation 2 trilogy, aimed at enabling a PC port.</td></tr>
+<tr><td><a href="https://github.com/Trejomonster/SHSMRe"><img src="https://raw.githubusercontent.com/Trejomonster/SHSMRe/main/docs/images/cover.jpg" width="160" alt="SHSMRe: Silent Hill Shattered Memories"></a></td><td><a href="https://github.com/Trejomonster/SHSMRe"><b>SHSMRe: Silent Hill Shattered Memories</b></a></td><td>Play Silent Hill: Shattered Memories natively on Windows by statically recompiling the original PS2 game. Bring your own disc.</td></tr>
 <tr><td><a href="https://github.com/ManoloEightBits/whirl-tour-ps2-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/a/ad/Whirl_Tour.jpg" width="160" alt="ManoloEightBits/whirl-tour-ps2-decomp"></a></td><td><a href="https://github.com/ManoloEightBits/whirl-tour-ps2-decomp"><b>whirl-tour-ps2-decomp</b></a><br><sub>ManoloEightBits</sub></td><td>Early hobby project reverse-engineering the PS2 game Whirl Tour back into readable C++ source. Bring your own disc; no game files included.</td></tr>
 <tr><td><a href="https://github.com/ApisitKhorchitklang/fatal-frame-2-decomp"><img src="https://opengraph.githubassets.com/1/ApisitKhorchitklang/fatal-frame-2-decomp" width="160" alt="Fatal Frame II decomp"></a></td><td><a href="https://github.com/ApisitKhorchitklang/fatal-frame-2-decomp"><b>Fatal Frame II decomp</b></a></td><td>Matching decompilation of Fatal Frame II: Crimson Butterfly (PS2), turning the original closed-source game executable into readable C that rebuilds byte-for-byte.</td></tr>
 <tr><td></td><td><a href="https://github.com/klNuno/pk-decomp"><b>pk-decomp</b></a><br><sub>klNuno</sub></td><td>Matching decompilation that rebuilds Disney&#x27;s PK: Out of the Shadows (PS2, 2002) byte-for-byte from C and C++.</td></tr>
@@ -777,18 +779,19 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/cdetv/conker-live-recompiled"><img src="images/badged/cdetv-conker-live-recompiled.webp" alt="cdetv/conker-live-recompiled (Windows)" width="160"></a></td><td><a href="https://github.com/cdetv/conker-live-recompiled"><b>conker-live-recompiled</b></a><br><sub>cdetv</sub></td><td>A native Windows PC version of the closed-source Conker: Live &amp; Reloaded (original Xbox), created by statically recompiling the game’s code.</td></tr>
 <tr><td><a href="https://github.com/comoria08/defjam_recomp"><img src="images/badged/comoria08-defjam_recomp.webp" alt="comoria08/defjam_recomp (Windows)" width="160"></a></td><td><a href="https://github.com/comoria08/defjam_recomp"><b>defjam_recomp</b></a><br><sub>comoria08</sub></td><td>Turns Def Jam: Fight for NY (original Xbox) into a native Windows program by static recompilation. You build it from your own disc.</td></tr>
 <tr><td><a href="https://github.com/almost-drowned-rat/Orta-Recompiled"><img src="images/badged/almost-drowned-rat-Orta-Recompiled.webp" alt="almost-drowned-rat/Orta-Recompiled (Windows)" width="160"></a></td><td><a href="https://github.com/almost-drowned-rat/Orta-Recompiled"><b>Orta-Recompiled</b></a><br><sub>almost-drowned-rat</sub></td><td>Turns the original Xbox game Panzer Dragoon Orta into a native PC program that runs without an emulator. You supply your own copy of the game.</td></tr>
+<tr><td><a href="https://github.com/AsukaNeo/titanium-legion"><img src="https://opengraph.githubassets.com/1/AsukaNeo/titanium-legion" width="160" alt="Titanium Legion: Steel Battalion"></a></td><td><a href="https://github.com/AsukaNeo/titanium-legion"><b>Titanium Legion: Steel Battalion</b></a></td><td>Play Steel Battalion natively on Windows by statically recompiling the original Xbox game, with modern controls instead of the giant controller. Bring your own copy.</td></tr>
 <tr><td><a href="https://github.com/jkoehler11/stargate-alliance-decomp"><img src="https://upload.wikimedia.org/wikipedia/en/a/a7/StargateSG1TheAlliance_Logo.png" width="160" alt="jkoehler11/stargate-alliance-decomp"></a></td><td><a href="https://github.com/jkoehler11/stargate-alliance-decomp"><b>stargate-alliance-decomp</b></a><br><sub>jkoehler11</sub></td><td>Decompilation of the closed-source 2005 Xbox prototype Stargate SG-1: The Alliance, covering UnrealScript, native symbol map and a bootable rebuild. No game data included.</td></tr>
 <tr><td></td><td><a href="https://github.com/Pallypots/Project-Soul-Robber"><b>Project-Soul-Robber</b></a><br><sub>Pallypots</sub></td><td>Source reconstruction and decompilation of The Nightmare Before Christmas: Oogie&#x27;s Revenge (Xbox 2005)</td></tr>
 <tr><td><a href="https://github.com/NextrixVFX/Hydro-Recomp"><img src="https://upload.wikimedia.org/wikipedia/en/1/1e/Hydro-thunder-hurricane-cover-01.png" width="160" alt="NextrixVFX/Hydro-Recomp"></a></td><td><a href="https://github.com/NextrixVFX/Hydro-Recomp"><b>Hydro-Recomp</b></a><br><sub>NextrixVFX</sub></td><td>Work-in-progress matching decompilation of the Xbox 360 boat racing game Hydro Thunder Hurricane, written in C++.</td></tr>
 <tr><td><a href="https://github.com/owmyback/backbreaker-recomp"><img src="images/badged/owmyback-backbreaker-recomp.webp" alt="owmyback/backbreaker-recomp (Linux)" width="160"></a></td><td><a href="https://github.com/owmyback/backbreaker-recomp"><b>backbreaker-recomp</b></a><br><sub>owmyback</sub></td><td>Static recompilation of the closed-source Xbox 360 game Backbreaker to native Linux via XenonRecomp. Bring your own game files.</td></tr>
-<tr><td><a href="https://github.com/Tacitts/Peggle2Recomp"><img src="images/badged/Peggle2Recomp.webp" alt="Peggle2Recomp (Windows)" width="160"></a></td><td><a href="https://github.com/Tacitts/Peggle2Recomp"><b>Peggle2Recomp</b></a></td><td>Turns the closed-source Xbox 360 version of Peggle 2 into a native Windows program by statically recompiling its code.</td></tr>
 </table>
 
 <details>
-<summary>Browse the complete category (+4)</summary>
+<summary>Browse the complete category (+5)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td><a href="https://github.com/Tacitts/Peggle2Recomp"><img src="images/badged/Peggle2Recomp.webp" alt="Peggle2Recomp (Windows)" width="160"></a></td><td><a href="https://github.com/Tacitts/Peggle2Recomp"><b>Peggle2Recomp</b></a></td><td>Turns the closed-source Xbox 360 version of Peggle 2 into a native Windows program by statically recompiling its code.</td></tr>
 <tr><td><a href="https://github.com/ShawnGengar/islands-of-wakfu-recomp"><img src="images/badged/islands-of-wakfu-recomp.webp" alt="islands-of-wakfu-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/ShawnGengar/islands-of-wakfu-recomp"><b>islands-of-wakfu-recomp</b></a></td><td>Static recompilation of the closed-source Xbox 360 game Islands of Wakfu into a native PC program with Vulkan.</td></tr>
 <tr><td></td><td><a href="https://github.com/Zekken01/prey360-decomp"><b>prey360-decomp</b></a><br><sub>Zekken01</sub></td><td>Byte-matching decompilation of the Xbox 360 version of Prey so the source builds back to the retail executable</td></tr>
 <tr><td><a href="https://github.com/zonehammer/darksector-recomp"><img src="https://upload.wikimedia.org/wikipedia/en/4/43/Darksector.jpg" width="160" alt="darksector-recomp"></a></td><td><a href="https://github.com/zonehammer/darksector-recomp"><b>darksector-recomp</b></a></td><td>Static recompilation of the closed-source Xbox 360 game Dark Sector.</td></tr>
@@ -1262,7 +1265,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+200)</summary>
+<summary>Browse the complete category (+201)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
@@ -1360,6 +1363,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td></td><td><a href="https://github.com/NightSightProductions/Recomp-Framework"><b>Recomp-Framework</b></a><br><sub>NightSightProductions</sub></td><td>An open-source tool that statically recompiles Windows games and old Mac games so they run natively on Apple Silicon Macs. Used to create ports like DOOM (2016) Recomp.</td></tr>
 <tr><td><a href="https://github.com/FurkanAnc/totk-launcher"><img src="https://raw.githubusercontent.com/FurkanAnc/totk-launcher/main/docs/settings.png" width="160" alt="FurkanAnc/totk-launcher"></a></td><td><a href="https://github.com/FurkanAnc/totk-launcher"><b>totk-launcher</b></a><br><sub>FurkanAnc</sub></td><td>A launcher for the existing Tears of the Kingdom PC recompilation: change settings, rebind keys, get achievements, back up saves and use cheats.</td></tr>
 <tr><td><a href="https://github.com/0xshlomil/ida-free-mcp"><img src="https://opengraph.githubassets.com/1/0xshlomil/ida-free-mcp" width="160" alt="0xshlomil/ida-free-mcp"></a></td><td><a href="https://github.com/0xshlomil/ida-free-mcp"><b>ida-free-mcp</b></a><br><sub>0xshlomil</sub></td><td>Use free IDA from an AI agent over MCP</td></tr>
+<tr><td><a href="https://github.com/Seren0721/FE"><img src="https://opengraph.githubassets.com/1/Seren0721/FE" width="160" alt="FE: Android APK reverse workbench"></a></td><td><a href="https://github.com/Seren0721/FE"><b>FE: Android APK reverse workbench</b></a></td><td>A pure-Rust workbench that decompiles, audits and repacks Android APKs without needing Java or the Android SDK, with a desktop GUI and MCP for AI agents.</td></tr>
 <tr><td><a href="https://github.com/sqwu/rea-gems"><img src="images/rea-gems-og.png" width="160" alt="sqwu/rea-gems"></a></td><td><a href="https://github.com/sqwu/rea-gems"><b>rea-gems</b></a><br><sub>sqwu</sub></td><td>A curated, automatically updated gallery of the best reverse-engineering cases people have done with the REA toolkit.</td></tr>
 <tr><td><a href="https://github.com/rizinorg/jsdec"><img src="https://opengraph.githubassets.com/1/rizinorg/jsdec" width="160" alt="rizinorg/jsdec"></a></td><td><a href="https://github.com/rizinorg/jsdec"><b>jsdec</b></a><br><sub>rizinorg</sub></td><td>Readable pseudo-C for Rizin, even from hand-written assembly</td></tr>
 <tr><td><a href="https://github.com/akitaonrails/rea-launcher-sdk"><img src="images/launcher-sdk-og.png" width="160" alt="akitaonrails/rea-launcher-sdk"></a></td><td><a href="https://github.com/akitaonrails/rea-launcher-sdk"><b>rea-launcher-sdk</b></a><br><sub>akitaonrails</sub></td><td>A toolkit that helps AI coding agents build modern launchers for old PC games. It uses the REA reverse-engineering tools so agents can analyze the original game and make it run better on today&#x27;s computers.</td></tr>

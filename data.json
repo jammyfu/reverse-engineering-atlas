@@ -7166,5 +7166,37 @@
     "https://github.com/ch3mic4l/mega_man_legends_1_decompiled",
     "No",
     "Matching decompilation of Mega Man Legends (PS1, NTSC-U) with a native PC port. Needs your own disc."
+  ],
+  [
+    "wii",
+    "decomp",
+    "FaceShip: Super Mario Galaxy 2",
+    "https://github.com/tangerineturtle1/Faceship",
+    "No",
+    "Static recompilation of Super Mario Galaxy 2 (Wii) to native PC with Vulkan, VR support, HD textures and modern controls. Bring your own disc."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "SHSMRe: Silent Hill Shattered Memories",
+    "https://github.com/Trejomonster/SHSMRe",
+    "No",
+    "Static recompilation of Silent Hill: Shattered Memories (PS2 USA) to native Windows with Vulkan GS renderer, high-FPS support and DualSense integration. Bring your own disc."
+  ],
+  [
+    "xbox",
+    "decomp",
+    "Titanium Legion: Steel Battalion",
+    "https://github.com/AsukaNeo/titanium-legion",
+    "No",
+    "Pre-alpha static recompilation of Steel Battalion (original Xbox) to native Windows, with modern pad/keyboard controls and higher resolution. Bring your own copy."
+  ],
+  [
+    "tooling",
+    "",
+    "FE: Android APK reverse workbench",
+    "https://github.com/Seren0721/FE",
+    "No",
+    "Pure-Rust Android APK static analysis, decompilation, SAST auditing and repackaging workbench with CLI, MCP server and desktop GUI. No JVM or Android SDK required."
   ]
 ]

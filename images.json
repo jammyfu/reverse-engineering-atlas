@@ -3100,5 +3100,25 @@
     "shot",
     "images/borer.png",
     "Open Graph image from the GitHub repository"
+  ],
+  "FaceShip: Super Mario Galaxy 2": [
+    "site",
+    "https://opengraph.githubassets.com/1/tangerineturtle1/Faceship",
+    "GitHub opengraph image"
+  ],
+  "SHSMRe: Silent Hill Shattered Memories": [
+    "readme",
+    "https://raw.githubusercontent.com/Trejomonster/SHSMRe/main/docs/images/cover.jpg",
+    "Cover image from project README"
+  ],
+  "Titanium Legion: Steel Battalion": [
+    "site",
+    "https://opengraph.githubassets.com/1/AsukaNeo/titanium-legion",
+    "GitHub opengraph image"
+  ],
+  "FE: Android APK reverse workbench": [
+    "site",
+    "https://opengraph.githubassets.com/1/Seren0721/FE",
+    "GitHub opengraph image"
   ]
 }

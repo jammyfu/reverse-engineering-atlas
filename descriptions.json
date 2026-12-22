@@ -6270,5 +6270,33 @@
     "zh-TW": "把 PS1 的《洛克人傳奇》做成匹配反編譯，同時用同一份原始碼做成原生 PC 移植",
     "ja": "PS1のロックマンDASHをマッチング逆コンパイルにし、同じソースからネイティブPC移植も作る",
     "ko": "PS1 록맨 대시를 매칭 디컴파일로 만들고 같은 소스로 네이티브 PC 포트도 제공"
+  },
+  "FaceShip: Super Mario Galaxy 2": {
+    "en": "Play Super Mario Galaxy 2 natively on PC by statically recompiling the original Wii game code. Bring your own disc.",
+    "zh-CN": "把任天堂 Wii 上的《超级马里奥银河 2》原版代码静态重编译成原生 PC 程序，直接在电脑上玩。需要你自己的游戏光盘。",
+    "zh-TW": "把任天堂 Wii 上的《超級瑪利歐銀河 2》原版程式碼靜態重編譯成原生 PC 程式，直接在電腦上玩。需要你自己的遊戲光碟。",
+    "ja": "任天堂 Wii 版『スーパーマリオギャラクシー2』のオリジナルコードを静的再コンパイルして、PC でネイティブに遊べる。自分のディスクが必要。",
+    "ko": "닌텐도 Wii의 『슈퍼 마리오 갤럭시 2』 원본 코드를 정적 재컴파일하여 PC에서 네이티브로 플레이. 자신의 디스크가 필요합니다."
+  },
+  "SHSMRe: Silent Hill Shattered Memories": {
+    "en": "Play Silent Hill: Shattered Memories natively on Windows by statically recompiling the original PS2 game. Bring your own disc.",
+    "zh-CN": "把 PS2 上的《寂静岭：破碎的记忆》原版代码静态重编译成原生 Windows 程序，支持高帧率和 DualSense。需要你自己的光盘。",
+    "zh-TW": "把 PS2 上的《沉默之丘：破碎的記憶》原版程式碼靜態重編譯成原生 Windows 程式，支援高幀率和 DualSense。需要你自己的光碟。",
+    "ja": "PS2 版『サイレントヒル シャッタードメモリーズ』のオリジナルコードを静的再コンパイルして Windows でネイティブに遊べる。自分のディスクが必要。",
+    "ko": "PS2의 『사일런트 힐: 섀터드 메모리즈』 원본 코드를 정적 재컴파일하여 Windows에서 네이티브로 플레이. 자신의 디스크가 필요합니다."
+  },
+  "Titanium Legion: Steel Battalion": {
+    "en": "Play Steel Battalion natively on Windows by statically recompiling the original Xbox game, with modern controls instead of the giant controller. Bring your own copy.",
+    "zh-CN": "把原版 Xbox 上的《钢铁之魂》静态重编译成原生 Windows 程序，用普通手柄代替巨大专用控制器来玩。需要你自己的游戏副本。",
+    "zh-TW": "把原版 Xbox 上的《鋼鐵之魂》靜態重編譯成原生 Windows 程式，用普通手把代替巨大專用控制器來玩。需要你自己的遊戲副本。",
+    "ja": "オリジナル Xbox 版『鉄騎』のコードを静的再コンパイルして Windows でネイティブに遊べる。巨大専用コントローラーの代わりに普通のパッドで操作。自分のコピーが必要。",
+    "ko": "오리지널 Xbox의 『스틸 배틀리온』 코드를 정적 재컴파일하여 Windows에서 네이티브로 플레이. 거대한 전용 컨트롤러 대신 일반 패드로 조작. 자신의 복사본이 필요합니다."
+  },
+  "FE: Android APK reverse workbench": {
+    "en": "A pure-Rust workbench that decompiles, audits and repacks Android APKs without needing Java or the Android SDK, with a desktop GUI and MCP for AI agents.",
+    "zh-CN": "纯 Rust 写的 Android APK 逆向工作台，不用 JVM 也不用 Android SDK 就能反编译、安全审计和重打包 APK，带桌面界面和给 AI 用的 MCP 接口。",
+    "zh-TW": "純 Rust 寫的 Android APK 逆向工作台，不用 JVM 也不用 Android SDK 就能反編譯、安全稽核和重打包 APK，帶桌面介面和給 AI 用的 MCP 介面。",
+    "ja": "JVM も Android SDK も不要で、Android APK を逆コンパイル・セキュリティ監査・再パッケージできる純粋な Rust のワークベンチ。デスクトップ GUI と AI エージェント用 MCP 付き。",
+    "ko": "JVM이나 Android SDK 없이 Android APK를 디컴파일·보안 감사·재패키징할 수 있는 순수 Rust 워크벤치. 데스크톱 GUI와 AI 에이전트용 MCP 포함."
   }
 }
