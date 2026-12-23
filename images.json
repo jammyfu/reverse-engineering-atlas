@@ -3120,5 +3120,15 @@
     "site",
     "https://opengraph.githubassets.com/1/Seren0721/FE",
     "GitHub opengraph image"
+  ],
+  "Shank-Mods/WinDAS-Decomp": [
+    "card",
+    "https://opengraph.githubassets.com/1/Shank-Mods/WinDAS-Decomp",
+    "GitHub opengraph card for the WinDAS decompilation repository"
+  ],
+  "Cloudiny/totk-ps5-recomp": [
+    "card",
+    "https://opengraph.githubassets.com/1/Cloudiny/totk-ps5-recomp",
+    "GitHub opengraph card for the TotK PS5 recomp repository"
   ]
 }

@@ -6333,5 +6333,19 @@
     "zh-TW": "把 PS3 上的《戰神：起源合集》（奧林匹斯之鏈 + 斯巴達之魂）靜態重編譯成原生 Windows x64 版。需要自己的解密光碟。",
     "ja": "PS3版『ゴッド・オブ・ウォー：オリジンズ・コレクション』（オリンポスの鎖 + スパルタの魂）をネイティブWindows x64へ静的再コンパイル。自分の復号済みディスクが必要。",
     "ko": "PS3의 갓 오브 워: 오리진스 컬렉션(체인의 올림푸스 + 스파르타의 유령)을 네이티브 Windows x64로 정적 재컴파일. 자신의 복호화된 디스크 필요."
+  },
+  "Shank-Mods/WinDAS-Decomp": {
+    "en": "AI decompiled Sony’s old WinDAS program that technicians used to calibrate CRT monitors. It turns the 2002 closed-source Windows tool into readable C++ that can rebuild the original binary.",
+    "zh-CN": "用 AI 把索尼当年给维修人员校准 CRT 显示器的 WinDAS 工具反编译了。这个 2002 年的闭源 Windows 程序现在变成了可读的 C++，还能重新编译出和原版一样的二进制。",
+    "zh-TW": "用 AI 把索尼當年給維修人員校準 CRT 顯示器的 WinDAS 工具反編譯了。這個 2002 年的閉源 Windows 程式現在變成了可讀的 C++，還能重新編譯出和原版一樣的二進位。",
+    "ja": "ソニーがCRTモニターの校正に使っていた2002年のWinDASという閉源Windowsツールを、AIでデコンパイルして読みやすいC++にしたもの。元のバイナリを再ビルドできる。",
+    "ko": "소니가 CRT 모니터 보정에 쓰던 2002년 WinDAS라는 비공개 Windows 도구를 AI로 디컴파일해서 읽기 쉬운 C++로 만든 프로젝트. 원본 바이너리를 다시 빌드할 수 있다."
+  },
+  "Cloudiny/totk-ps5-recomp": {
+    "en": "Turns the Switch version of The Legend of Zelda: Tears of the Kingdom into a native PlayStation 5 game through static recompilation. You need your own dump; it adds higher resolutions, FSR frame generation, DualSense support and trophies.",
+    "zh-CN": "把 Switch 上的《塞尔达传说：王国之泪》通过静态重编译做成了能在 PlayStation 5 上原生运行的版本。需要自己提供游戏文件，支持更高分辨率、FSR 帧生成、DualSense 和奖杯。",
+    "zh-TW": "把 Switch 上的《薩爾達傳說：王國之淚》透過靜態重編譯做成了能在 PlayStation 5 上原生執行的版本。需要自己提供遊戲檔案，支援更高解析度、FSR 幀生成、DualSense 和獎盃。",
+    "ja": "Switch版『ゼルダの伝説 ティアーズ オブ ザ キングダム』を静的リコンパイルして、PlayStation 5でネイティブに動くようにしたもの。自分のダンプが必要。高解像度・FSRフレーム生成・DualSense・トロフィー対応。",
+    "ko": "스위치 버전의 젤다의 전설: 티어스 오브 더 킹덤을 정적 리컴파일로 PlayStation 5에서 네이티브로 돌아가게 만든 프로젝트. 본인 덤프가 필요하며 고해상도, FSR 프레임 생성, DualSense, 트로피를 지원한다."
   }
 }

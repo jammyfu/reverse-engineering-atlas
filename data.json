@@ -7238,5 +7238,21 @@
     "https://github.com/FrankHardman/Recompiled-At-Dawn",
     "No",
     "Static recompilation of God of War: Origins Collection (PS3 US, Chains of Olympus + Ghost of Sparta) to native Windows x64 with Direct3D 12, up to 5K, FSR/DLSS options. Requires your own decrypted disc."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Shank-Mods/WinDAS-Decomp",
+    "https://github.com/Shank-Mods/WinDAS-Decomp",
+    "No",
+    "AI-assisted matching decompilation of Sony WinDAS (2002), the Windows CRT monitor calibration and service tool. Readable C++ that rebuilds the original binary. Bring your own copy for assets and dongle bits."
+  ],
+  [
+    "switch",
+    "remake",
+    "Cloudiny/totk-ps5-recomp",
+    "https://github.com/Cloudiny/totk-ps5-recomp",
+    "No",
+    "Static AArch64→x86_64 recompilation of The Legend of Zelda: Tears of the Kingdom (Switch) to native PlayStation 5 with Vulkan, FSR 3.1 Frame Generation, DualSense, and trophies. Build from your own dump."
   ]
 ]
