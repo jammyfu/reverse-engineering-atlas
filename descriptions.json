@@ -6347,5 +6347,61 @@
     "zh-TW": "把 Switch 上的《薩爾達傳說：王國之淚》透過靜態重編譯做成了能在 PlayStation 5 上原生執行的版本。需要自己提供遊戲檔案，支援更高解析度、FSR 幀生成、DualSense 和獎盃。",
     "ja": "Switch版『ゼルダの伝説 ティアーズ オブ ザ キングダム』を静的リコンパイルして、PlayStation 5でネイティブに動くようにしたもの。自分のダンプが必要。高解像度・FSRフレーム生成・DualSense・トロフィー対応。",
     "ko": "스위치 버전의 젤다의 전설: 티어스 오브 더 킹덤을 정적 리컴파일로 PlayStation 5에서 네이티브로 돌아가게 만든 프로젝트. 본인 덤프가 필요하며 고해상도, FSR 프레임 생성, DualSense, 트로피를 지원한다."
+  },
+  "Borderlands 2 decomp": {
+    "en": "Reverse engineering of Borderlands 2 for Windows: symbol maps, layout notes, and image verification. Bring your own install.",
+    "zh-CN": "《无主之地 2》Windows 版的逆向工程：符号映射、布局笔记和镜像验证。需要自备游戏安装。",
+    "zh-TW": "《邊緣禁地 2》Windows 版的逆向工程：符號映射、佈局筆記和鏡像驗證。需要自備遊戲安裝。",
+    "ja": "Borderlands 2 Windows版のリバースエンジニアリング：シンボルマップ、レイアウトノート、イメージ検証。自分でインストールが必要。",
+    "ko": "Borderlands 2 Windows 버전 리버스 엔지니어링: 심볼 맵, 레이아웃 노트, 이미지 검증. 직접 설치 필요."
+  },
+  "Gouki": {
+    "en": "Reverse-engineering tools and notes for Capcom CPS2 fighting games. Reads original ROMs to extract animations, sprites, hitboxes, and frame data. Vampire Savior is the most complete.",
+    "zh-CN": "卡普空 CPS2 格斗游戏的逆向工具和笔记。读取原始 ROM 提取动画、精灵、碰撞框和帧数据。吸血鬼救世主完成度最高。",
+    "zh-TW": "卡普空 CPS2 格鬥遊戲的逆向工具和筆記。讀取原始 ROM 提取動畫、精靈、碰撞框和幀數據。吸血鬼救世主完成度最高。",
+    "ja": "カプコン CPS2 格闘ゲーム向けのリバースエンジニアリングツールとノート。オリジナル ROM を読み込み、アニメーション、スプライト、ヒットボックス、フレームデータを抽出。ヴァンパイアセイヴァーが最も完成度が高い。",
+    "ko": "캡콤 CPS2 격투 게임용 리버스 엔지니어링 도구와 노트. 원본 ROM을 읽어 애니메이션, 스프라이트, 히트박스, 프레임 데이터를 추출. 뱀파이어 세이비어가 가장 완성도가 높음."
+  },
+  "Phobos": {
+    "en": "Vampire Savior (CPS2) training mode, RAM map, and reverse-engineering tools.",
+    "zh-CN": "吸血鬼救世主（CPS2）的训练模式、RAM 映射和逆向工程工具。",
+    "zh-TW": "吸血鬼救世主（CPS2）的訓練模式、RAM 映射和逆向工程工具。",
+    "ja": "ヴァンパイアセイヴァー（CPS2）のトレーニングモード、RAM マップ、リバースエンジニアリングツール。",
+    "ko": "뱀파이어 세이비어(CPS2) 트레이닝 모드, RAM 맵, 리버스 엔지니어링 도구."
+  },
+  "DMS3 firmware analysis": {
+    "en": "Reverse engineering and decompilation of DMS3 PS2 modchip firmware 2.4 Beta 7: LFSR flash image, kernel patch, EELOAD, config menu, and FPGA notes.",
+    "zh-CN": "DMS3 PS2 改装芯片固件 2.4 Beta 7 的逆向工程和反编译：LFSR 闪存镜像、内核补丁、EELOAD、配置菜单和 FPGA 笔记。",
+    "zh-TW": "DMS3 PS2 改裝晶片韌體 2.4 Beta 7 的逆向工程和反編譯：LFSR 快閃記憶體映像、核心補丁、EELOAD、配置選單和 FPGA 筆記。",
+    "ja": "DMS3 PS2 モッドチップファームウェア 2.4 Beta 7 のリバースエンジニアリングとデコンパイル：LFSR フラッシュイメージ、カーネルパッチ、EELOAD、設定メニュー、FPGA ノート。",
+    "ko": "DMS3 PS2 모드칩 펌웨어 2.4 Beta 7 리버스 엔지니어링 및 디컴파일: LFSR 플래시 이미지, 커널 패치, EELOAD, 설정 메뉴, FPGA 노트."
+  },
+  "OhMyBinary": {
+    "en": "Portable Windows reverse-engineering IDE with verified SSA-C99/ARM64 decompiler, 100% static Guided Symbolic deobfuscator, built-in MCP server, and Win32 x64 debugger.",
+    "zh-CN": "便携式 Windows 逆向工程 IDE，带有经过验证的 SSA-C99/ARM64 反编译器、100% 静态引导符号去混淆器、内置 MCP 服务器和 Win32 x64 调试器。",
+    "zh-TW": "便攜式 Windows 逆向工程 IDE，帶有經過驗證的 SSA-C99/ARM64 反編譯器、100% 靜態引導符號去混淆器、內建 MCP 伺服器和 Win32 x64 除錯器。",
+    "ja": "検証済み SSA-C99/ARM64 デコンパイラ、100% 静的 Guided Symbolic 難読化解除、内蔵 MCP サーバー、Win32 x64 デバッガを備えたポータブル Windows リバースエンジニアリング IDE。",
+    "ko": "검증된 SSA-C99/ARM64 디컴파일러, 100% 정적 Guided Symbolic 난독화 해제, 내장 MCP 서버, Win32 x64 디버거를 갖춘 휴대용 Windows 리버스 엔지니어링 IDE."
+  },
+  "open-mt7927-fw": {
+    "en": "Open clean-room reverse-engineering and minimal-responder firmware for the MediaTek MT7927/MT6639 (Filogic 380) WiFi 7 combo. Real Wi-Fi under the stock mt7925e driver.",
+    "zh-CN": "联发科 MT7927/MT6639（Filogic 380）WiFi 7 组合芯片的开源洁净室逆向工程和最小响应固件。在原版 mt7925e 驱动下实现真正的 Wi-Fi。",
+    "zh-TW": "聯發科 MT7927/MT6639（Filogic 380）WiFi 7 組合晶片的開源潔淨室逆向工程和最小回應韌體。在原版 mt7925e 驅動下實現真正的 Wi-Fi。",
+    "ja": "MediaTek MT7927/MT6639（Filogic 380）WiFi 7 コンボ向けのオープンなクリーンルームリバースエンジニアリングと最小レスポンダーファームウェア。純正 mt7925e ドライバ下で実際の Wi-Fi を実現。",
+    "ko": "MediaTek MT7927/MT6639(Filogic 380) WiFi 7 콤보용 오픈 클린룸 리버스 엔지니어링 및 최소 응답 펌웨어. 순정 mt7925e 드라이버에서 실제 Wi-Fi 구현."
+  },
+  "dynacord-usb-linux": {
+    "en": "Clean-room reverse engineering and Linux Rust driver for the Dynacord PowerMate 3 / CMS 3 USB Digital Audio & MIDI Interface.",
+    "zh-CN": "Dynacord PowerMate 3 / CMS 3 USB 数字音频与 MIDI 接口的洁净室逆向工程和 Linux Rust 驱动。",
+    "zh-TW": "Dynacord PowerMate 3 / CMS 3 USB 數位音訊與 MIDI 介面的潔淨室逆向工程和 Linux Rust 驅動。",
+    "ja": "Dynacord PowerMate 3 / CMS 3 USB デジタルオーディオ＆MIDI インターフェース向けのクリーンルームリバースエンジニアリングと Linux Rust ドライバ。",
+    "ko": "Dynacord PowerMate 3 / CMS 3 USB 디지털 오디오 및 MIDI 인터페이스용 클린룸 리버스 엔지니어링 및 Linux Rust 드라이버."
+  },
+  "dooya-nobily-cc1101": {
+    "en": "Reverse-engineering the Dooya/Nobily (PR5) 433 MHz roller-shutter protocol, with an ESP32 + CC1101 sniffer, sender and web-UI firmware.",
+    "zh-CN": "Dooya/Nobily（PR5）433 MHz 卷帘门协议的逆向工程，带 ESP32 + CC1101 嗅探器、发送器和 Web UI 固件。",
+    "zh-TW": "Dooya/Nobily（PR5）433 MHz 捲簾門協議的逆向工程，帶 ESP32 + CC1101 嗅探器、發送器和 Web UI 韌體。",
+    "ja": "Dooya/Nobily（PR5）433 MHz ローラーシャッタープロトコルのリバースエンジニアリング。ESP32 + CC1101 スニッファー、送信機、Web UI ファームウェア付き。",
+    "ko": "Dooya/Nobily(PR5) 433 MHz 롤러 셔터 프로토콜 리버스 엔지니어링. ESP32 + CC1101 스니퍼, 송신기, 웹 UI 펌웨어 포함."
   }
 }
