@@ -6403,5 +6403,26 @@
     "zh-TW": "Dooya/Nobily（PR5）433 MHz 捲簾門協議的逆向工程，帶 ESP32 + CC1101 嗅探器、發送器和 Web UI 韌體。",
     "ja": "Dooya/Nobily（PR5）433 MHz ローラーシャッタープロトコルのリバースエンジニアリング。ESP32 + CC1101 スニッファー、送信機、Web UI ファームウェア付き。",
     "ko": "Dooya/Nobily(PR5) 433 MHz 롤러 셔터 프로토콜 리버스 엔지니어링. ESP32 + CC1101 스니퍼, 송신기, 웹 UI 펌웨어 포함."
+  },
+  "ITC-Recomp (Import Tuner Challenge)": {
+    "en": "Turns the closed-source Xbox 360 racing game Import Tuner Challenge into a free native Windows and Linux program you can run after providing your own game copy. Started as a static recompilation with ReXGlue and now has its own Vulkan and Direct3D renderers, including experimental ray tracing.",
+    "zh-CN": "把闭源的 Xbox 360 赛车游戏《Import Tuner Challenge》重写成可以在 Windows 和 Linux 上原生运行的免费程序，你需要自己提供游戏文件。最初用 ReXGlue 做静态重编译，现在有独立的 Vulkan 和 Direct3D 渲染器，还带实验性光线追踪。",
+    "zh-TW": "把閉源的 Xbox 360 賽車遊戲《Import Tuner Challenge》重寫成可以在 Windows 和 Linux 上原生執行的免費程式，你需要自己提供遊戲檔案。最初用 ReXGlue 做靜態重編譯，現在有獨立的 Vulkan 和 Direct3D 渲染器，還帶實驗性光線追蹤。",
+    "ja": "クローズドソースの Xbox 360 レースゲーム『Import Tuner Challenge』を、自分のゲームデータを用意すれば Windows と Linux でネイティブに動く無料プログラムに。最初は ReXGlue による静的再コンパイルで始まり、今は独自の Vulkan / Direct3D レンダラーと実験的レイトレーシング付き。",
+    "ko": "폐쇄 소스 Xbox 360 레이싱 게임 Import Tuner Challenge를 자신의 게임 파일을 제공하면 Windows와 Linux에서 네이티브로 실행되는 무료 프로그램으로 바꿨습니다. ReXGlue로 정적 재컴파일로 시작했고, 지금은 독립적인 Vulkan/Direct3D 렌더러와 실험적 레이 트레이싱이 있습니다."
+  },
+  "ACFA-Recomp (Armored Core: For Answer)": {
+    "en": "Makes the closed-source Xbox 360 mech game Armored Core: For Answer run natively on Windows after you supply your own copy. Built with the ReXGlue static recompiler plus a custom launcher and optional DirectX 12 graphics upgrades.",
+    "zh-CN": "让闭源的 Xbox 360 机甲游戏《装甲核心：答案》在你自己提供游戏文件后能在 Windows 上原生运行。用 ReXGlue 静态重编译器做的，带独立启动器和可选的 DirectX 12 画质增强。",
+    "zh-TW": "讓閉源的 Xbox 360 機甲遊戲《裝甲核心：答案》在你自己提供遊戲檔案後能在 Windows 上原生執行。用 ReXGlue 靜態重編譯器做的，帶獨立啟動器和可選的 DirectX 12 畫質增強。",
+    "ja": "クローズドソースの Xbox 360 メカゲーム『アーマード・コア フォーアンサー』を、自分のコピーを用意すれば Windows でネイティブに動かせるように。ReXGlue による静的再コンパイル＋独自ランチャーとオプションの DirectX 12 グラフィック強化。",
+    "ko": "폐쇄 소스 Xbox 360 메카 게임 Armored Core: For Answer를 자신의 게임 파일을 제공하면 Windows에서 네이티브로 실행되게 했습니다. ReXGlue 정적 재컴파일러로 만들었고, 독립 런처와 선택적 DirectX 12 그래픽 업그레이드가 있습니다."
+  },
+  "Lucky & Wild Reloaded HD": {
+    "en": "Turns Namco's closed-source 1993 arcade game Lucky & Wild into a free native Windows program after you provide your own ROM set. The 68000 code is statically recompiled to C, with higher resolutions up to 4K, lightgun, controller and racing-wheel support.",
+    "zh-CN": "把南梦宫闭源的 1993 年街机游戏《Lucky & Wild》重写成免费的原生 Windows 程序，你需要自己提供 ROM。68000 代码被静态重编译成 C，支持最高 4K 分辨率、光枪、手柄和方向盘。",
+    "zh-TW": "把南夢宮閉源的 1993 年街機遊戲《Lucky & Wild》重寫成免費的原生 Windows 程式，你需要自己提供 ROM。68000 程式碼被靜態重編譯成 C，支援最高 4K 解析度、光槍、手把和方向盤。",
+    "ja": "ナムコのクローズドソース 1993 年アーケードゲーム『Lucky & Wild』を、自分の ROM を用意すれば無料のネイティブ Windows プログラムに。68000 コードを C に静的再コンパイルし、最大 4K、ライトガン、コントローラー、ステアリング対応。",
+    "ko": "남코의 폐쇄 소스 1993년 아케이드 게임 Lucky & Wild를 자신의 ROM을 제공하면 무료 네이티브 Windows 프로그램으로 바꿨습니다. 68000 코드를 C로 정적 재컴파일했고, 최대 4K, 라이트건, 컨트롤러, 레이싱 휠을 지원합니다."
   }
 }
