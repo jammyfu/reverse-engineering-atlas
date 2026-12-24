@@ -7342,5 +7342,53 @@
     "https://github.com/LUCKYnWILD/Lucky-and-Wild-Reloaded-HD",
     "No",
     "Static recompilation of Namco's 1993 arcade game Lucky & Wild (System 2) for Windows; 68000 to C, up to 4K, lightgun and wheel support."
+  ],
+  [
+    "tooling",
+    "",
+    "emirmrkaljevic/usb-rea",
+    "https://github.com/emirmrkaljevic/usb-rea",
+    "No",
+    "USB protocol reverse-engineering tool: infers commands from captures and generates open Python/libusb drivers. CLI + MCP."
+  ],
+  [
+    "pc",
+    "decomp",
+    "isledecomp/racers-portable",
+    "https://github.com/isledecomp/racers-portable",
+    "No",
+    "Portable cross-platform version of LEGO Racers (1999) based on its matching decompilation. Runs on modern OSes and web."
+  ],
+  [
+    "pc",
+    "decomp",
+    "momusdigital/f4_decomp",
+    "https://github.com/momusdigital/f4_decomp",
+    "No",
+    "Nearly complete matching decompilation of Fallout 4 (PC 1.10.163). Source only; bring your own game."
+  ],
+  [
+    "wii",
+    "decomp",
+    "doldecomp/brawl",
+    "https://github.com/doldecomp/brawl",
+    "No",
+    "Work-in-progress matching decompilation of Super Smash Bros. Brawl (Wii). Requires your own disc."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "no-thanks-bro/resident-evil-4-decomp",
+    "https://github.com/no-thanks-bro/resident-evil-4-decomp",
+    "No",
+    "Complete matching decompilation of Resident Evil 4 (PS2 USA). Byte-identical rebuild of main exe and modules."
+  ],
+  [
+    "pc",
+    "decomp",
+    "majbal87/silent-hill-4-decomp",
+    "https://github.com/majbal87/silent-hill-4-decomp",
+    "No",
+    "Matching decompilation of Silent Hill 4: The Room (PC GOG). Rebuilds the executable byte-for-byte from source."
   ]
 ]

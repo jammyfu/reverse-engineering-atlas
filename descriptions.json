@@ -6424,5 +6424,47 @@
     "zh-TW": "把南夢宮閉源的 1993 年街機遊戲《Lucky & Wild》重寫成免費的原生 Windows 程式，你需要自己提供 ROM。68000 程式碼被靜態重編譯成 C，支援最高 4K 解析度、光槍、手把和方向盤。",
     "ja": "ナムコのクローズドソース 1993 年アーケードゲーム『Lucky & Wild』を、自分の ROM を用意すれば無料のネイティブ Windows プログラムに。68000 コードを C に静的再コンパイルし、最大 4K、ライトガン、コントローラー、ステアリング対応。",
     "ko": "남코의 폐쇄 소스 1993년 아케이드 게임 Lucky & Wild를 자신의 ROM을 제공하면 무료 네이티브 Windows 프로그램으로 바꿨습니다. 68000 코드를 C로 정적 재컴파일했고, 최대 4K, 라이트건, 컨트롤러, 레이싱 휠을 지원합니다."
+  },
+  "emirmrkaljevic/usb-rea": {
+    "en": "Reads USB traffic captures from closed-source vendor Windows apps and figures out the protocol, then writes a free open-source Python driver you can use on Linux.",
+    "zh-CN": "读取闭源 Windows 厂商软件的 USB 抓包，推断出通信协议，并生成可在 Linux 上使用的免费开源 Python 驱动。",
+    "zh-TW": "讀取閉源 Windows 廠商軟體的 USB 抓包，推斷出通訊協定，並產生可在 Linux 上使用的免費開源 Python 驅動。",
+    "ja": "クローズドソースの Windows ベンダーアプリの USB キャプチャからプロトコルを推測し、Linux で使える無料オープンソースの Python ドライバを生成する。",
+    "ko": "폐쇄 소스 Windows 벤더 앱의 USB 캡처를 읽어 프로토콜을 추론한 뒤, Linux에서 쓸 수 있는 무료 오픈소스 Python 드라이버를 생성한다."
+  },
+  "isledecomp/racers-portable": {
+    "en": "A modern portable rebuild of the 1999 PC game LEGO Racers, based on its matching decompilation, that runs natively on Windows, Mac, Linux and even in the browser.",
+    "zh-CN": "基于 LEGO Racers（1999 年 PC 游戏）的逐字节匹配反编译，重写的现代跨平台版本，可在 Windows、Mac、Linux 甚至浏览器中原生运行。",
+    "zh-TW": "基於 LEGO Racers（1999 年 PC 遊戲）的逐位元組匹配反編譯，重寫的現代跨平台版本，可在 Windows、Mac、Linux 甚至瀏覽器中原生執行。",
+    "ja": "1999年のPCゲーム LEGO Racers のバイト一致デコンパイルを基にした、Windows・Mac・Linux・ブラウザでネイティブに動く現代的な移植版。",
+    "ko": "1999년 PC 게임 LEGO Racers의 바이트 단위 매칭 디컴파일을 기반으로 한, Windows·Mac·Linux·브라우저에서 네이티브로 돌아가는 현대적 이식판."
+  },
+  "momusdigital/f4_decomp": {
+    "en": "Nearly complete matching decompilation of the closed-source PC game Fallout 4 (version 1.10.163), turning the executable back into C++ source that rebuilds byte-for-byte.",
+    "zh-CN": "把闭源 PC 游戏《辐射4》（1.10.163 版）几乎完整地逐字节反编译回 C++ 源代码，重新编译后与原版机器码一致。",
+    "zh-TW": "把閉源 PC 遊戲《異塵餘生4》（1.10.163 版）幾乎完整地逐位元組反編譯回 C++ 原始碼，重新編譯後與原版機器碼一致。",
+    "ja": "クローズドソースのPCゲーム Fallout 4（1.10.163）をほぼ完全にバイト一致で C++ ソースに戻し、再コンパイルすると元の機械語と一致する。",
+    "ko": "폐쇄 소스 PC 게임 폴아웃 4(1.10.163)를 거의 완전히 바이트 단위로 C++ 소스로 되돌려, 다시 컴파일하면 원본 기계어와 일치한다."
+  },
+  "doldecomp/brawl": {
+    "en": "Work-in-progress matching decompilation of the closed-source Wii game Super Smash Bros. Brawl, rebuilding its code from C source that matches the original binary.",
+    "zh-CN": "正在进行的《任天堂明星大乱斗X》（Wii 闭源游戏）逐字节匹配反编译，用 C 源代码重建与原版一致的程序。",
+    "zh-TW": "正在進行的《任天堂明星大亂鬥X》（Wii 閉源遊戲）逐位元組匹配反編譯，用 C 原始碼重建與原版一致的程式。",
+    "ja": "クローズドソースの Wii ゲーム 大乱闘スマッシュブラザーズX の進行中バイト一致デコンパイル。C ソースから元のバイナリと一致するコードを再構築する。",
+    "ko": "폐쇄 소스 Wii 게임 슈퍼 스매시 브라더스 X의 진행 중인 바이트 매칭 디컴파일. C 소스로 원본 바이너리와 일치하는 코드를 재구성한다."
+  },
+  "no-thanks-bro/resident-evil-4-decomp": {
+    "en": "Complete matching decompilation of the closed-source PS2 game Resident Evil 4 (USA), producing C++ that rebuilds the main executable and all code modules byte-for-byte.",
+    "zh-CN": "把闭源 PS2 游戏《生化危机4》（美版）完整地逐字节反编译成 C++，重新编译后主程序和所有代码模块与原版完全一致。",
+    "zh-TW": "把閉源 PS2 遊戲《惡靈古堡4》（美版）完整地逐位元組反編譯成 C++，重新編譯後主程式和所有程式碼模組與原版完全一致。",
+    "ja": "クローズドソースの PS2 ゲーム バイオハザード4（USA）を完全にバイト一致で C++ にデコンパイルし、メイン実行ファイルと全コードモジュールを再構築する。",
+    "ko": "폐쇄 소스 PS2 게임 바이오하자드 4(미국판)를 완전히 바이트 단위로 C++로 디컴파일하여, 메인 실행 파일과 모든 코드 모듈을 원본과 동일하게 재구성한다."
+  },
+  "majbal87/silent-hill-4-decomp": {
+    "en": "Matching decompilation of the closed-source PC game Silent Hill 4: The Room (GOG version), turning the executable back into C/C++ that rebuilds it byte-for-byte.",
+    "zh-CN": "把闭源 PC 游戏《寂静岭4：密室》（GOG 版）逐字节反编译回 C/C++ 源代码，重新编译后与原版可执行文件完全一致。",
+    "zh-TW": "把閉源 PC 遊戲《沉默之丘4：密室》（GOG 版）逐位元組反編譯回 C/C++ 原始碼，重新編譯後與原版執行檔完全一致。",
+    "ja": "クローズドソースの PC ゲーム サイレントヒル4: ザ・ルーム（GOG版）をバイト一致で C/C++ にデコンパイルし、実行ファイルを再構築する。",
+    "ko": "폐쇄 소스 PC 게임 사일런트 힐 4: 더 룸(GOG 버전)을 바이트 단위로 C/C++로 디컴파일하여 실행 파일을 원본과 동일하게 재구성한다."
   }
 }
