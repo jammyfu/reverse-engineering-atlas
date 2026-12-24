@@ -7390,5 +7390,29 @@
     "https://github.com/majbal87/silent-hill-4-decomp",
     "No",
     "Matching decompilation of Silent Hill 4: The Room (PC GOG). Rebuilds the executable byte-for-byte from source."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "SomeoneIsWorking/crash3-decomp",
+    "https://github.com/SomeoneIsWorking/crash3-decomp",
+    "No",
+    "Crash Bandicoot: Warped (PS1, USA) decompilation with splat config, symbol map and RE notes. Bring your own disc."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "SomeoneIsWorking/toystory2-decomp",
+    "https://github.com/SomeoneIsWorking/toystory2-decomp",
+    "No",
+    "Toy Story 2: Buzz Lightyear to the Rescue! (PS1, USA) decompilation setup with splat. Bring your own disc."
+  ],
+  [
+    "ps2",
+    "remake",
+    "DabDavis/eqoa-rust-client-vanilla",
+    "https://github.com/DabDavis/eqoa-rust-client-vanilla",
+    "No",
+    "Native Rust client for EverQuest Online Adventures: Frontiers, ported from the matching decomp. No game data included."
   ]
 ]

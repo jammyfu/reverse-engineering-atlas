@@ -6466,5 +6466,26 @@
     "zh-TW": "把閉源 PC 遊戲《沉默之丘4：密室》（GOG 版）逐位元組反編譯回 C/C++ 原始碼，重新編譯後與原版執行檔完全一致。",
     "ja": "クローズドソースの PC ゲーム サイレントヒル4: ザ・ルーム（GOG版）をバイト一致で C/C++ にデコンパイルし、実行ファイルを再構築する。",
     "ko": "폐쇄 소스 PC 게임 사일런트 힐 4: 더 룸(GOG 버전)을 바이트 단위로 C/C++로 디컴파일하여 실행 파일을 원본과 동일하게 재구성한다."
+  },
+  "SomeoneIsWorking/crash3-decomp": {
+    "en": "Early decompilation of the closed-source PS1 game Crash Bandicoot: Warped, with splat setup and symbol map (bring your own disc)",
+    "zh-CN": "针对闭源 PS1 游戏《古惑狼 3：扭曲》的早期反编译，包含 splat 配置和符号表（需自备光盘）",
+    "zh-TW": "針對閉源 PS1 遊戲《古惑狼 3：扭曲》的早期反編譯，包含 splat 配置和符號表（需自備光碟）",
+    "ja": "クローズドソースの PS1 ゲーム『クラッシュ・バンディクー3 ブッとび! 世界一周』の初期逆コンパイル。splat 設定とシンボルマップ付き（ディスクは各自用意）",
+    "ko": "폐쇄 소스 PS1 게임 Crash Bandicoot: Warped의 초기 디컴파일. splat 설정과 심볼 맵 포함 (디스크는 직접 준비)"
+  },
+  "SomeoneIsWorking/toystory2-decomp": {
+    "en": "Decompilation setup for the closed-source PS1 game Toy Story 2: Buzz Lightyear to the Rescue!, using splat (bring your own disc)",
+    "zh-CN": "针对闭源 PS1 游戏《玩具总动员 2：巴斯光年拯救行动》的反编译设置，使用 splat（需自备光盘）",
+    "zh-TW": "針對閉源 PS1 遊戲《玩具總動員 2：巴斯光年拯救行動》的反編譯設置，使用 splat（需自備光碟）",
+    "ja": "クローズドソースの PS1 ゲーム『トイ・ストーリー2 バズ・ライトイヤー レスキュー!』の逆コンパイル設定。splat 使用（ディスクは各自用意）",
+    "ko": "폐쇄 소스 PS1 게임 Toy Story 2: Buzz Lightyear to the Rescue!의 디컴파일 설정. splat 사용 (디스크는 직접 준비)"
+  },
+  "DabDavis/eqoa-rust-client-vanilla": {
+    "en": "Native Rust client that reimplements the closed-source PS2 game EverQuest Online Adventures: Frontiers, based on its matching decompilation (no game data included)",
+    "zh-CN": "用 Rust 从零重写的闭源 PS2 游戏《无尽的任务：在线冒险：前线》原生客户端，基于其匹配反编译（不含游戏数据）",
+    "zh-TW": "用 Rust 從零重寫的閉源 PS2 遊戲《無盡的任務：在線冒險：前線》原生客戶端，基於其匹配反編譯（不含遊戲資料）",
+    "ja": "マッチング逆コンパイルに基づく、クローズドソースの PS2 ゲーム『EverQuest Online Adventures: Frontiers』のネイティブ Rust クライアント（ゲームデータなし）",
+    "ko": "매칭 디컴파일을 기반으로 한 폐쇄 소스 PS2 게임 EverQuest Online Adventures: Frontiers의 네이티브 Rust 클라이언트 (게임 데이터 없음)"
   }
 }
