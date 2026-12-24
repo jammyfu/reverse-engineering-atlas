@@ -6,7 +6,7 @@
 
 逆解析プロジェクト、ツール、エージェントのワークフローを対象・プラットフォーム・技術別に整理したカタログです。ゲームの逆コンパイルと再コンパイル、アプリの再実装、Android・JavaScript 解析、プロトコル、ファームウェアの既存成果を探せます。
 
-**924 件の項目 · 918 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
+**925 件の項目 · 919 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
 
 Switch 2 は編集上の優先項目であり、人気の実測順位ではありません。各分類は既存の累計 Star スナップショット順で、リアルタイムのトレンドではありません。取得日時は未記録、件数不明の項目は末尾です。全項目を保持しています。
 
@@ -407,7 +407,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 </table>
 
 <details>
-<summary>このカテゴリをすべて表示 (+14)</summary>
+<summary>このカテゴリをすべて表示 (+15)</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
@@ -425,6 +425,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td></td><td><a href="https://github.com/RetroReversing/brunswickbowling-n64-decomp"><b>Brunswick Bowling N64 decomp</b></a></td><td>decompdecompを使ったBrunswick Bowling（N64）のAI支援マッチング逆コンパイル。</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/a-bugs-life-n64-decomp"><b>A Bug&#x27;s Life N64 decomp</b></a></td><td>decompdecompを使ったA Bug&#x27;s Life（N64）のAI支援マッチング逆コンパイル。</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/new-tetris-n64-decomp"><b>new-tetris-n64-decomp</b></a><br><sub>RetroReversing</sub></td><td>N64 のパズルゲーム『ニューテトリス』のマッチング逆コンパイル。ほとんどの関数が元のマシンコードとバイト単位で一致する C になっている。</td></tr>
+<tr><td><a href="https://github.com/PandaPandel/Resident-Evil-2-N64-Decomp"><img src="https://opengraph.githubassets.com/1/PandaPandel/Resident-Evil-2-N64-Decomp" width="160" alt="PandaPandel/Resident-Evil-2-N64-Decomp"></a></td><td><a href="https://github.com/PandaPandel/Resident-Evil-2-N64-Decomp"><b>Resident-Evil-2-N64-Decomp</b></a><br><sub>PandaPandel</sub></td><td>ニンテンドー64版『バイオハザード2』（北米版1.0）の完全なマッチングデコンパイル。AIの支援で作成。全3,898関数をC・C++と原作者のアセンブリからビルドし、ROMをバイト単位で再現。ゲームROMは含まれません。</td></tr>
 </table>
 
 </details>

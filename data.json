@@ -7390,5 +7390,13 @@
     "https://github.com/majbal87/silent-hill-4-decomp",
     "No",
     "Matching decompilation of Silent Hill 4: The Room (PC GOG). Rebuilds the executable byte-for-byte from source."
+  ],
+  [
+    "n64",
+    "decomp",
+    "PandaPandel/Resident-Evil-2-N64-Decomp",
+    "https://github.com/PandaPandel/Resident-Evil-2-N64-Decomp",
+    "No",
+    "Complete matching decompilation of Resident Evil 2 (N64, USA 1.0); AI-assisted. C and C++ source rebuilds the ROM byte for byte. Bring your own ROM."
   ]
 ]
