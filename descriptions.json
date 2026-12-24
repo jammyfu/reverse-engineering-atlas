@@ -6466,5 +6466,12 @@
     "zh-TW": "把閉源 PC 遊戲《沉默之丘4：密室》（GOG 版）逐位元組反編譯回 C/C++ 原始碼，重新編譯後與原版執行檔完全一致。",
     "ja": "クローズドソースの PC ゲーム サイレントヒル4: ザ・ルーム（GOG版）をバイト一致で C/C++ にデコンパイルし、実行ファイルを再構築する。",
     "ko": "폐쇄 소스 PC 게임 사일런트 힐 4: 더 룸(GOG 버전)을 바이트 단위로 C/C++로 디컴파일하여 실행 파일을 원본과 동일하게 재구성한다."
+  },
+  "PandaPandel/Resident-Evil-2-N64-Decomp": {
+    "en": "Complete matching decompilation of Resident Evil 2 on the Nintendo 64 (USA 1.0), made with AI assistance. All 3,898 functions build from C, C++ and the original authors' assembly and rebuild the ROM byte for byte; no game ROM included.",
+    "zh-CN": "任天堂64版《生化危机2》（美版1.0）的完整匹配反编译，借助AI完成。全部3,898个函数由C、C++和原作者的汇编构建，可逐字节重建ROM；不含游戏ROM。",
+    "zh-TW": "任天堂64版《惡靈古堡2》（美版1.0）的完整匹配反編譯，借助AI完成。全部3,898個函式由C、C++和原作者的組合語言建置，可逐位元組重建ROM；不含遊戲ROM。",
+    "ja": "ニンテンドー64版『バイオハザード2』（北米版1.0）の完全なマッチングデコンパイル。AIの支援で作成。全3,898関数をC・C++と原作者のアセンブリからビルドし、ROMをバイト単位で再現。ゲームROMは含まれません。",
+    "ko": "닌텐도 64판 『바이오하자드 2』(북미판 1.0)의 완전한 매칭 디컴파일. AI의 도움으로 제작. 3,898개 함수 전부를 C, C++와 원저자의 어셈블리로 빌드해 ROM을 바이트 단위로 재현. 게임 ROM은 포함되지 않음."
   }
 }

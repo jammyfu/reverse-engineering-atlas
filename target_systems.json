@@ -6163,6 +6163,12 @@
       "kind": "research",
       "source": "catalog",
       "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "PandaPandel/Resident-Evil-2-N64-Decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
     }
   }
 }

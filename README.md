@@ -6,7 +6,7 @@
 
 A curated map of reverse-engineering projects, tools and agent workflows. Find existing work before starting your own: game decompilations and recompilations, application reimplementations, Android and JavaScript analysis, protocols, firmware and supporting tools.
 
-**924 catalog entries · 918 GitHub repositories · 10 skill workflows · 5 README languages**
+**925 catalog entries · 919 GitHub repositories · 10 skill workflows · 5 README languages**
 
 Switch 2 is an editorial priority, not a measured popularity claim. Within each section, projects use the existing cumulative Star snapshot, not live trending data. The snapshot has no capture timestamp; missing counts sort last. All entries remain available below.
 
@@ -407,7 +407,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+14)</summary>
+<summary>Browse the complete category (+15)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
@@ -425,6 +425,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td></td><td><a href="https://github.com/RetroReversing/brunswickbowling-n64-decomp"><b>Brunswick Bowling N64 decomp</b></a></td><td>AI-assisted matching decompilation of Brunswick Bowling for the Nintendo 64, started with decompdecomp.</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/a-bugs-life-n64-decomp"><b>A Bug&#x27;s Life N64 decomp</b></a></td><td>AI-assisted matching decompilation of A Bug&#x27;s Life for the Nintendo 64, started with decompdecomp.</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/new-tetris-n64-decomp"><b>new-tetris-n64-decomp</b></a><br><sub>RetroReversing</sub></td><td>A matching decompilation of the Nintendo 64 puzzle game New Tetris. Most functions now compile to exactly the same machine code as the original.</td></tr>
+<tr><td><a href="https://github.com/PandaPandel/Resident-Evil-2-N64-Decomp"><img src="https://opengraph.githubassets.com/1/PandaPandel/Resident-Evil-2-N64-Decomp" width="160" alt="PandaPandel/Resident-Evil-2-N64-Decomp"></a></td><td><a href="https://github.com/PandaPandel/Resident-Evil-2-N64-Decomp"><b>Resident-Evil-2-N64-Decomp</b></a><br><sub>PandaPandel</sub></td><td>Complete matching decompilation of Resident Evil 2 on the Nintendo 64 (USA 1.0), made with AI assistance. All 3,898 functions build from C, C++ and the original authors&#x27; assembly and rebuild the ROM byte for byte; no game ROM included.</td></tr>
 </table>
 
 </details>

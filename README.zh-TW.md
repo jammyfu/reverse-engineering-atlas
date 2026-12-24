@@ -6,7 +6,7 @@
 
 依目標、平台與技術整理逆向專案、工具及 Agent 工作流程。開始實作前先查看既有成果：遊戲反編譯與重編譯、應用程式重新實作、Android 與 JavaScript 分析、協定、韌體及配套工具。
 
-**924 筆目錄記錄 · 918 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
+**925 筆目錄記錄 · 919 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
 
 Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內沿用累計 Star 快照排序，並非即時趨勢；原快照未記錄擷取時間，缺少數據者排在最後。所有項目皆保留。
 
@@ -407,7 +407,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+14)</summary>
+<summary>查看此分類的所有專案 (+15)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
@@ -425,6 +425,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td></td><td><a href="https://github.com/RetroReversing/brunswickbowling-n64-decomp"><b>Brunswick Bowling N64 decomp</b></a></td><td>用 decompdecomp 輔助的《Brunswick Bowling》（N64）逐位元組匹配反編譯。</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/a-bugs-life-n64-decomp"><b>A Bug&#x27;s Life N64 decomp</b></a></td><td>用 decompdecomp 輔助的《蟲蟲危機》（N64）逐位元組匹配反編譯。</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/new-tetris-n64-decomp"><b>new-tetris-n64-decomp</b></a><br><sub>RetroReversing</sub></td><td>任天堂 64 益智遊戲《新俄羅斯方塊》的匹配反編譯。大部分函式現在編譯出來的機器碼和原版完全一樣。</td></tr>
+<tr><td><a href="https://github.com/PandaPandel/Resident-Evil-2-N64-Decomp"><img src="https://opengraph.githubassets.com/1/PandaPandel/Resident-Evil-2-N64-Decomp" width="160" alt="PandaPandel/Resident-Evil-2-N64-Decomp"></a></td><td><a href="https://github.com/PandaPandel/Resident-Evil-2-N64-Decomp"><b>Resident-Evil-2-N64-Decomp</b></a><br><sub>PandaPandel</sub></td><td>任天堂64版《惡靈古堡2》（美版1.0）的完整匹配反編譯，借助AI完成。全部3,898個函式由C、C++和原作者的組合語言建置，可逐位元組重建ROM；不含遊戲ROM。</td></tr>
 </table>
 
 </details>

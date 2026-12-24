@@ -6,7 +6,7 @@
 
 역공학 프로젝트, 도구와 에이전트 작업 흐름을 대상·플랫폼·기술별로 모은 목록입니다. 게임 디컴파일과 리컴파일, 앱 재구현, Android·JavaScript 분석, 프로토콜과 펌웨어 분야에서 기존 작업을 먼저 찾아보세요.
 
-**목록 924개 · GitHub 저장소 918개 · skill 작업 흐름 10종 · README 5개 언어**
+**목록 925개 · GitHub 저장소 919개 · skill 작업 흐름 10종 · README 5개 언어**
 
 Switch 2는 편집상 우선순위이며 실측 인기 순위가 아닙니다. 분류 내에서는 기존 누적 Star 스냅샷을 사용하며 실시간 추세가 아닙니다. 수집 시각은 기록되지 않았으며 수치가 없는 항목은 마지막에 표시합니다. 모든 항목은 유지됩니다.
 
@@ -407,7 +407,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+14)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+15)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
@@ -425,6 +425,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td></td><td><a href="https://github.com/RetroReversing/brunswickbowling-n64-decomp"><b>Brunswick Bowling N64 decomp</b></a></td><td>decompdecomp로 시작한 Brunswick Bowling(N64) AI 지원 매칭 디컴파일.</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/a-bugs-life-n64-decomp"><b>A Bug&#x27;s Life N64 decomp</b></a></td><td>decompdecomp로 시작한 A Bug&#x27;s Life(N64) AI 지원 매칭 디컴파일.</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/new-tetris-n64-decomp"><b>new-tetris-n64-decomp</b></a><br><sub>RetroReversing</sub></td><td>닌텐도 64 퍼즐 게임 『뉴 테트리스』의 매칭 디컴파일. 대부분의 함수가 원본과 바이트 단위로 같은 머신 코드로 컴파일됨.</td></tr>
+<tr><td><a href="https://github.com/PandaPandel/Resident-Evil-2-N64-Decomp"><img src="https://opengraph.githubassets.com/1/PandaPandel/Resident-Evil-2-N64-Decomp" width="160" alt="PandaPandel/Resident-Evil-2-N64-Decomp"></a></td><td><a href="https://github.com/PandaPandel/Resident-Evil-2-N64-Decomp"><b>Resident-Evil-2-N64-Decomp</b></a><br><sub>PandaPandel</sub></td><td>닌텐도 64판 『바이오하자드 2』(북미판 1.0)의 완전한 매칭 디컴파일. AI의 도움으로 제작. 3,898개 함수 전부를 C, C++와 원저자의 어셈블리로 빌드해 ROM을 바이트 단위로 재현. 게임 ROM은 포함되지 않음.</td></tr>
 </table>
 
 </details>
