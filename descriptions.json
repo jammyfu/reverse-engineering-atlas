@@ -6487,5 +6487,40 @@
     "zh-TW": "用 Rust 從零重寫的閉源 PS2 遊戲《無盡的任務：在線冒險：前線》原生客戶端，基於其匹配反編譯（不含遊戲資料）",
     "ja": "マッチング逆コンパイルに基づく、クローズドソースの PS2 ゲーム『EverQuest Online Adventures: Frontiers』のネイティブ Rust クライアント（ゲームデータなし）",
     "ko": "매칭 디컴파일을 기반으로 한 폐쇄 소스 PS2 게임 EverQuest Online Adventures: Frontiers의 네이티브 Rust 클라이언트 (게임 데이터 없음)"
+  },
+  "Shank-Mods/SonyDAS-Decomp": {
+    "en": "AI-assisted decompilation that reconstructs Sony's old DOS monitor calibration tool SonyDAS into readable C++ that matches the original machine code",
+    "zh-CN": "用 AI 辅助反编译，把索尼老旧的 DOS 版显示器校准工具 SonyDAS 还原成可读的 C++，而且编译出来的机器码和原版一致",
+    "zh-TW": "用 AI 輔助反編譯，把索尼老舊的 DOS 版顯示器校準工具 SonyDAS 還原成可讀的 C++，而且編譯出來的機器碼和原版一致",
+    "ja": "AI 支援で、ソニーの古い DOS 用モニター調整ツール SonyDAS を、元の機械語と一致する読みやすい C++ に復元したプロジェクト",
+    "ko": "AI 지원으로 소니의 오래된 DOS용 모니터 보정 도구 SonyDAS를 원본 기계어와 일치하는 읽기 쉬운 C++로 복원한 프로젝트"
+  },
+  "castanhojfc/HogsOfWarRecomp": {
+    "en": "Static recompilation that turns the classic PlayStation turn-based strategy game Hogs of War into a native PC program with widescreen and faster loading",
+    "zh-CN": "把经典 PS1 回合制策略游戏《猪猪大战》(Hogs of War) 通过静态重编译做成原生 PC 版，支持宽屏和更快加载",
+    "zh-TW": "把經典 PS1 回合制策略遊戲《豬豬大戰》(Hogs of War) 透過靜態重編譯做成原生 PC 版，支援寬螢幕和更快載入",
+    "ja": "クラシックな PS1 ターン制戦略ゲーム『Hogs of War』を静的再コンパイルでネイティブ PC 版にし、ワイドスクリーンや高速ロードに対応",
+    "ko": "클래식 PS1 턴제 전략 게임 Hogs of War를 정적 재컴파일로 네이티브 PC 버전으로 만들고 와이드스크린과 빠른 로딩을 지원"
+  },
+  "ADHD-TISM/South-Park-Recomp": {
+    "en": "Early work on a static recompilation of the Nintendo 64 South Park game that runs natively on Windows without an emulator",
+    "zh-CN": "早期进行中的项目：把任天堂 64 上的《南方公园》通过静态重编译做成可以在 Windows 上原生运行的版本，不需要模拟器",
+    "zh-TW": "早期進行中的專案：把任天堂 64 上的《南方公園》透過靜態重編譯做成可以在 Windows 上原生執行的版本，不需要模擬器",
+    "ja": "N64 版『サウスパーク』を静的再コンパイルして、エミュレーターなしで Windows 上でネイティブ動作させる初期段階のプロジェクト",
+    "ko": "닌텐도 64 사우스 파크 게임을 정적 재컴파일하여 에뮬레이터 없이 Windows에서 네이티브로 실행되게 하는 초기 단계 프로젝트"
+  },
+  "ChunMargin/ac5recomp-android": {
+    "en": "Unofficial Android port of the Ace Combat 5 static recompilation that runs the PS2 game natively on phones using JIT and Vulkan",
+    "zh-CN": "《皇牌空战5》静态重编译的非官方安卓移植版，用 JIT 和 Vulkan 在手机上原生运行这款 PS2 游戏",
+    "zh-TW": "《皇牌空戰5》靜態重編譯的非官方安卓移植版，用 JIT 和 Vulkan 在手機上原生執行這款 PS2 遊戲",
+    "ja": "エースコンバット5の静的再コンパイルを Android に非公式移植し、JIT と Vulkan で PS2 ゲームをスマホ上でネイティブ実行",
+    "ko": "에이스 컴뱃 5 정적 재컴파일의 비공식 안드로이드 포트로, JIT와 Vulkan을 사용해 PS2 게임을 휴대폰에서 네이티브로 실행"
+  },
+  "Flankrat/RecompArch": {
+    "en": "A multi-console static recompiler with a friendly frontend that turns your own game discs into native PC programs, like a RetroArch for recomps",
+    "zh-CN": "一个带友好界面的多主机静态重编译器，可以把你自己的游戏光盘直接变成原生 PC 程序，类似专门做重编译的 RetroArch",
+    "zh-TW": "一個帶友好介面的多主機靜態重編譯器，可以把你自己的遊戲光碟直接變成原生 PC 程式，類似專門做重編譯的 RetroArch",
+    "ja": "自分のゲームディスクをネイティブ PC プログラムに変える、使いやすいフロントエンド付きのマルチコンソール静的再コンパイラ。再コンパイル版の RetroArch のようなもの",
+    "ko": "자신의 게임 디스크를 네이티브 PC 프로그램으로 바꾸는 친화적인 프론트엔드가 있는 멀티 콘솔 정적 재컴파일러. 재컴파일용 RetroArch 같은 도구"
   }
 }

@@ -6,7 +6,7 @@
 
 逆解析プロジェクト、ツール、エージェントのワークフローを対象・プラットフォーム・技術別に整理したカタログです。ゲームの逆コンパイルと再コンパイル、アプリの再実装、Android・JavaScript 解析、プロトコル、ファームウェアの既存成果を探せます。
 
-**927 件の項目 · 921 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
+**932 件の項目 · 926 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
 
 Switch 2 は編集上の優先項目であり、人気の実測順位ではありません。各分類は既存の累計 Star スナップショット順で、リアルタイムのトレンドではありません。取得日時は未記録、件数不明の項目は末尾です。全項目を保持しています。
 
@@ -890,7 +890,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 </table>
 
 <details>
-<summary>このカテゴリをすべて表示 (+79)</summary>
+<summary>このカテゴリをすべて表示 (+80)</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
@@ -973,6 +973,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td></td><td><a href="https://github.com/Zekken01/prey95-decomp"><b>prey95-decomp</b></a><br><sub>Zekken01</sub></td><td>1995年の Prey DOS プロトタイプ（クローズドソースの 3D Realms ゲーム）をバイト一致でデコンパイル</td></tr>
 <tr><td><a href="https://github.com/acortes085/faceoff-port-pc"><img src="images/badged/Face-Off-Amiga-to-PC-Port.webp" alt="Face-Off Amiga to PC Port (Windows)" width="160"></a></td><td><a href="https://github.com/acortes085/faceoff-port-pc"><b>Face-Off Amiga to PC Port</b></a></td><td>1991 年の Amiga アイスホッケーゲーム「Face-Off」のネイティブ Windows 移植。68000 コードを C で書き直し、必要な Amiga ハードウェア（画面、Blitter、サウンド）だけをエミュレートして同じ見た目と音に。</td></tr>
 <tr><td></td><td><a href="https://github.com/SomeoneIsWorking/bl2-decomp"><b>Borderlands 2 decomp</b></a></td><td>Borderlands 2 Windows版のリバースエンジニアリング：シンボルマップ、レイアウトノート、イメージ検証。自分でインストールが必要。</td></tr>
+<tr><td></td><td><a href="https://github.com/Shank-Mods/SonyDAS-Decomp"><b>SonyDAS-Decomp</b></a><br><sub>Shank-Mods</sub></td><td>AI 支援で、ソニーの古い DOS 用モニター調整ツール SonyDAS を、元の機械語と一致する読みやすい C++ に復元したプロジェクト</td></tr>
 </table>
 
 </details>
@@ -1284,7 +1285,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 </table>
 
 <details>
-<summary>このカテゴリをすべて表示 (+206)</summary>
+<summary>このカテゴリをすべて表示 (+207)</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
@@ -1445,6 +1446,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td></td><td><a href="https://github.com/760hdz-creator/Xbox360-Recomp-Tools"><b>Xbox360-Recomp-Tools</b></a><br><sub>760hdz-creator</sub></td><td>Xbox 360 ゲームを PC に静的再コンパイルするときに必要な共通ツール（ランタイム、ディスクツール、音声/GPU ヘルパーなど）をまとめたオープンキット。</td></tr>
 <tr><td></td><td><a href="https://github.com/txchen/cpp2cs"><b>cpp2cs</b></a><br><sub>txchen</sub></td><td>Unity IL2CPP のゲームバイナリから検証済みの C# ソースを実行せずに復元する</td></tr>
 <tr><td></td><td><a href="https://github.com/hammerill/universal-decompiler"><b>universal-decompiler</b></a><br><sub>hammerill</sub></td><td>AIエージェント向けのスキルとCLIで、所有する任意のバイナリをビルド可能なC++ソースコードに逆エンジニアリングする。</td></tr>
+<tr><td></td><td><a href="https://github.com/Flankrat/RecompArch"><b>RecompArch</b></a><br><sub>Flankrat</sub></td><td>自分のゲームディスクをネイティブ PC プログラムに変える、使いやすいフロントエンド付きのマルチコンソール静的再コンパイラ。再コンパイル版の RetroArch のようなもの</td></tr>
 <tr><td><a href="https://github.com/cognixws/cognix-rea">プレビューを表示できません · 元のプロジェクトへ</a></td><td><a href="https://github.com/cognixws/cognix-rea"><b>cognix-rea</b></a><br><sub>cognixws</sub></td><td>PiCode から REA の静的解析ツールを使う</td></tr>
 <tr><td><a href="https://github.com/orikami048/gea"><img src="images/gea-card.png" width="160" alt="orikami048/gea"></a></td><td><a href="https://github.com/orikami048/gea"><b>gea</b></a><br><sub>orikami048</sub></td><td>ゲームのリバースエンジニアリング、アセット抽出、Cocos/Three.js 再現のための MCP と CLI。morluto/rea に着想。</td></tr>
 <tr><td></td><td><a href="https://github.com/LostArtefacts/decomp-tools"><b>decomp-tools</b></a><br><sub>LostArtefacts</sub></td><td>Windows 版トゥームレイダー2～5の一致するデコンパイルを支援するツール。Wine 上でオリジナルの MSVC 5/6 コンパイラを使用。</td></tr>

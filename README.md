@@ -6,7 +6,7 @@
 
 A curated map of reverse-engineering projects, tools and agent workflows. Find existing work before starting your own: game decompilations and recompilations, application reimplementations, Android and JavaScript analysis, protocols, firmware and supporting tools.
 
-**927 catalog entries · 921 GitHub repositories · 10 skill workflows · 5 README languages**
+**932 catalog entries · 926 GitHub repositories · 10 skill workflows · 5 README languages**
 
 Switch 2 is an editorial priority, not a measured popularity claim. Within each section, projects use the existing cumulative Star snapshot, not live trending data. The snapshot has no capture timestamp; missing counts sort last. All entries remain available below.
 
@@ -890,7 +890,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+79)</summary>
+<summary>Browse the complete category (+80)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
@@ -973,6 +973,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td></td><td><a href="https://github.com/Zekken01/prey95-decomp"><b>prey95-decomp</b></a><br><sub>Zekken01</sub></td><td>Byte-matching decompilation of the 1995 Prey DOS prototype (closed-source 3D Realms game)</td></tr>
 <tr><td><a href="https://github.com/acortes085/faceoff-port-pc"><img src="images/badged/Face-Off-Amiga-to-PC-Port.webp" alt="Face-Off Amiga to PC Port (Windows)" width="160"></a></td><td><a href="https://github.com/acortes085/faceoff-port-pc"><b>Face-Off Amiga to PC Port</b></a></td><td>A native Windows port of the 1991 Amiga ice hockey game Face-Off. The 68000 code was rewritten in C, and only the necessary Amiga hardware (screen, blitter, sound) is emulated so it looks and sounds the same.</td></tr>
 <tr><td></td><td><a href="https://github.com/SomeoneIsWorking/bl2-decomp"><b>Borderlands 2 decomp</b></a></td><td>Reverse engineering of Borderlands 2 for Windows: symbol maps, layout notes, and image verification. Bring your own install.</td></tr>
+<tr><td></td><td><a href="https://github.com/Shank-Mods/SonyDAS-Decomp"><b>SonyDAS-Decomp</b></a><br><sub>Shank-Mods</sub></td><td>AI-assisted decompilation that reconstructs Sony&#x27;s old DOS monitor calibration tool SonyDAS into readable C++ that matches the original machine code</td></tr>
 </table>
 
 </details>
@@ -1284,7 +1285,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+206)</summary>
+<summary>Browse the complete category (+207)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
@@ -1445,6 +1446,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td></td><td><a href="https://github.com/760hdz-creator/Xbox360-Recomp-Tools"><b>Xbox360-Recomp-Tools</b></a><br><sub>760hdz-creator</sub></td><td>Open toolkit that collects the common pieces needed to statically recompile Xbox 360 games to PC (runtime, disc tools, audio/GPU helpers, etc.).</td></tr>
 <tr><td></td><td><a href="https://github.com/txchen/cpp2cs"><b>cpp2cs</b></a><br><sub>txchen</sub></td><td>Recover verified C# source from Unity IL2CPP game binaries without running them</td></tr>
 <tr><td></td><td><a href="https://github.com/hammerill/universal-decompiler"><b>universal-decompiler</b></a><br><sub>hammerill</sub></td><td>A set of AI agent skills and a CLI that guide an AI to reverse-engineer any binary you own and turn it into buildable C++ source code.</td></tr>
+<tr><td></td><td><a href="https://github.com/Flankrat/RecompArch"><b>RecompArch</b></a><br><sub>Flankrat</sub></td><td>A multi-console static recompiler with a friendly frontend that turns your own game discs into native PC programs, like a RetroArch for recomps</td></tr>
 <tr><td><a href="https://github.com/cognixws/cognix-rea">Preview unavailable · view original project</a></td><td><a href="https://github.com/cognixws/cognix-rea"><b>cognix-rea</b></a><br><sub>cognixws</sub></td><td>REA&#x27;s static-analysis tools inside PiCode</td></tr>
 <tr><td><a href="https://github.com/orikami048/gea"><img src="images/gea-card.png" width="160" alt="orikami048/gea"></a></td><td><a href="https://github.com/orikami048/gea"><b>gea</b></a><br><sub>orikami048</sub></td><td>MCP &amp; CLI for game RE, asset extraction and Cocos/Three.js recreation; inspired by morluto/rea.</td></tr>
 <tr><td></td><td><a href="https://github.com/LostArtefacts/decomp-tools"><b>decomp-tools</b></a><br><sub>LostArtefacts</sub></td><td>Tools that help people create matching decompilations of the Windows versions of Tomb Raider 2 through 5, using the original MSVC 5 and 6 compilers under Wine.</td></tr>

@@ -7414,5 +7414,45 @@
     "https://github.com/DabDavis/eqoa-rust-client-vanilla",
     "No",
     "Native Rust client for EverQuest Online Adventures: Frontiers, ported from the matching decomp. No game data included."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Shank-Mods/SonyDAS-Decomp",
+    "https://github.com/Shank-Mods/SonyDAS-Decomp",
+    "No",
+    "AI-assisted matching decompilation of SonyDAS, Sony's DOS tool for calibrating CRT monitors."
+  ],
+  [
+    "ps1",
+    "recomp",
+    "castanhojfc/HogsOfWarRecomp",
+    "https://github.com/castanhojfc/HogsOfWarRecomp",
+    "No",
+    "Static recompilation of Hogs of War (PS1, 2000) to native PC, with widescreen, overclock and instant loads."
+  ],
+  [
+    "n64",
+    "recomp",
+    "ADHD-TISM/South-Park-Recomp",
+    "https://github.com/ADHD-TISM/South-Park-Recomp",
+    "No",
+    "Early static recompilation of South Park (N64) to native Windows using N64Recomp and RT64."
+  ],
+  [
+    "ps2",
+    "recomp",
+    "ChunMargin/ac5recomp-android",
+    "https://github.com/ChunMargin/ac5recomp-android",
+    "No",
+    "Unofficial Android port of Ace Combat 5 static recompilation, using ARM64 JIT and Vulkan."
+  ],
+  [
+    "tooling",
+    "",
+    "Flankrat/RecompArch",
+    "https://github.com/Flankrat/RecompArch",
+    "No",
+    "Multi-console static recompiler with a friendly frontend, turning game discs into native PC programs."
   ]
 ]

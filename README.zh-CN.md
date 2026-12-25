@@ -6,7 +6,7 @@
 
 按目标、平台和技术整理逆向项目、工具与 Agent 工作流。开始自己动手前，先看看已有成果：游戏反编译与重编译、应用重实现、Android 与 JavaScript 分析、协议、固件及配套工具。
 
-**927 条目录记录 · 921 个 GitHub 仓库 · 10 类 skill 工作流 · 5 种 README 语言**
+**932 条目录记录 · 926 个 GitHub 仓库 · 10 类 skill 工作流 · 5 种 README 语言**
 
 Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累计 Star 快照排序，不是实时趋势；原快照未记录采集时间，缺失计数排在最后。所有条目均保留。
 
@@ -890,7 +890,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 </table>
 
 <details>
-<summary>查看该分类全部项目 (+79)</summary>
+<summary>查看该分类全部项目 (+80)</summary>
 
 <table>
 <tr><th width="170">图片</th><th>项目</th><th>简介</th></tr>
@@ -973,6 +973,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><td></td><td><a href="https://github.com/Zekken01/prey95-decomp"><b>prey95-decomp</b></a><br><sub>Zekken01</sub></td><td>把 1995 年 Prey 的 DOS 原型（闭源 3D Realms 游戏）逐字节还原成可编译的源代码</td></tr>
 <tr><td><a href="https://github.com/acortes085/faceoff-port-pc"><img src="images/badged/Face-Off-Amiga-to-PC-Port.webp" alt="Face-Off Amiga to PC Port (Windows)" width="160"></a></td><td><a href="https://github.com/acortes085/faceoff-port-pc"><b>Face-Off Amiga to PC Port</b></a></td><td>1991 年 Amiga 冰球游戏《Face-Off》的原生 Windows 移植版。68000 代码被用 C 重写，只模拟了必要的 Amiga 硬件（屏幕、Blitter、声音），看起来和听起来一样。</td></tr>
 <tr><td></td><td><a href="https://github.com/SomeoneIsWorking/bl2-decomp"><b>Borderlands 2 decomp</b></a></td><td>《无主之地 2》Windows 版的逆向工程：符号映射、布局笔记和镜像验证。需要自备游戏安装。</td></tr>
+<tr><td></td><td><a href="https://github.com/Shank-Mods/SonyDAS-Decomp"><b>SonyDAS-Decomp</b></a><br><sub>Shank-Mods</sub></td><td>用 AI 辅助反编译，把索尼老旧的 DOS 版显示器校准工具 SonyDAS 还原成可读的 C++，而且编译出来的机器码和原版一致</td></tr>
 </table>
 
 </details>
@@ -1284,7 +1285,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 </table>
 
 <details>
-<summary>查看该分类全部项目 (+206)</summary>
+<summary>查看该分类全部项目 (+207)</summary>
 
 <table>
 <tr><th width="170">图片</th><th>项目</th><th>简介</th></tr>
@@ -1445,6 +1446,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><td></td><td><a href="https://github.com/760hdz-creator/Xbox360-Recomp-Tools"><b>Xbox360-Recomp-Tools</b></a><br><sub>760hdz-creator</sub></td><td>把静态重编译 Xbox 360 游戏到 PC 时常用的工具都收集到一起的开源套件（运行时、光盘工具、音频/GPU 辅助等）。</td></tr>
 <tr><td></td><td><a href="https://github.com/txchen/cpp2cs"><b>cpp2cs</b></a><br><sub>txchen</sub></td><td>从 Unity IL2CPP 游戏二进制文件中恢复经过验证的 C# 源代码，无需运行游戏</td></tr>
 <tr><td></td><td><a href="https://github.com/hammerill/universal-decompiler"><b>universal-decompiler</b></a><br><sub>hammerill</sub></td><td>一套给AI代理用的技能和命令行工具，指导AI把你拥有的任意二进制程序逆向成可以编译的C++源代码。</td></tr>
+<tr><td></td><td><a href="https://github.com/Flankrat/RecompArch"><b>RecompArch</b></a><br><sub>Flankrat</sub></td><td>一个带友好界面的多主机静态重编译器，可以把你自己的游戏光盘直接变成原生 PC 程序，类似专门做重编译的 RetroArch</td></tr>
 <tr><td><a href="https://github.com/cognixws/cognix-rea">预览暂不可用 · 查看原项目</a></td><td><a href="https://github.com/cognixws/cognix-rea"><b>cognix-rea</b></a><br><sub>cognixws</sub></td><td>在 PiCode 里使用 REA 的静态分析工具</td></tr>
 <tr><td><a href="https://github.com/orikami048/gea"><img src="images/gea-card.png" width="160" alt="orikami048/gea"></a></td><td><a href="https://github.com/orikami048/gea"><b>gea</b></a><br><sub>orikami048</sub></td><td>游戏逆向、资源提取与 Cocos/Three.js 重现的 MCP 与 CLI；受 morluto/rea 启发。</td></tr>
 <tr><td></td><td><a href="https://github.com/LostArtefacts/decomp-tools"><b>decomp-tools</b></a><br><sub>LostArtefacts</sub></td><td>帮助对 Windows 版《古墓丽影2》到《古墓丽影5》做逐字节匹配反编译的工具，使用 Wine 下的原版 MSVC 5/6 编译器。</td></tr>

@@ -6,7 +6,7 @@
 
 역공학 프로젝트, 도구와 에이전트 작업 흐름을 대상·플랫폼·기술별로 모은 목록입니다. 게임 디컴파일과 리컴파일, 앱 재구현, Android·JavaScript 분석, 프로토콜과 펌웨어 분야에서 기존 작업을 먼저 찾아보세요.
 
-**목록 927개 · GitHub 저장소 921개 · skill 작업 흐름 10종 · README 5개 언어**
+**목록 932개 · GitHub 저장소 926개 · skill 작업 흐름 10종 · README 5개 언어**
 
 Switch 2는 편집상 우선순위이며 실측 인기 순위가 아닙니다. 분류 내에서는 기존 누적 Star 스냅샷을 사용하며 실시간 추세가 아닙니다. 수집 시각은 기록되지 않았으며 수치가 없는 항목은 마지막에 표시합니다. 모든 항목은 유지됩니다.
 
@@ -890,7 +890,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+79)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+80)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
@@ -973,6 +973,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td></td><td><a href="https://github.com/Zekken01/prey95-decomp"><b>prey95-decomp</b></a><br><sub>Zekken01</sub></td><td>1995년 Prey DOS 프로토타입(비공개 3D Realms 게임)을 바이트 단위로 디컴파일</td></tr>
 <tr><td><a href="https://github.com/acortes085/faceoff-port-pc"><img src="images/badged/Face-Off-Amiga-to-PC-Port.webp" alt="Face-Off Amiga to PC Port (Windows)" width="160"></a></td><td><a href="https://github.com/acortes085/faceoff-port-pc"><b>Face-Off Amiga to PC Port</b></a></td><td>1991년 Amiga 아이스하키 게임 Face-Off의 네이티브 Windows 포트. 68000 코드를 C로 재작성하고 필요한 Amiga 하드웨어(화면, Blitter, 사운드)만 에뮬레이트하여 같은 모습과 소리로.</td></tr>
 <tr><td></td><td><a href="https://github.com/SomeoneIsWorking/bl2-decomp"><b>Borderlands 2 decomp</b></a></td><td>Borderlands 2 Windows 버전 리버스 엔지니어링: 심볼 맵, 레이아웃 노트, 이미지 검증. 직접 설치 필요.</td></tr>
+<tr><td></td><td><a href="https://github.com/Shank-Mods/SonyDAS-Decomp"><b>SonyDAS-Decomp</b></a><br><sub>Shank-Mods</sub></td><td>AI 지원으로 소니의 오래된 DOS용 모니터 보정 도구 SonyDAS를 원본 기계어와 일치하는 읽기 쉬운 C++로 복원한 프로젝트</td></tr>
 </table>
 
 </details>
@@ -1284,7 +1285,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+206)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+207)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
@@ -1445,6 +1446,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td></td><td><a href="https://github.com/760hdz-creator/Xbox360-Recomp-Tools"><b>Xbox360-Recomp-Tools</b></a><br><sub>760hdz-creator</sub></td><td>Xbox 360 게임을 PC로 정적 재컴파일할 때 필요한 공통 도구들(런타임, 디스크 도구, 오디오/GPU 헬퍼 등)을 모아 둔 오픈 툴킷.</td></tr>
 <tr><td></td><td><a href="https://github.com/txchen/cpp2cs"><b>cpp2cs</b></a><br><sub>txchen</sub></td><td>Unity IL2CPP 게임 바이너리에서 검증된 C# 소스를 실행 없이 복원</td></tr>
 <tr><td></td><td><a href="https://github.com/hammerill/universal-decompiler"><b>universal-decompiler</b></a><br><sub>hammerill</sub></td><td>AI 에이전트용 스킬과 CLI로, 소유한 임의의 바이너리를 빌드 가능한 C++ 소스 코드로 리버스 엔지니어링함.</td></tr>
+<tr><td></td><td><a href="https://github.com/Flankrat/RecompArch"><b>RecompArch</b></a><br><sub>Flankrat</sub></td><td>자신의 게임 디스크를 네이티브 PC 프로그램으로 바꾸는 친화적인 프론트엔드가 있는 멀티 콘솔 정적 재컴파일러. 재컴파일용 RetroArch 같은 도구</td></tr>
 <tr><td><a href="https://github.com/cognixws/cognix-rea">미리보기를 표시할 수 없음 · 원본 프로젝트 보기</a></td><td><a href="https://github.com/cognixws/cognix-rea"><b>cognix-rea</b></a><br><sub>cognixws</sub></td><td>PiCode에서 REA 정적 분석 도구 사용</td></tr>
 <tr><td><a href="https://github.com/orikami048/gea"><img src="images/gea-card.png" width="160" alt="orikami048/gea"></a></td><td><a href="https://github.com/orikami048/gea"><b>gea</b></a><br><sub>orikami048</sub></td><td>게임 리버스 엔지니어링, 에셋 추출, Cocos/Three.js 재현을 위한 MCP 및 CLI. morluto/rea에서 영감.</td></tr>
 <tr><td></td><td><a href="https://github.com/LostArtefacts/decomp-tools"><b>decomp-tools</b></a><br><sub>LostArtefacts</sub></td><td>Windows 버전 툼 레이더 2~5의 일치하는 디컴파일을 돕는 도구. Wine에서 원본 MSVC 5/6 컴파일러를 사용합니다.</td></tr>
