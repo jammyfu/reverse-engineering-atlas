@@ -7470,5 +7470,37 @@
     "https://github.com/isneoz1/revelix",
     "No",
     "Open reverse-engineering platform with MCP server, CLI and web UI; embeds Ghidra decompiler as WebAssembly. Independent of REA."
+  ],
+  [
+    "tooling",
+    "",
+    "vmoranv/jshookmcp",
+    "https://github.com/vmoranv/jshookmcp",
+    "No",
+    "Search-first MCP server with 700+ tools for JS, WASM, browser, network and process reverse engineering; profile-aware to keep token use low."
+  ],
+  [
+    "switch2",
+    "recomp",
+    "iCosiSenpai/age-of-decomp",
+    "https://github.com/iCosiSenpai/age-of-decomp",
+    "No",
+    "Static recompilation of Hyrule Warriors: Age of Imprisonment (Switch 2) into native Windows/Linux builds; requires own game dump."
+  ],
+  [
+    "n64",
+    "decomp",
+    "RetroReversing/hydro-thunder-n64-decomp",
+    "https://github.com/RetroReversing/hydro-thunder-n64-decomp",
+    "No",
+    "Matching decompilation of Hydro Thunder (N64); ~72% of functions rebuilt as C that matches the original bytes. Started with decompdecomp. Bring your own ROM."
+  ],
+  [
+    "n64",
+    "decomp",
+    "RetroReversing/aero-fighters-assault-decomp",
+    "https://github.com/RetroReversing/aero-fighters-assault-decomp",
+    "No",
+    "Matching decompilation of Aero Fighters Assault (N64); ~97% of functions rebuilt as C that matches the original bytes. Started with decompdecomp. Bring your own ROM."
   ]
 ]

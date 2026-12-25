@@ -6481,6 +6481,30 @@
       "kind": "research",
       "source": "catalog",
       "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "vmoranv/jshookmcp": {
+      "systems": [],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Added in maintenance; see catalog entry."
+    },
+    "iCosiSenpai/age-of-decomp": {
+      "systems": [],
+      "kind": "game",
+      "source": "catalog",
+      "evidence": "Added in maintenance; see catalog entry."
+    },
+    "RetroReversing/hydro-thunder-n64-decomp": {
+      "systems": [],
+      "kind": "game",
+      "source": "catalog",
+      "evidence": "Added in maintenance; see catalog entry."
+    },
+    "RetroReversing/aero-fighters-assault-decomp": {
+      "systems": [],
+      "kind": "game",
+      "source": "catalog",
+      "evidence": "Added in maintenance; see catalog entry."
     }
   }
 }

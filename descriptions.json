@@ -6536,5 +6536,33 @@
     "zh-TW": "開源逆向工程工具包，內建編譯成 WebAssembly 的 Ghidra 反編譯器，可作為 MCP 伺服器、命令列或網頁介面，供 AI 代理和人使用。",
     "ja": "GhidraデコンパイラをWebAssemblyとして組み込んだオープンなリバースエンジニアリングツールキット。MCPサーバー、CLI、ウェブUIとしてAIエージェントと人間の両方で使える。",
     "ko": "Ghidra 디컴파일러를 WebAssembly로 내장한 오픈 리버스 엔지니어링 툴킷. MCP 서버, CLI, 웹 UI로 AI 에이전트와 사람 모두가 사용 가능."
+  },
+  "vmoranv/jshookmcp": {
+    "en": "One MCP server that lets AI agents hook web pages, capture network traffic, deobfuscate JavaScript, disassemble WASM and inspect processes—over 700 tools, starting light so it does not flood the model.",
+    "zh-CN": "给 AI 代理用的一个 MCP 服务器：能挂钩网页、抓网络流量、还原混淆的 JavaScript、反汇编 WASM 并检查进程，内置 700 多个工具，先从轻量档位开始，不会一下子把模型撑爆。",
+    "zh-TW": "給 AI 代理用的一個 MCP 伺服器：能掛鉤網頁、抓網路流量、還原混淆的 JavaScript、反組譯 WASM 並檢查行程，內建 700 多個工具，先從輕量檔位開始，不會一下子把模型撐爆。",
+    "ja": "AI エージェント向けの MCP サーバー。ウェブページのフック、ネットワークキャプチャ、難読化された JavaScript の復元、WASM の逆アセンブル、プロセス検査ができる。700 以上のツールを持ち、最初は軽量プロファイルから始めてモデルを圧迫しない。",
+    "ko": "AI 에이전트용 MCP 서버. 웹 페이지 후킹, 네트워크 캡처, 난독화된 JavaScript 복원, WASM 디스어셈블, 프로세스 검사를 지원한다. 700개 이상의 도구를 갖추고 있으며 가벼운 프로필부터 시작해 모델을 과부하시키지 않는다."
+  },
+  "iCosiSenpai/age-of-decomp": {
+    "en": "Turns your own copy of Hyrule Warriors: Age of Imprisonment (Switch 2) into a native Windows or Linux program by translating the ARM64 code to C ahead of time; includes a guided launcher and full settings.",
+    "zh-CN": "把你自己的《塞尔达无双：封印战记》（Switch 2）转成能在 Windows 或 Linux 上直接跑的程序：先把 ARM64 代码翻译成 C 再编译，带引导启动器和完整设置。",
+    "zh-TW": "把你自己的《薩爾達無雙：封印戰記》（Switch 2）轉成能在 Windows 或 Linux 上直接跑的程式：先把 ARM64 程式碼翻譯成 C 再編譯，帶引導啟動器和完整設定。",
+    "ja": "自分の『ゼルダ無双 封印戦記』（Switch 2）を、ARM64 コードを事前に C に変換してネイティブの Windows / Linux プログラムにする。ガイド付きランチャーと詳細設定付き。",
+    "ko": "자신의 《젤다무쌍: 봉인의 전쟁》(Switch 2) 복사본을 ARM64 코드를 미리 C로 번역해 Windows나 Linux에서 바로 실행되는 프로그램으로 만든다. 안내형 런처와 전체 설정 포함."
+  },
+  "RetroReversing/hydro-thunder-n64-decomp": {
+    "en": "Matching decompilation of the N64 game Hydro Thunder: most functions have been rewritten in C that compiles to exactly the same bytes as the original. Started with decompdecomp. Needs your own ROM.",
+    "zh-CN": "《Hydro Thunder》（N64）的匹配反编译：大部分函数已重写成能编译出与原版完全一样字节的 C 代码。从 decompdecomp 起步，需要你自己的 ROM。",
+    "zh-TW": "《Hydro Thunder》（N64）的匹配反編譯：大部分函數已重寫成能編譯出與原版完全一樣位元組的 C 程式碼。從 decompdecomp 起步，需要你自己的 ROM。",
+    "ja": "N64 の Hydro Thunder のマッチング・デコンパイル。ほとんどの関数が元のバイトと完全に一致する C に書き換え済み。decompdecomp から開始。自分の ROM が必要。",
+    "ko": "N64 게임 Hydro Thunder의 매칭 디컴파일. 대부분의 함수가 원본과 정확히 같은 바이트로 컴파일되는 C로 다시 작성되었다. decompdecomp에서 시작. 자신의 ROM 필요."
+  },
+  "RetroReversing/aero-fighters-assault-decomp": {
+    "en": "Matching decompilation of the N64 game Aero Fighters Assault: nearly all functions have been rewritten in C that compiles to exactly the same bytes as the original. Started with decompdecomp. Needs your own ROM.",
+    "zh-CN": "《Aero Fighters Assault》（N64）的匹配反编译：绝大部分函数已重写成能编译出与原版完全一样字节的 C 代码。从 decompdecomp 起步，需要自备 ROM。",
+    "zh-TW": "《Aero Fighters Assault》（N64）的匹配反編譯：絕大部分函式已重寫成能編譯出與原版完全一樣位元組的 C 程式碼。從 decompdecomp 起步，需要自備 ROM。",
+    "ja": "N64『Aero Fighters Assault』のマッチング逆コンパイル。ほぼ全ての関数がオリジナルと同じバイト列にコンパイルされるCで書き直されています。decompdecompから開始。ROMは自分で用意。",
+    "ko": "N64 《Aero Fighters Assault》 매칭 디컴파일. 거의 모든 함수가 원본과 정확히 같은 바이트로 컴파일되는 C로 다시 작성되었습니다. decompdecomp에서 시작. ROM은 직접 준비하세요."
   }
 }
