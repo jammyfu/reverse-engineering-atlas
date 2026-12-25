@@ -7454,5 +7454,21 @@
     "https://github.com/Flankrat/RecompArch",
     "No",
     "Multi-console static recompiler with a friendly frontend, turning game discs into native PC programs."
+  ],
+  [
+    "protocol",
+    "",
+    "ehmo/imsg",
+    "https://github.com/ehmo/imsg",
+    "No",
+    "Pure-Rust clean-room reimplementation of the full Apple iMessage protocol stack, with CLI and protocol cookbook. No Apple binaries or emulators."
+  ],
+  [
+    "tooling",
+    "",
+    "isneoz1/revelix",
+    "https://github.com/isneoz1/revelix",
+    "No",
+    "Open reverse-engineering platform with MCP server, CLI and web UI; embeds Ghidra decompiler as WebAssembly. Independent of REA."
   ]
 ]

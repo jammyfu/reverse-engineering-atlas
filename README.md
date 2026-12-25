@@ -6,7 +6,7 @@
 
 A curated map of reverse-engineering projects, tools and agent workflows. Find existing work before starting your own: game decompilations and recompilations, application reimplementations, Android and JavaScript analysis, protocols, firmware and supporting tools.
 
-**932 catalog entries · 926 GitHub repositories · 10 skill workflows · 5 README languages**
+**934 catalog entries · 928 GitHub repositories · 10 skill workflows · 5 README languages**
 
 Switch 2 is an editorial priority, not a measured popularity claim. Within each section, projects use the existing cumulative Star snapshot, not live trending data. The snapshot has no capture timestamp; missing counts sort last. All entries remain available below.
 
@@ -37,6 +37,7 @@ Switch 2 is an editorial priority, not a measured popularity claim. Within each 
   - [Nintendo 3DS](#nintendo-3ds)
   - [PlayStation](#playstation)
   - [PlayStation 2](#playstation-2)
+  - [PlayStation Portable](#playstation-portable)
   - [Xbox / Xbox 360](#xbox--xbox-360)
   - [PC / DOS / PC-98](#pc--dos--pc-98)
 - [Apps / Electron / Desktop](#atlas-app)
@@ -219,6 +220,14 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </details>
 
 
+#### Static Recompilation
+
+<table>
+<tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td><a href="https://github.com/zWalt01/Country-Box"><img src="images/country-box-og.png" width="160" alt="zWalt01/Country-Box"></a></td><td><a href="https://github.com/zWalt01/Country-Box"><b>Country-Box</b></a><br><sub>zWalt01</sub></td><td>Turns the Switch versions of Donkey Kong Country Returns HD and Tropical Freeze into native Linux and Steam Deck games you build from your own dump.</td></tr>
+<tr><td><a href="https://github.com/ProjectHorizons/Horizons"><img src="images/horizons-og.png" width="160" alt="ProjectHorizons/Horizons"></a></td><td><a href="https://github.com/ProjectHorizons/Horizons"><b>Horizons</b></a><br><sub>ProjectHorizons</sub></td><td>A fan-made static recompilation that turns Animal Crossing: New Horizons from the Nintendo Switch into a native port for Windows, Linux, macOS and Android.</td></tr>
+</table>
+
 ### NES / Famicom
 
 #### Decompilation / Recomp
@@ -235,6 +244,13 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
 <tr><td><a href="https://github.com/formae-group/ducktales-recompiled"><img src="images/badged/formae-group-ducktales-recompiled.webp" alt="formae-group/ducktales-recompiled (Windows)" width="160"></a></td><td><a href="https://github.com/formae-group/ducktales-recompiled"><b>ducktales-recompiled</b></a><br><sub>formae-group</sub></td><td>Free open-source native PC rebuild of the classic NES game DuckTales, made by translating its original binary with NESRecomp so you can play it without an emulator.</td></tr>
 <tr><td></td><td><a href="https://github.com/GrubGrubgit/cv2-recomp"><b>cv2-recomp</b></a><br><sub>GrubGrubgit</sub></td><td>Static recompilation of the NES classic Castlevania II: Simon&#x27;s Quest into native code, plus a version with an English retranslation.</td></tr>
+</table>
+
+#### Static Recompilation
+
+<table>
+<tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td></td><td><a href="https://github.com/mstan/MegaMan2NESRecomp"><b>MegaMan2NESRecomp</b></a><br><sub>mstan</sub></td><td>Static recompilation of the closed-source Mega Man 2 (NES) into native PC code using NESRecomp.</td></tr>
 </table>
 
 #### Asset extraction & tools
@@ -444,6 +460,15 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td></td><td><a href="https://github.com/wootbeer/millianhero"><b>millianhero</b></a><br><sub>wootbeer</sub></td><td>Native PC and Android port of the 1998 N64 game Bomberman Hero, made by static recompilation. Bring your own ROM.</td></tr>
 </table>
 
+#### Static Recompilation
+
+<table>
+<tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td><a href="https://github.com/ADHD-TISM/South-Park-Recomp"><img src="images/south-park-n64-cover.jpg" width="160" alt="ADHD-TISM/South-Park-Recomp"></a></td><td><a href="https://github.com/ADHD-TISM/South-Park-Recomp"><b>South-Park-Recomp</b></a><br><sub>ADHD-TISM</sub></td><td>Early work on a static recompilation of the Nintendo 64 South Park game that runs natively on Windows without an emulator</td></tr>
+<tr><td><a href="https://github.com/idealcreativebr/gitlab-sonicdcer--starfox64recomp"><img src="images/starfox64recomp-og.png" width="160" alt="idealcreativebr/gitlab-sonicdcer--starfox64recomp"></a></td><td><a href="https://github.com/idealcreativebr/gitlab-sonicdcer--starfox64recomp"><b>gitlab-sonicdcer--starfox64recomp</b></a><br><sub>idealcreativebr</sub></td><td>Public mirror of a static recompilation that turns the closed-source N64 game Star Fox 64 into a native modern port. Bring your own ROM.</td></tr>
+<tr><td><a href="https://github.com/idealcreativebr/gitlab-sonicdcer--mariokart64recomp"><img src="images/mariokart64recomp-og.png" width="160" alt="idealcreativebr/gitlab-sonicdcer--mariokart64recomp"></a></td><td><a href="https://github.com/idealcreativebr/gitlab-sonicdcer--mariokart64recomp"><b>gitlab-sonicdcer--mariokart64recomp</b></a><br><sub>idealcreativebr</sub></td><td>Public mirror of a static recompilation that turns the closed-source N64 game Mario Kart 64 into a native modern port with enhancements. Bring your own ROM.</td></tr>
+</table>
+
 #### Asset extraction & tools
 
 <table>
@@ -487,6 +512,13 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/Odrannnn/MetroidPrimePort"><img src="https://upload.wikimedia.org/wikipedia/en/b/ba/MetroidPrimebox.jpg" width="160" alt="Odrannnn/MetroidPrimePort"></a></td><td><a href="https://github.com/Odrannnn/MetroidPrimePort"><b>MetroidPrimePort</b></a><br><sub>Odrannnn</sub></td><td>A free native multi-platform port of the closed-source GameCube game Metroid Prime, built from its matching decompilation so it runs without an emulator and can even load remastered models.</td></tr>
 </table>
 
+#### Static Recompilation
+
+<table>
+<tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td><a href="https://github.com/Vyzroh/mp7-recomp"><img src="images/mp7-recomp-og.png" width="160" alt="Vyzroh/mp7-recomp"></a></td><td><a href="https://github.com/Vyzroh/mp7-recomp"><b>mp7-recomp</b></a><br><sub>Vyzroh</sub></td><td>Turns the original closed-source GameCube game Mario Party 7 into a native PC port by static recompilation. You need your own disc.</td></tr>
+</table>
+
 #### Asset extraction & tools
 
 <table>
@@ -528,6 +560,13 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/eaxiumnet/swbf3-recomp"><img src="images/badged/icons/windows.webp" alt="eaxiumnet/swbf3-recomp (Windows)"></a></td><td><a href="https://github.com/eaxiumnet/swbf3-recomp"><b>swbf3-recomp</b></a><br><sub>eaxiumnet</sub></td><td>Turns the closed-source Wii game Star Wars Battlefront III into a native PC program by static recompilation. You need your own disc.</td></tr>
 <tr><td><a href="https://github.com/wootbeer/gwgrecomp"><img src="images/badged/icons/windows.webp" alt="wootbeer/gwgrecomp (Windows)"></a></td><td><a href="https://github.com/wootbeer/gwgrecomp"><b>gwgrecomp</b></a><br><sub>wootbeer</sub></td><td>A native PC port of the Wii game Geometry Wars: Galaxies made by statically recompiling the original and running it on a modern runtime. Needs your own disc dump.</td></tr>
 <tr><td><a href="https://github.com/frootloops-1/resortcompiled"><img src="images/badged/frootloops-1-resortcompiled.webp" alt="frootloops-1/resortcompiled (Windows)" width="160"></a></td><td><a href="https://github.com/frootloops-1/resortcompiled"><b>resortcompiled</b></a><br><sub>frootloops-1</sub></td><td>Native PC port of Wii Sports Resort by static recompilation (WiiCompiled + Aurora). Bring your own PAL dump.</td></tr>
+</table>
+
+#### Static Recompilation
+
+<table>
+<tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td></td><td><a href="https://github.com/Vyzroh/smg2-recomp"><b>Super Mario Galaxy 2 Recompiled</b></a></td><td>Static recompilation that turns Super Mario Galaxy 2 for the Wii into a native PC game using DolRecomp, with no game files shipped.</td></tr>
 </table>
 
 ### Nintendo DS
@@ -586,6 +625,15 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/williamlavant7-dev/LM2-Recomp"><img src="images/badged/williamlavant7-dev-LM2-Recomp.webp" alt="williamlavant7-dev/LM2-Recomp (Windows)" width="160"></a></td><td><a href="https://github.com/williamlavant7-dev/LM2-Recomp"><b>LM2-Recomp</b></a><br><sub>williamlavant7-dev</sub></td><td>A native PC port of Luigi&#x27;s Mansion 2 HD that you build from your own legally obtained game files using static recompilation.</td></tr>
 <tr><td><a href="https://github.com/Okxmir/chibi-robo-zip-lash-recompiled"><img src="images/badged/Okxmir-chibi-robo-zip-lash-recompiled.webp" alt="Okxmir/chibi-robo-zip-lash-recompiled (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/Okxmir/chibi-robo-zip-lash-recompiled"><b>chibi-robo-zip-lash-recompiled</b></a><br><sub>Okxmir</sub></td><td>Play the 3DS game Chibi-Robo! Zip Lash on Windows or Linux by bringing your own cartridge image; the code was translated ahead of time so it runs natively.</td></tr>
 <tr><td><a href="https://github.com/Recoi1/RE-DEX"><img src="images/badged/Recoi1-RE-DEX.webp" alt="Recoi1/RE-DEX (Windows)" width="160"></a></td><td><a href="https://github.com/Recoi1/RE-DEX"><b>RE-DEX</b></a><br><sub>Recoi1</sub></td><td>Static recompilation of the closed-source Pokémon X and Y (3DS) into a native PC game with a shared online world where X and Y players can play together.</td></tr>
+</table>
+
+#### Static Recompilation
+
+<table>
+<tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td><a href="https://github.com/Angle-Brackets/UprisingRecompiled"><img src="https://opengraph.githubassets.com/placeholder" width="160" alt="Angle-Brackets/UprisingRecompiled"></a></td><td><a href="https://github.com/Angle-Brackets/UprisingRecompiled"><b>UprisingRecompiled</b></a><br><sub>Angle-Brackets</sub></td><td>Native recompilation of Kid Icarus: Uprising from 3DS to Windows, macOS, Linux and Nintendo Switch. Requires your own decrypted ROM.</td></tr>
+<tr><td></td><td><a href="https://github.com/meandmydawgcoco-collab/sonic-generations-pc"><b>sonic-generations-pc</b></a><br><sub>meandmydawgcoco-collab</sub></td><td>Native Windows port of the closed-source Sonic Generations (Nintendo 3DS) via static recompilation.</td></tr>
+<tr><td></td><td><a href="https://github.com/vVKamiVv/New-Persona-3D"><b>New-Persona-3D</b></a><br><sub>vVKamiVv</sub></td><td>Native PC ports of the 3DS games Persona Q and Persona Q2, made by statically recompiling the original code. Needs your own game dump.</td></tr>
 </table>
 
 #### Asset extraction & tools
@@ -650,6 +698,14 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/aitorcachero/breath4-recomp"><img src="images/badged/aitorcachero-breath4-recomp.webp" alt="aitorcachero/breath4-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/aitorcachero/breath4-recomp"><b>breath4-recomp</b></a><br><sub>aitorcachero</sub></td><td>Turns the original PlayStation 1 Breath of Fire IV into a native PC program that runs without an emulator. You still need your own game disc.</td></tr>
 <tr><td><a href="https://github.com/aoxzh/digimon-rumble-arena-recomp"><img src="images/badged/aoxzh-digimon-rumble-arena-recomp.webp" alt="aoxzh/digimon-rumble-arena-recomp (Windows, Linux, Android)" width="160"></a></td><td><a href="https://github.com/aoxzh/digimon-rumble-arena-recomp"><b>digimon-rumble-arena-recomp</b></a><br><sub>aoxzh</sub></td><td>Turns the original PlayStation Digimon Rumble Arena (and its Japanese version Digimon Tamers: Battle Evolution) into a native Windows, Linux and Android game by statically recompiling its code. No emulator needed; you supply your own disc.</td></tr>
 <tr><td><a href="https://github.com/carlhako/puchicarat-recomp"><img src="images/badged/carlhako-puchicarat-recomp.webp" alt="carlhako/puchicarat-recomp (Linux)" width="160"></a></td><td><a href="https://github.com/carlhako/puchicarat-recomp"><b>puchicarat-recomp</b></a><br><sub>carlhako</sub></td><td>Native Linux port of the closed-source PSX puzzle game Puchi Carat via static recompilation. Includes MIPS-to-C recompiler and PSX hardware runtime. No game data included.</td></tr>
+</table>
+
+#### Static Recompilation
+
+<table>
+<tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td></td><td><a href="https://github.com/TerpToke/SmashingRecomp"><b>SmashingRecomp</b></a><br><sub>TerpToke</sub></td><td>Native Windows recompilation of the closed-source PS1 game The Wild Thornberrys: Animal Adventures</td></tr>
+<tr><td><a href="https://github.com/castanhojfc/HogsOfWarRecomp"><img src="images/hogs-of-war-cover.jpg" width="160" alt="castanhojfc/HogsOfWarRecomp"></a></td><td><a href="https://github.com/castanhojfc/HogsOfWarRecomp"><b>HogsOfWarRecomp</b></a><br><sub>castanhojfc</sub></td><td>Static recompilation that turns the classic PlayStation turn-based strategy game Hogs of War into a native PC program with widescreen and faster loading</td></tr>
 </table>
 
 ### PlayStation 2
@@ -746,6 +802,28 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 
 </details>
 
+
+#### Static Recompilation
+
+<table>
+<tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td><a href="https://github.com/batinium/gta-sa-ps2-recompiled"><img src="https://raw.githubusercontent.com/batinium/gta-sa-ps2-recompiled/main/docs/images/cover.jpg" width="160" alt="batinium/gta-sa-ps2-recompiled"></a></td><td><a href="https://github.com/batinium/gta-sa-ps2-recompiled"><b>gta-sa-ps2-recompiled</b></a><br><sub>batinium</sub></td><td>Turns the closed-source PS2 version of GTA San Andreas into a native Windows/Mac/Linux program. You need your own disc; no game files included.</td></tr>
+<tr><td></td><td><a href="https://github.com/BigDaddyJRich/hctp-recomp"><b>hctp-recomp</b></a><br><sub>BigDaddyJRich</sub></td><td>Another community port that turns the classic PS2 wrestling game WWE SmackDown! Here Comes the Pain into a native Windows program, built from your own disc with static recompilation.</td></tr>
+<tr><td></td><td><a href="https://github.com/PotatoRecomp/HCTP-PS2Recomp"><b>HCTP-PS2Recomp</b></a><br><sub>PotatoRecomp</sub></td><td>Turns the old PS2 wrestling game WWE SmackDown! Here Comes the Pain into a native Windows and Android app you can play on modern PCs and phones, using your own game disc.</td></tr>
+<tr><td></td><td><a href="https://github.com/Squall1904/ffx-recomp"><b>FFX Recomp</b></a></td><td>Native PC port of the PS2 European/International version of Final Fantasy X, built by statically recompiling your own disc image. No game data included.</td></tr>
+<tr><td></td><td><a href="https://github.com/gotolouco/ChronoVan"><b>ChronoVan (Sly Cooper: Thieves in Time)</b></a></td><td>Turns the PS Vita version of Sly Cooper: Thieves in Time into a native Windows program by statically recompiling its code ahead of time, without emulating.</td></tr>
+<tr><td></td><td><a href="https://github.com/ChunMargin/ac5recomp-android"><b>ac5recomp-android</b></a><br><sub>ChunMargin</sub></td><td>Unofficial Android port of the Ace Combat 5 static recompilation that runs the PS2 game natively on phones using JIT and Vulkan</td></tr>
+</table>
+
+### PlayStation Portable
+
+#### Decompilation / Recomp
+
+<table>
+<tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td></td><td><a href="https://github.com/KurigohantoKamehameha/ccc-decomp"><b>ccc-decomp</b></a><br><sub>KurigohantoKamehameha</sub></td><td>Byte-for-byte matching decompilation of the PSP game Fate/Extra CCC into C/C++ that rebuilds the original EBOOT exactly.</td></tr>
+<tr><td></td><td><a href="https://github.com/IIIzaninIII/ctw-psp-decomp"><b>GTA: Chinatown Wars (PSP) decomp</b></a></td><td>Matching decompilation that rebuilds the PSP version of Grand Theft Auto: Chinatown Wars from machine code into readable C that compiles back to the exact original bytes.</td></tr>
+</table>
 
 ### Xbox / Xbox 360
 
@@ -857,6 +935,23 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 
 </details>
 
+
+#### Static Recompilation
+
+<table>
+<tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td></td><td><a href="https://github.com/mchughalex/skate3recomp"><b>skate3recomp</b></a><br><sub>mchughalex</sub></td><td>Native PC recompilation of the Xbox 360 game Skate 3 with a modern D3D12/Vulkan renderer; bring your own dump</td></tr>
+<tr><td></td><td><a href="https://github.com/TGP482/BLACK-XBERecomp"><b>BLACK-XBERecomp</b></a><br><sub>TGP482</sub></td><td>Static recompilation of the original Xbox game BLACK (2006) into a native Windows program. Requires your own game files.</td></tr>
+<tr><td><a href="https://github.com/machinebreak/mk9-lauta"><img src="images/mk9-lauta-og.png" width="160" alt="machinebreak/mk9-lauta"></a></td><td><a href="https://github.com/machinebreak/mk9-lauta"><b>mk9-lauta</b></a><br><sub>machinebreak</sub></td><td>Runs the Xbox 360 version of Mortal Kombat 9 Komplete Edition as a native Windows/Linux game with rollback netcode, built from your own disc image.</td></tr>
+<tr><td></td><td><a href="https://github.com/Spooky098529/ITC-Recomp"><b>ITC-Recomp (Import Tuner Challenge)</b></a></td><td>Turns the closed-source Xbox 360 racing game Import Tuner Challenge into a free native Windows and Linux program you can run after providing your own game copy. Started as a static recompilation with ReXGlue and now has its own Vulkan and Direct3D renderers, including experimental ray tracing.</td></tr>
+<tr><td></td><td><a href="https://github.com/fromsoftserve/ACFA-Recomp"><b>ACFA-Recomp (Armored Core: For Answer)</b></a></td><td>Makes the closed-source Xbox 360 mech game Armored Core: For Answer run natively on Windows after you supply your own copy. Built with the ReXGlue static recompiler plus a custom launcher and optional DirectX 12 graphics upgrades.</td></tr>
+<tr><td></td><td><a href="https://github.com/Erikssen04/pes13-nx"><b>pes13-nx</b></a><br><sub>Erikssen04</sub></td><td>Turns the Xbox 360 version of Pro Evolution Soccer 2013 into native Nintendo Switch homebrew that runs at 60 fps in matches.</td></tr>
+<tr><td></td><td><a href="https://github.com/PopeyeP1ay/Dead-Island-Riptide-Recompiled"><b>Dead-Island-Riptide-Recompiled</b></a><br><sub>PopeyeP1ay</sub></td><td>Static recompilation that turns the Xbox 360 version of Dead Island: Riptide (2013) into a native Windows program with Vulkan graphics, so you can play the closed-source console game on PC without emulators.</td></tr>
+<tr><td></td><td><a href="https://github.com/zapiltar/KungFuPandaRecomp"><b>KungFuPandaRecomp</b></a><br><sub>zapiltar</sub></td><td>Android recompilation of the closed-source Xbox 360 Kung Fu Panda game</td></tr>
+<tr><td></td><td><a href="https://github.com/PrdnID/NSV3-Android"><b>NSV3-Android</b></a><br><sub>PrdnID</sub></td><td>Static recompilation that turns NBA Street V3 (a closed-source Xbox game) into a native Android app using Vulkan and SDL3 (bring your own disc)</td></tr>
+<tr><td></td><td><a href="https://github.com/nvd123-YT/CastleCrashersXBLA-Recomp"><b>CastleCrashersXBLA-Recomp</b></a><br><sub>nvd123-YT</sub></td><td>Native PC recompilation of the closed-source Xbox 360 XBLA Castle Crashers using ReXGlue</td></tr>
+<tr><td></td><td><a href="https://github.com/Simon3Sarkis/graw-pc-recomp"><b>graw-pc-recomp</b></a><br><sub>Simon3Sarkis</sub></td><td>Static recompilation that turns Ghost Recon Advanced Warfighter (a closed-source Xbox 360 game) into a native Windows PC program</td></tr>
+</table>
 
 #### Asset extraction & tools
 
@@ -1085,6 +1180,46 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </details>
 
 
+#### Static Recompilation
+
+<table>
+<tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td><a href="https://github.com/MormonFTP-hub/gt5-recomp"><img src="https://opengraph.githubassets.com/288de9bedcbbe4cc4a4e8c1dc84aa94bb01469bff7f803004d9bdc583b44d887/MormonFTP-hub/gt5-recomp" width="160" alt="MormonFTP-hub/gt5-recomp"></a></td><td><a href="https://github.com/MormonFTP-hub/gt5-recomp"><b>gt5-recomp</b></a><br><sub>MormonFTP-hub</sub></td><td>A native PC port of the PS3 racing game Gran Turismo 5 made by statically recompiling its PowerPC code, so you can play it at higher resolutions and frame rates with your own dumped disc.</td></tr>
+<tr><td><a href="https://github.com/NoRain211/doa2u-re"><img src="https://opengraph.githubassets.com/4ac4d7696116f0e89c3a08b4c38e60fe3da9b2cd43a796979ee8e5cc126d21ce/NoRain211/doa2u-re" width="160" alt="NoRain211/doa2u-re"></a></td><td><a href="https://github.com/NoRain211/doa2u-re"><b>doa2u-re</b></a><br><sub>NoRain211</sub></td><td>Turns the original Xbox fighting game Dead or Alive 2 Ultimate into a native Windows program by statically recompiling its code, so you can play it without an emulator if you own the disc.</td></tr>
+<tr><td></td><td><a href="https://github.com/davidptrssvea/HOTD4-recomp"><b>HOTD4-recomp</b></a><br><sub>davidptrssvea</sub></td><td>Static recompilation of the arcade light-gun shooter The House of the Dead 4, with extras like trophies, chapter select, Sinden support and 4K (needs your own dump).</td></tr>
+<tr><td></td><td><a href="https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU"><b>Gran Turismo 4 ReGPU</b></a></td><td>Play Gran Turismo 4 natively on Windows by compiling its decompiled code and replacing the PS2 hardware with a Direct3D 12 renderer. Bring your own disc.</td></tr>
+<tr><td></td><td><a href="https://github.com/PepperBelly01/RS3-XBERecomp"><b>Rainbow Six 3 and Black Arrow XBE Recomp</b></a></td><td>Play the original Xbox versions of Tom Clancy&#x27;s Rainbow Six 3 and Black Arrow on a PC, with higher resolutions and modern features. The code is translated from the Xbox executables you own.</td></tr>
+<tr><td><a href="https://github.com/ogdanimal/FFDimensions-Recomp"><img src="images/ffdimensions-recomp-og.png" width="160" alt="ogdanimal/FFDimensions-Recomp"></a></td><td><a href="https://github.com/ogdanimal/FFDimensions-Recomp"><b>FFDimensions-Recomp</b></a><br><sub>ogdanimal</sub></td><td>Static recompilation that turns the closed-source Android game Final Fantasy Dimensions into a native port for Windows, Linux and macOS. Bring your own game.</td></tr>
+<tr><td></td><td><a href="https://github.com/klark231/ge3-recomp"><b>ge3-recomp</b></a><br><sub>klark231</sub></td><td>Lets GOD EATER 3 run natively on Android by writing new versions of the console parts the game talks to. You need your own game files.</td></tr>
+<tr><td></td><td><a href="https://github.com/Jauidev/halo4recomp"><b>halo4recomp</b></a><br><sub>Jauidev</sub></td><td>Makes Halo 4 from Xbox 360 run as a native Android app with its own Vulkan graphics. You supply the game files.</td></tr>
+<tr><td></td><td><a href="https://github.com/KG2G/ghostsquad-recomp"><b>Ghost Squad Recomp</b></a></td><td>Play the arcade light-gun game Ghost Squad (Sega Chihiro) natively on Windows or Linux, with widescreen, higher resolution and support for modern guns and controllers. No game data is included.</td></tr>
+<tr><td></td><td><a href="https://github.com/hcc35980-ai/FASTRMX-Recomp"><b>FASTRMX-Recomp</b></a><br><sub>hcc35980-ai</sub></td><td>Turns the Switch racing game FAST RMX into a Windows program that runs natively at high resolution. Bring your own dump.</td></tr>
+<tr><td><a href="https://github.com/rages4calm/g-nome-recomp"><img src="images/g-nome-recomp-og.png" width="160" alt="rages4calm/g-nome-recomp"></a></td><td><a href="https://github.com/rages4calm/g-nome-recomp"><b>g-nome-recomp</b></a><br><sub>rages4calm</sub></td><td>Recompiles the 1997 closed-source PC mech game G-Nome so it runs natively on modern Windows with better graphics and multiplayer. Bring your own disc.</td></tr>
+<tr><td></td><td><a href="https://github.com/LUCKYnWILD/Lucky-and-Wild-Reloaded-HD"><b>Lucky &amp; Wild Reloaded HD</b></a></td><td>Turns Namco&#x27;s closed-source 1993 arcade game Lucky &amp; Wild into a free native Windows program after you provide your own ROM set. The 68000 code is statically recompiled to C, with higher resolutions up to 4K, lightgun, controller and racing-wheel support.</td></tr>
+<tr><td></td><td><a href="https://github.com/Isaaki87/Tekken5NativeRecomp"><b>Tekken 5 Native Recomp</b></a></td><td>Run Tekken 5 (PS2 PAL version) as a native Windows program instead of emulating it. The game is built on your computer from your own disc; nothing from the game is included in the download.</td></tr>
+<tr><td></td><td><a href="https://github.com/SageChaozu/hook-arcade-recomp"><b>hook-arcade-recomp</b></a><br><sub>SageChaozu</sub></td><td>Static recompilation of the 1992 Irem arcade beat &#x27;em up Hook into native Windows C code, with online multiplayer added (needs your own ROM).</td></tr>
+<tr><td></td><td><a href="https://github.com/fredwurd/Friday13thRecomp"><b>Friday the 13th NES Recomp</b></a></td><td>A native Windows version of the NES game Friday the 13th, made by translating the 6502 code with NESRecomp. No ROM is included; supports two players, save states and modern controllers.</td></tr>
+</table>
+
+<details>
+<summary>Browse the complete category (+9)</summary>
+
+<table>
+<tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td><a href="https://github.com/johnatan28/GabrielRecomp"><img src="https://opengraph.githubassets.com/39d54dcc98dbecf61ae92e9e67a255992b1c223b2d6fe9d1567b64b486696b50/johnatan28/GabrielRecomp" width="160" alt="johnatan28/GabrielRecomp"></a></td><td><a href="https://github.com/johnatan28/GabrielRecomp"><b>GabrielRecomp</b></a><br><sub>johnatan28</sub></td><td>Turns the 2004 original Xbox action game Van Helsing into a native Windows program by statically recompiling its code, so you can play it on modern PCs with your own copy.</td></tr>
+<tr><td><a href="https://github.com/kiiro94/ViperRecomp"><img src="images/viperrecomp-og.png" width="160" alt="kiiro94/ViperRecomp"></a></td><td><a href="https://github.com/kiiro94/ViperRecomp"><b>ViperRecomp</b></a><br><sub>kiiro94</sub></td><td>A static recompilation that turns the 1998 PC racing game Viper Racing into a native program for modern Linux and Windows, so you can play the original without an emulator.</td></tr>
+<tr><td></td><td><a href="https://github.com/ff4tay-pixel/ff4tay-recomp"><b>Final Fantasy IV: The After Years Recomp</b></a></td><td>Play Final Fantasy IV: The After Years (original WiiWare version) natively on Windows. The code is recompiled from the game you own; adds higher resolution, bestiary, music player and optional mods.</td></tr>
+<tr><td></td><td><a href="https://github.com/soarqin/dos-recomp"><b>dos-recomp</b></a><br><sub>soarqin</sub></td><td>Turns classic DOS games like Empire of the Angel II into native apps for PC, web and phones by recompiling their code.</td></tr>
+<tr><td></td><td><a href="https://github.com/artem03r/alien-front-recomp"><b>Alien Front Online Recomp</b></a></td><td>A native Windows recompilation of the Dreamcast online shooter Alien Front Online. Features a Vulkan renderer, higher resolutions and experimental online play via Dreamcast Live. Bring your own disc.</td></tr>
+<tr><td></td><td><a href="https://github.com/TheAndersMadsen/d2-recomp"><b>d2-recomp</b></a><br><sub>TheAndersMadsen</sub></td><td>Takes Diablo II: Lord of Destruction and rebuilds it as native code that runs on Linux, phones and more, without an emulator. Still experimental.</td></tr>
+<tr><td><a href="https://github.com/chrisc06/NFS-The-Run-android-Recomp"><img src="images/nfs-the-run-recomp-og.png" width="160" alt="chrisc06/NFS-The-Run-android-Recomp"></a></td><td><a href="https://github.com/chrisc06/NFS-The-Run-android-Recomp"><b>NFS-The-Run-android-Recomp</b></a><br><sub>chrisc06</sub></td><td>Native recompilation of the closed-source Android version of Need for Speed: The Run so it can run on PC. Bring your own game files.</td></tr>
+<tr><td></td><td><a href="https://github.com/eadaradhiraj/whacked-recomp"><b>whacked-recomp</b></a><br><sub>eadaradhiraj</sub></td><td>Turns the old Xbox game Whacked! into a program that runs directly on your PC, no emulator needed. Bring your own disc.</td></tr>
+<tr><td></td><td><a href="https://github.com/xeij/strongholdcrusader-recomp"><b>strongholdcrusader-recomp</b></a><br><sub>xeij</sub></td><td>Static recompilation that ports the Windows strategy game Stronghold Crusader HD (2002) to native Apple silicon Macs by lifting x86 code to C++ then arm64, mapping old DirectDraw to Metal.</td></tr>
+</table>
+
+</details>
+
+
 #### Asset extraction & tools
 
 <table>
@@ -1178,6 +1313,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/secdev/scapy"><img src="https://raw.githubusercontent.com/secdev/scapy/master/doc/scapy/graphics/scapy_logo.png" width="160" alt="secdev/scapy"></a></td><td><a href="https://github.com/secdev/scapy"><b>scapy</b></a><br><sub>secdev</sub></td><td>Python packet crafting and dissection library for reversing and testing network protocols.</td></tr>
 <tr><td><a href="https://github.com/wireshark/wireshark"><img src="images/wireshark-gui.png" width="160" alt="wireshark/wireshark"></a></td><td><a href="https://github.com/wireshark/wireshark"><b>wireshark</b></a><br><sub>wireshark</sub></td><td>See every packet on the wire, decoded</td></tr>
 <tr><td><a href="https://github.com/postlund/pyatv"><img src="https://opengraph.githubassets.com/1/postlund/pyatv" width="160" alt="postlund/pyatv"></a></td><td><a href="https://github.com/postlund/pyatv"><b>pyatv</b></a><br><sub>postlund</sub></td><td>Control Apple TVs and AirPlay devices from Python</td></tr>
+<tr><td></td><td><a href="https://github.com/ehmo/imsg"><b>imsg</b></a><br><sub>ehmo</sub></td><td>A pure-Rust reimplementation of Apple&#x27;s closed-source iMessage protocol, so you can send and receive messages without Apple&#x27;s software.</td></tr>
 <tr><td><a href="https://github.com/a-funk/open-appleremote"><img src="images/badged/a-funk-open-appleremote.webp" alt="a-funk/open-appleremote (Linux)" width="160"></a></td><td><a href="https://github.com/a-funk/open-appleremote"><b>open-appleremote</b></a><br><sub>a-funk</sub></td><td>Use Apple&#x27;s first-gen Siri Remote on Linux, gestures included</td></tr>
 <tr><td></td><td><a href="https://github.com/unixoide/5th-echelon"><b>5th Echelon</b></a></td><td>Community-run dedicated server that keeps the multiplayer of Splinter Cell games (especially Blacklist) alive after official servers shut down.</td></tr>
 <tr><td></td><td><a href="https://github.com/DarkEnergyProcessor/NPPS4"><b>NPPS4</b></a></td><td>An open-source private server that recreates the online features of the discontinued mobile game Love Live! School Idol Festival.</td></tr>
@@ -1188,14 +1324,14 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td></td><td><a href="https://github.com/ethanntann/massage-chair-mcp"><b>massage-chair-mcp</b></a><br><sub>ethanntann</sub></td><td>MCP server that reverse-engineered the closed Bluetooth LE protocol of the OSIM uDiva3 massage chair so an AI agent can control it.</td></tr>
 <tr><td><a href="https://github.com/notBlubbll/pg-decomp"><img src="https://opengraph.githubassets.com/1/notBlubbll/pg-decomp" width="160" alt="pg-decomp"></a></td><td><a href="https://github.com/notBlubbll/pg-decomp"><b>pg-decomp</b></a></td><td>Documentation of the closed-source 2014 game Pangenesis&#x27;s network protocol and server behavior, recovered purely by reverse engineering the shipped binaries.</td></tr>
 <tr><td></td><td><a href="https://github.com/squirelworks/Graal_analysis"><b>Graal_analysis</b></a><br><sub>squirelworks</sub></td><td>Detailed reverse-engineering notes on the old online game Graal: network protocol, file formats, NPC scripting language and client internals.</td></tr>
-<tr><td><a href="https://github.com/koprjaa/gree-local"><img src="https://opengraph.githubassets.com/1/koprjaa/gree-local" width="160" alt="gree-local"></a></td><td><a href="https://github.com/koprjaa/gree-local"><b>gree-local</b></a></td><td>Open-source local controller for a Gree air conditioner, built by reverse engineering the closed-source WiFi module&#x27;s protocol so it works without the vendor cloud or app.</td></tr>
 </table>
 
 <details>
-<summary>Browse the complete category (+2)</summary>
+<summary>Browse the complete category (+3)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td><a href="https://github.com/koprjaa/gree-local"><img src="https://opengraph.githubassets.com/1/koprjaa/gree-local" width="160" alt="gree-local"></a></td><td><a href="https://github.com/koprjaa/gree-local"><b>gree-local</b></a></td><td>Open-source local controller for a Gree air conditioner, built by reverse engineering the closed-source WiFi module&#x27;s protocol so it works without the vendor cloud or app.</td></tr>
 <tr><td></td><td><a href="https://github.com/OhrElyon26/dplayx"><b>dplayx</b></a><br><sub>OhrElyon26</sub></td><td>A clean-room open-source Rust rewrite of Microsoft’s old DirectPlay networking library (versions 2/3/4 plus Lobby) so Windows programs can use it without the original closed-source DLL.</td></tr>
 <tr><td></td><td><a href="https://github.com/Chrissieleinchen/dooya-nobily-cc1101"><b>dooya-nobily-cc1101</b></a></td><td>Reverse-engineering the Dooya/Nobily (PR5) 433 MHz roller-shutter protocol, with an ESP32 + CC1101 sniffer, sender and web-UI firmware.</td></tr>
 </table>
@@ -1285,7 +1421,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+207)</summary>
+<summary>Browse the complete category (+208)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
@@ -1411,6 +1547,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td></td><td><a href="https://github.com/T4ctica1YT/UEWASM"><b>UEWASM</b></a><br><sub>T4ctica1YT</sub></td><td>Static recompiler that turns Windows x64 Unreal Engine 4/5 games into WebAssembly so they can run in the browser.</td></tr>
 <tr><td><a href="https://github.com/isledecomp/reprobit"><img src="images/reprobit-og.png" width="160" alt="isledecomp/reprobit"></a></td><td><a href="https://github.com/isledecomp/reprobit"><b>reprobit</b></a><br><sub>isledecomp</sub></td><td>Helps matching decompilation projects rebuild old software byte-for-byte with the original compiler and prove the result is trustworthy.</td></tr>
 <tr><td></td><td><a href="https://github.com/sp00nznet/recompclass"><b>recompclass</b></a><br><sub>sp00nznet</sub></td><td>An open course teaching static binary recompilation — how to lift compiled programs to C and recompile them for modern hardware, with labs and reference solutions.</td></tr>
+<tr><td></td><td><a href="https://github.com/isneoz1/revelix"><b>revelix</b></a><br><sub>isneoz1</sub></td><td>An open reverse-engineering toolkit with a built-in Ghidra decompiler (as WebAssembly) that works as an MCP server, CLI, or web UI for AI agents and humans.</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/decompdecomp"><b>decompdecomp</b></a><br><sub>RetroReversing</sub></td><td>A fork of decompdecomp that makes AI-assisted matching decompilation of owned games faster and cheaper</td></tr>
 <tr><td><a href="https://github.com/lingbol088-spec/local-binary-index"><img src="https://opengraph.githubassets.com/1/lingbol088-spec/local-binary-index" width="160" alt="lingbol088-spec/local-binary-index"></a></td><td><a href="https://github.com/lingbol088-spec/local-binary-index"><b>local-binary-index</b></a><br><sub>lingbol088-spec</sub></td><td>A free offline tool that looks inside Windows program files to find packers, original entry points, import tables and anti-debug tricks, and talks to AI agents via MCP.</td></tr>
 <tr><td><a href="https://github.com/giacomo-folli/awesome-ai-craft"><img src="images/awesome-ai-craft-og.png" width="160" alt="giacomo-folli/awesome-ai-craft"></a></td><td><a href="https://github.com/giacomo-folli/awesome-ai-craft"><b>awesome-ai-craft</b></a><br><sub>giacomo-folli</sub></td><td>A curated list of software and games rebuilt from scratch with AI-driven clean-room reimplementation and reverse engineering.</td></tr>

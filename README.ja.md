@@ -6,7 +6,7 @@
 
 逆解析プロジェクト、ツール、エージェントのワークフローを対象・プラットフォーム・技術別に整理したカタログです。ゲームの逆コンパイルと再コンパイル、アプリの再実装、Android・JavaScript 解析、プロトコル、ファームウェアの既存成果を探せます。
 
-**932 件の項目 · 926 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
+**934 件の項目 · 928 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
 
 Switch 2 は編集上の優先項目であり、人気の実測順位ではありません。各分類は既存の累計 Star スナップショット順で、リアルタイムのトレンドではありません。取得日時は未記録、件数不明の項目は末尾です。全項目を保持しています。
 
@@ -37,6 +37,7 @@ Switch 2 は編集上の優先項目であり、人気の実測順位ではあ�
   - [ニンテンドー3DS](#ニンテンドー3ds)
   - [PlayStation](#playstation)
   - [PlayStation 2](#playstation-2)
+  - [PlayStation Portable](#playstation-portable)
   - [Xbox / Xbox 360](#xbox--xbox-360)
   - [PC / DOS / PC-98](#pc--dos--pc-98)
 - [アプリ / Electron / デスクトップ](#atlas-app)
@@ -219,6 +220,14 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 </details>
 
 
+#### 静的再コンパイル
+
+<table>
+<tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
+<tr><td><a href="https://github.com/zWalt01/Country-Box"><img src="images/country-box-og.png" width="160" alt="zWalt01/Country-Box"></a></td><td><a href="https://github.com/zWalt01/Country-Box"><b>Country-Box</b></a><br><sub>zWalt01</sub></td><td>Switch版『ドンキーコング リターンズ HD』と『トロピカルフリーズ』を、自分のダンプからネイティブなLinux/Steam Deck用ゲームに変換する。</td></tr>
+<tr><td><a href="https://github.com/ProjectHorizons/Horizons"><img src="images/horizons-og.png" width="160" alt="ProjectHorizons/Horizons"></a></td><td><a href="https://github.com/ProjectHorizons/Horizons"><b>Horizons</b></a><br><sub>ProjectHorizons</sub></td><td>ニンテンドースイッチの『あつまれ どうぶつの森』を静的再コンパイルで Windows、Linux、macOS、Android 向けネイティブポートにしたファンプロジェクト。</td></tr>
+</table>
+
 ### ファミコン / NES
 
 #### 逆コンパイル / 再コンパイル
@@ -235,6 +244,13 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
 <tr><td><a href="https://github.com/formae-group/ducktales-recompiled"><img src="images/badged/formae-group-ducktales-recompiled.webp" alt="formae-group/ducktales-recompiled (Windows)" width="160"></a></td><td><a href="https://github.com/formae-group/ducktales-recompiled"><b>ducktales-recompiled</b></a><br><sub>formae-group</sub></td><td>クラシックNESゲーム『ダックテイルズ』の元のバイナリをNESRecompで翻訳し、エミュレータなしでPCで遊べるようにした無料オープンソースプロジェクト。</td></tr>
 <tr><td></td><td><a href="https://github.com/GrubGrubgit/cv2-recomp"><b>cv2-recomp</b></a><br><sub>GrubGrubgit</sub></td><td>NES の名作 Castlevania II: Simon&#x27;s Quest をネイティブコードに静的再コンパイルしたもの。英語再翻訳版も付属。</td></tr>
+</table>
+
+#### 静的再コンパイル
+
+<table>
+<tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
+<tr><td></td><td><a href="https://github.com/mstan/MegaMan2NESRecomp"><b>MegaMan2NESRecomp</b></a><br><sub>mstan</sub></td><td>NESRecomp を使ってクローズドソースの『ロックマン2』（ファミコン）をネイティブ PC コードに静的再コンパイル。</td></tr>
 </table>
 
 #### アセット抽出・ツール
@@ -444,6 +460,15 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td></td><td><a href="https://github.com/wootbeer/millianhero"><b>millianhero</b></a><br><sub>wootbeer</sub></td><td>1998年のN64ゲーム『ボンバーマンヒーロー』を静的再コンパイルでネイティブPC/Android移植。自分のROMが必要。</td></tr>
 </table>
 
+#### 静的再コンパイル
+
+<table>
+<tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
+<tr><td><a href="https://github.com/ADHD-TISM/South-Park-Recomp"><img src="images/south-park-n64-cover.jpg" width="160" alt="ADHD-TISM/South-Park-Recomp"></a></td><td><a href="https://github.com/ADHD-TISM/South-Park-Recomp"><b>South-Park-Recomp</b></a><br><sub>ADHD-TISM</sub></td><td>N64 版『サウスパーク』を静的再コンパイルして、エミュレーターなしで Windows 上でネイティブ動作させる初期段階のプロジェクト</td></tr>
+<tr><td><a href="https://github.com/idealcreativebr/gitlab-sonicdcer--starfox64recomp"><img src="images/starfox64recomp-og.png" width="160" alt="idealcreativebr/gitlab-sonicdcer--starfox64recomp"></a></td><td><a href="https://github.com/idealcreativebr/gitlab-sonicdcer--starfox64recomp"><b>gitlab-sonicdcer--starfox64recomp</b></a><br><sub>idealcreativebr</sub></td><td>クローズドソースのN64ゲーム『スターフォックス64』を静的再コンパイルでモダンなネイティブ移植にするプロジェクトの公開ミラー。自分のROMが必要。</td></tr>
+<tr><td><a href="https://github.com/idealcreativebr/gitlab-sonicdcer--mariokart64recomp"><img src="images/mariokart64recomp-og.png" width="160" alt="idealcreativebr/gitlab-sonicdcer--mariokart64recomp"></a></td><td><a href="https://github.com/idealcreativebr/gitlab-sonicdcer--mariokart64recomp"><b>gitlab-sonicdcer--mariokart64recomp</b></a><br><sub>idealcreativebr</sub></td><td>クローズドソースのN64ゲーム『マリオカート64』を静的再コンパイルで機能強化されたモダンネイティブ移植にする公開ミラー。自分のROMが必要。</td></tr>
+</table>
+
 #### アセット抽出・ツール
 
 <table>
@@ -487,6 +512,13 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td><a href="https://github.com/Odrannnn/MetroidPrimePort"><img src="https://upload.wikimedia.org/wikipedia/en/b/ba/MetroidPrimebox.jpg" width="160" alt="Odrannnn/MetroidPrimePort"></a></td><td><a href="https://github.com/Odrannnn/MetroidPrimePort"><b>MetroidPrimePort</b></a><br><sub>Odrannnn</sub></td><td>非公開ソースのゲームキューブ版『メトロイドプライム』をマッチングデコンパイルからネイティブ移植。エミュなしで動作し、リマスター版モデルも読み込めます。</td></tr>
 </table>
 
+#### 静的再コンパイル
+
+<table>
+<tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
+<tr><td><a href="https://github.com/Vyzroh/mp7-recomp"><img src="images/mp7-recomp-og.png" width="160" alt="Vyzroh/mp7-recomp"></a></td><td><a href="https://github.com/Vyzroh/mp7-recomp"><b>mp7-recomp</b></a><br><sub>Vyzroh</sub></td><td>元のクローズドソースのゲームキューブ版『マリオパーティ7』を静的再コンパイルでネイティブPC移植にしたもの。自分のディスクが必要。</td></tr>
+</table>
+
 #### アセット抽出・ツール
 
 <table>
@@ -528,6 +560,13 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td><a href="https://github.com/eaxiumnet/swbf3-recomp"><img src="images/badged/icons/windows.webp" alt="eaxiumnet/swbf3-recomp (Windows)"></a></td><td><a href="https://github.com/eaxiumnet/swbf3-recomp"><b>swbf3-recomp</b></a><br><sub>eaxiumnet</sub></td><td>クローズドソースの Wii ゲーム『Star Wars Battlefront III』を静的再コンパイルでネイティブ PC プログラムに変換。自分のディスクが必要。</td></tr>
 <tr><td><a href="https://github.com/wootbeer/gwgrecomp"><img src="images/badged/icons/windows.webp" alt="wootbeer/gwgrecomp (Windows)"></a></td><td><a href="https://github.com/wootbeer/gwgrecomp"><b>gwgrecomp</b></a><br><sub>wootbeer</sub></td><td>Wii の『ジオメトリーウォーズ：ギャラクシーズ』を静的再コンパイルしてモダンなランタイムで動かすネイティブ PC 移植。自分のディスクダンプが必要。</td></tr>
 <tr><td><a href="https://github.com/frootloops-1/resortcompiled"><img src="images/badged/frootloops-1-resortcompiled.webp" alt="frootloops-1/resortcompiled (Windows)" width="160"></a></td><td><a href="https://github.com/frootloops-1/resortcompiled"><b>resortcompiled</b></a><br><sub>frootloops-1</sub></td><td>Wii Sports Resort を静的リコンパイルして PC ネイティブ化するポート（WiiCompiled + Aurora）。PAL のディスクイメージが必要。</td></tr>
+</table>
+
+#### 静的再コンパイル
+
+<table>
+<tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
+<tr><td></td><td><a href="https://github.com/Vyzroh/smg2-recomp"><b>Super Mario Galaxy 2 Recompiled</b></a></td><td>DolRecomp を使って Wii版『スーパーマリオギャラクシー2』をネイティブPCゲームに静的再コンパイルするプロジェクト。ゲームファイルは同梱しない。</td></tr>
 </table>
 
 ### ニンテンドーDS
@@ -586,6 +625,15 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td><a href="https://github.com/williamlavant7-dev/LM2-Recomp"><img src="images/badged/williamlavant7-dev-LM2-Recomp.webp" alt="williamlavant7-dev/LM2-Recomp (Windows)" width="160"></a></td><td><a href="https://github.com/williamlavant7-dev/LM2-Recomp"><b>LM2-Recomp</b></a><br><sub>williamlavant7-dev</sub></td><td>自分で合法的に入手したゲームファイルから静的リコンパイルで作る、ルイージマンション2 HD のネイティブ PC 移植版。</td></tr>
 <tr><td><a href="https://github.com/Okxmir/chibi-robo-zip-lash-recompiled"><img src="images/badged/Okxmir-chibi-robo-zip-lash-recompiled.webp" alt="Okxmir/chibi-robo-zip-lash-recompiled (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/Okxmir/chibi-robo-zip-lash-recompiled"><b>chibi-robo-zip-lash-recompiled</b></a><br><sub>Okxmir</sub></td><td>3DS のゲーム『ちびロボ！ジップラッシュ』を自分のカートリッジイメージで Windows や Linux 上でネイティブに動かす。コードは事前に翻訳済み。</td></tr>
 <tr><td><a href="https://github.com/Recoi1/RE-DEX"><img src="images/badged/Recoi1-RE-DEX.webp" alt="Recoi1/RE-DEX (Windows)" width="160"></a></td><td><a href="https://github.com/Recoi1/RE-DEX"><b>RE-DEX</b></a><br><sub>Recoi1</sub></td><td>クローズドソースの 3DS 版『ポケットモンスター X/Y』を静的再コンパイルして、X と Y のプレイヤーが一緒に遊べる共有オンライン世界付きのネイティブ PC ゲームに。</td></tr>
+</table>
+
+#### 静的再コンパイル
+
+<table>
+<tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
+<tr><td><a href="https://github.com/Angle-Brackets/UprisingRecompiled"><img src="https://opengraph.githubassets.com/placeholder" width="160" alt="Angle-Brackets/UprisingRecompiled"></a></td><td><a href="https://github.com/Angle-Brackets/UprisingRecompiled"><b>UprisingRecompiled</b></a><br><sub>Angle-Brackets</sub></td><td>3DS の Kid Icarus: Uprising を Windows、macOS、Linux、Nintendo Switch 向けにネイティブ再コンパイル。自分の復号済み ROM が必要です。</td></tr>
+<tr><td></td><td><a href="https://github.com/meandmydawgcoco-collab/sonic-generations-pc"><b>sonic-generations-pc</b></a><br><sub>meandmydawgcoco-collab</sub></td><td>静的再コンパイルでクローズドソースの『ソニックジェネレーションズ』（ニンテンドー3DS）をネイティブ Windows に。</td></tr>
+<tr><td></td><td><a href="https://github.com/vVKamiVv/New-Persona-3D"><b>New-Persona-3D</b></a><br><sub>vVKamiVv</sub></td><td>3DSゲーム『ペルソナQ』と『ペルソナQ2』を静的再コンパイルしてPCでネイティブに動かすポート。自分のゲームROMが必要。</td></tr>
 </table>
 
 #### アセット抽出・ツール
@@ -650,6 +698,14 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td><a href="https://github.com/aitorcachero/breath4-recomp"><img src="images/badged/aitorcachero-breath4-recomp.webp" alt="aitorcachero/breath4-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/aitorcachero/breath4-recomp"><b>breath4-recomp</b></a><br><sub>aitorcachero</sub></td><td>オリジナルの PlayStation 1 版ブレス オブ ファイアIV を、エミュレータなしで動くネイティブ PC プログラムに変えます。自分のゲームディスクが必要です。</td></tr>
 <tr><td><a href="https://github.com/aoxzh/digimon-rumble-arena-recomp"><img src="images/badged/aoxzh-digimon-rumble-arena-recomp.webp" alt="aoxzh/digimon-rumble-arena-recomp (Windows, Linux, Android)" width="160"></a></td><td><a href="https://github.com/aoxzh/digimon-rumble-arena-recomp"><b>digimon-rumble-arena-recomp</b></a><br><sub>aoxzh</sub></td><td>オリジナルの PlayStation 版『デジモンテイマーズ バトルエボリューション』（北米版 Digimon Rumble Arena）のコードを静的に再コンパイルして、Windows・Linux・Android でエミュレータなしにネイティブ実行できるようにしたポート。自分のディスクを用意してください。</td></tr>
 <tr><td><a href="https://github.com/carlhako/puchicarat-recomp"><img src="images/badged/carlhako-puchicarat-recomp.webp" alt="carlhako/puchicarat-recomp (Linux)" width="160"></a></td><td><a href="https://github.com/carlhako/puchicarat-recomp"><b>puchicarat-recomp</b></a><br><sub>carlhako</sub></td><td>クローズドソースのPSXパズルゲーム『プチカラット』を静的リコンパイルでネイティブLinux版に。MIPS→CリコンパイラとPSXハードウェアランタイム付き。ゲームデータなし。</td></tr>
+</table>
+
+#### 静的再コンパイル
+
+<table>
+<tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
+<tr><td></td><td><a href="https://github.com/TerpToke/SmashingRecomp"><b>SmashingRecomp</b></a><br><sub>TerpToke</sub></td><td>PS1 のクローズドソースゲーム The Wild Thornberrys: Animal Adventures をネイティブ Windows 向けに再コンパイル</td></tr>
+<tr><td><a href="https://github.com/castanhojfc/HogsOfWarRecomp"><img src="images/hogs-of-war-cover.jpg" width="160" alt="castanhojfc/HogsOfWarRecomp"></a></td><td><a href="https://github.com/castanhojfc/HogsOfWarRecomp"><b>HogsOfWarRecomp</b></a><br><sub>castanhojfc</sub></td><td>クラシックな PS1 ターン制戦略ゲーム『Hogs of War』を静的再コンパイルでネイティブ PC 版にし、ワイドスクリーンや高速ロードに対応</td></tr>
 </table>
 
 ### PlayStation 2
@@ -746,6 +802,28 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 
 </details>
 
+
+#### 静的再コンパイル
+
+<table>
+<tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
+<tr><td><a href="https://github.com/batinium/gta-sa-ps2-recompiled"><img src="https://raw.githubusercontent.com/batinium/gta-sa-ps2-recompiled/main/docs/images/cover.jpg" width="160" alt="batinium/gta-sa-ps2-recompiled"></a></td><td><a href="https://github.com/batinium/gta-sa-ps2-recompiled"><b>gta-sa-ps2-recompiled</b></a><br><sub>batinium</sub></td><td>クローズドソースの『GTA サンアンドレアス』PS2版をネイティブの Windows/Mac/Linux プログラムに静的再コンパイル。ディスクは自分で用意（ゲームファイルは含まれない）。</td></tr>
+<tr><td></td><td><a href="https://github.com/BigDaddyJRich/hctp-recomp"><b>hctp-recomp</b></a><br><sub>BigDaddyJRich</sub></td><td>もう一つのコミュニティ版：クラシックなPS2レスリングゲーム『WWE SmackDown! Here Comes the Pain』を静的再コンパイルでWindowsネイティブプログラムにしたもの。自分のディスクを使う。</td></tr>
+<tr><td></td><td><a href="https://github.com/PotatoRecomp/HCTP-PS2Recomp"><b>HCTP-PS2Recomp</b></a><br><sub>PotatoRecomp</sub></td><td>昔のPS2レスリングゲーム『WWE SmackDown! Here Comes the Pain』を、自分のディスクを使って現代のPCやAndroidスマホでネイティブに遊べるアプリにしたもの。</td></tr>
+<tr><td></td><td><a href="https://github.com/Squall1904/ffx-recomp"><b>FFX Recomp</b></a></td><td>PS2 欧州/インターナショナル版『ファイナルファンタジーX』を、自分のディスクイメージから静的再コンパイルしてネイティブPC版にするプロジェクト。</td></tr>
+<tr><td></td><td><a href="https://github.com/gotolouco/ChronoVan"><b>ChronoVan (Sly Cooper: Thieves in Time)</b></a></td><td>PS Vita版『Sly Cooper: Thieves in Time』を事前に静的再コンパイルして、エミュレータなしで動くネイティブWindowsプログラムにするプロジェクト。</td></tr>
+<tr><td></td><td><a href="https://github.com/ChunMargin/ac5recomp-android"><b>ac5recomp-android</b></a><br><sub>ChunMargin</sub></td><td>エースコンバット5の静的再コンパイルを Android に非公式移植し、JIT と Vulkan で PS2 ゲームをスマホ上でネイティブ実行</td></tr>
+</table>
+
+### PlayStation Portable
+
+#### 逆コンパイル / 再コンパイル
+
+<table>
+<tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
+<tr><td></td><td><a href="https://github.com/KurigohantoKamehameha/ccc-decomp"><b>ccc-decomp</b></a><br><sub>KurigohantoKamehameha</sub></td><td>PSP ゲーム『フェイト/エクストラ CCC』の非公開ソースを、元の EBOOT とバイト単位で一致する C/C++ に復元。</td></tr>
+<tr><td></td><td><a href="https://github.com/IIIzaninIII/ctw-psp-decomp"><b>GTA: Chinatown Wars (PSP) decomp</b></a></td><td>PSP版『Grand Theft Auto: Chinatown Wars』の機械語を読みやすいCコードに逆コンパイルし、元のゲームファイルとバイト単位で一致する形で再構築するプロジェクト。</td></tr>
+</table>
 
 ### Xbox / Xbox 360
 
@@ -857,6 +935,23 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 
 </details>
 
+
+#### 静的再コンパイル
+
+<table>
+<tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
+<tr><td></td><td><a href="https://github.com/mchughalex/skate3recomp"><b>skate3recomp</b></a><br><sub>mchughalex</sub></td><td>Xbox 360のSkate 3をネイティブPC再コンパイルにし、現代のD3D12/Vulkanレンダラー付き。自分のダンプが必要</td></tr>
+<tr><td></td><td><a href="https://github.com/TGP482/BLACK-XBERecomp"><b>BLACK-XBERecomp</b></a><br><sub>TGP482</sub></td><td>オリジナル Xbox ゲーム BLACK（2006）をネイティブ Windows プログラムに静的再コンパイル。自分のゲームファイルが必要です。</td></tr>
+<tr><td><a href="https://github.com/machinebreak/mk9-lauta"><img src="images/mk9-lauta-og.png" width="160" alt="machinebreak/mk9-lauta"></a></td><td><a href="https://github.com/machinebreak/mk9-lauta"><b>mk9-lauta</b></a><br><sub>machinebreak</sub></td><td>Xbox 360版『モータルコンバット9 コンプリートエディション』を、自分のディスクイメージからロールバックネットコード付きのネイティブWindows/Linuxゲームにする。</td></tr>
+<tr><td></td><td><a href="https://github.com/Spooky098529/ITC-Recomp"><b>ITC-Recomp (Import Tuner Challenge)</b></a></td><td>クローズドソースの Xbox 360 レースゲーム『Import Tuner Challenge』を、自分のゲームデータを用意すれば Windows と Linux でネイティブに動く無料プログラムに。最初は ReXGlue による静的再コンパイルで始まり、今は独自の Vulkan / Direct3D レンダラーと実験的レイトレーシング付き。</td></tr>
+<tr><td></td><td><a href="https://github.com/fromsoftserve/ACFA-Recomp"><b>ACFA-Recomp (Armored Core: For Answer)</b></a></td><td>クローズドソースの Xbox 360 メカゲーム『アーマード・コア フォーアンサー』を、自分のコピーを用意すれば Windows でネイティブに動かせるように。ReXGlue による静的再コンパイル＋独自ランチャーとオプションの DirectX 12 グラフィック強化。</td></tr>
+<tr><td></td><td><a href="https://github.com/Erikssen04/pes13-nx"><b>pes13-nx</b></a><br><sub>Erikssen04</sub></td><td>Xbox 360 版『ウイニングイレブン 2013』を静的再コンパイルして、試合中 60fps で動くネイティブな Switch 自作ソフトに。</td></tr>
+<tr><td></td><td><a href="https://github.com/PopeyeP1ay/Dead-Island-Riptide-Recompiled"><b>Dead-Island-Riptide-Recompiled</b></a><br><sub>PopeyeP1ay</sub></td><td>Xbox 360版『デッドアイランド：リプタイド』（2013）を静的再コンパイルでネイティブWindowsプログラム（Vulkan）に変換し、エミュレータなしでクローズドソースのコンソールゲームをPCで遊べるようにする。</td></tr>
+<tr><td></td><td><a href="https://github.com/zapiltar/KungFuPandaRecomp"><b>KungFuPandaRecomp</b></a><br><sub>zapiltar</sub></td><td>Xbox 360 のクローズドソース Kung Fu Panda を Android 向けに静的再コンパイル</td></tr>
+<tr><td></td><td><a href="https://github.com/PrdnID/NSV3-Android"><b>NSV3-Android</b></a><br><sub>PrdnID</sub></td><td>クローズドソースの『NBA Street V3』（Xbox）を静的リコンパイルして、Vulkan と SDL3 で動くネイティブ Android アプリにする（ディスク持参）</td></tr>
+<tr><td></td><td><a href="https://github.com/nvd123-YT/CastleCrashersXBLA-Recomp"><b>CastleCrashersXBLA-Recomp</b></a><br><sub>nvd123-YT</sub></td><td>Xbox 360 XBLA のクローズドソース Castle Crashers を ReXGlue でネイティブPC向けに再コンパイル</td></tr>
+<tr><td></td><td><a href="https://github.com/Simon3Sarkis/graw-pc-recomp"><b>graw-pc-recomp</b></a><br><sub>Simon3Sarkis</sub></td><td>クローズドソースの『Ghost Recon Advanced Warfighter』（Xbox 360）を静的リコンパイルしてネイティブ Windows プログラムにする</td></tr>
+</table>
 
 #### アセット抽出・ツール
 
@@ -1085,6 +1180,46 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 </details>
 
 
+#### 静的再コンパイル
+
+<table>
+<tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
+<tr><td><a href="https://github.com/MormonFTP-hub/gt5-recomp"><img src="https://opengraph.githubassets.com/288de9bedcbbe4cc4a4e8c1dc84aa94bb01469bff7f803004d9bdc583b44d887/MormonFTP-hub/gt5-recomp" width="160" alt="MormonFTP-hub/gt5-recomp"></a></td><td><a href="https://github.com/MormonFTP-hub/gt5-recomp"><b>gt5-recomp</b></a><br><sub>MormonFTP-hub</sub></td><td>PS3 のレースゲーム『グランツーリスモ 5』の PowerPC コードを静的再コンパイルしてネイティブな PC ポートにするプロジェクト。自分のディスクがあれば高解像度・高フレームレートで遊べる。</td></tr>
+<tr><td><a href="https://github.com/NoRain211/doa2u-re"><img src="https://opengraph.githubassets.com/4ac4d7696116f0e89c3a08b4c38e60fe3da9b2cd43a796979ee8e5cc126d21ce/NoRain211/doa2u-re" width="160" alt="NoRain211/doa2u-re"></a></td><td><a href="https://github.com/NoRain211/doa2u-re"><b>doa2u-re</b></a><br><sub>NoRain211</sub></td><td>オリジナル Xbox の対戦格闘ゲーム『デッド・オア・アライブ 2 アルティメット』のコードを静的再コンパイルして、ネイティブな Windows プログラムにするプロジェクト。ディスクを持っていればエミュレーターなしで遊べる。</td></tr>
+<tr><td></td><td><a href="https://github.com/davidptrssvea/HOTD4-recomp"><b>HOTD4-recomp</b></a><br><sub>davidptrssvea</sub></td><td>アーケードの光銃シューター『ザ・ハウス・オブ・ザ・デッド4』を静的リコンパイルしてPCで動かせるようにした版。トロフィーや章選択、Sinden対応、4Kなどを追加（自分のダンプが必要）。</td></tr>
+<tr><td></td><td><a href="https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU"><b>Gran Turismo 4 ReGPU</b></a></td><td>GT4の逆コンパイルしたコードをコンパイルしてWindowsネイティブで動かし、PS2ハードをDirect3D 12で置き換えたポート。自分のディスクが必要。</td></tr>
+<tr><td></td><td><a href="https://github.com/PepperBelly01/RS3-XBERecomp"><b>Rainbow Six 3 and Black Arrow XBE Recomp</b></a></td><td>オリジナルの Xbox 版「Rainbow Six 3」と「Black Arrow」を PC でネイティブに遊べる。高解像度や現代的な機能を追加。コードは所有する Xbox の実行ファイルから翻訳。</td></tr>
+<tr><td><a href="https://github.com/ogdanimal/FFDimensions-Recomp"><img src="images/ffdimensions-recomp-og.png" width="160" alt="ogdanimal/FFDimensions-Recomp"></a></td><td><a href="https://github.com/ogdanimal/FFDimensions-Recomp"><b>FFDimensions-Recomp</b></a><br><sub>ogdanimal</sub></td><td>クローズドソースのAndroidゲーム『ファイナルファンタジー ディメンションズ』を静的再コンパイルでWindows/Linux/macOSのネイティブ移植にしたもの。自分のゲームが必要。</td></tr>
+<tr><td></td><td><a href="https://github.com/klark231/ge3-recomp"><b>ge3-recomp</b></a><br><sub>klark231</sub></td><td>GOD EATER 3 が依存するコンソール部分を新しく書き直して、ゲーム自身のコードが Android で直接動くように。自分のゲームファイルが必要。</td></tr>
+<tr><td></td><td><a href="https://github.com/Jauidev/halo4recomp"><b>halo4recomp</b></a><br><sub>Jauidev</sub></td><td>Xbox 360 の Halo 4 を、独自の Vulkan グラフィックスで Android 上で直接動くネイティブアプリに。ゲームファイルは自分で用意。</td></tr>
+<tr><td></td><td><a href="https://github.com/KG2G/ghostsquad-recomp"><b>Ghost Squad Recomp</b></a></td><td>アーケードの光銃ゲーム「Ghost Squad」（Sega Chihiro）を Windows / Linux でネイティブにプレイ。ワイドスクリーン、高解像度、現代的な銃やコントローラー対応。ゲームデータは含まれない。</td></tr>
+<tr><td></td><td><a href="https://github.com/hcc35980-ai/FASTRMX-Recomp"><b>FASTRMX-Recomp</b></a><br><sub>hcc35980-ai</sub></td><td>Switch のレーシングゲーム FAST RMX を、高解像度で Windows 上で直接動くプログラムに翻訳。自分のダンプが必要。</td></tr>
+<tr><td><a href="https://github.com/rages4calm/g-nome-recomp"><img src="images/g-nome-recomp-og.png" width="160" alt="rages4calm/g-nome-recomp"></a></td><td><a href="https://github.com/rages4calm/g-nome-recomp"><b>g-nome-recomp</b></a><br><sub>rages4calm</sub></td><td>1997年のクローズドソースPCメカゲーム『G-Nome』を現代のWindowsでネイティブに動くよう再コンパイル。グラフィックとマルチプレイが改善。自分のディスクが必要。</td></tr>
+<tr><td></td><td><a href="https://github.com/LUCKYnWILD/Lucky-and-Wild-Reloaded-HD"><b>Lucky &amp; Wild Reloaded HD</b></a></td><td>ナムコのクローズドソース 1993 年アーケードゲーム『Lucky &amp; Wild』を、自分の ROM を用意すれば無料のネイティブ Windows プログラムに。68000 コードを C に静的再コンパイルし、最大 4K、ライトガン、コントローラー、ステアリング対応。</td></tr>
+<tr><td></td><td><a href="https://github.com/Isaaki87/Tekken5NativeRecomp"><b>Tekken 5 Native Recomp</b></a></td><td>鉄拳5（PS2 PAL版）をエミュレータではなくネイティブ Windows プログラムとして実行。自分のディスクから PC 上で生成し、ダウンロードにはゲーム本体は含まれない。</td></tr>
+<tr><td></td><td><a href="https://github.com/SageChaozu/hook-arcade-recomp"><b>hook-arcade-recomp</b></a><br><sub>SageChaozu</sub></td><td>1992年のIremアーケードビートエムアップ『Hook』を静的リコンパイルしてネイティブWindows Cコードにした版。オンラインマルチプレイも追加（自分のROMが必要）。</td></tr>
+<tr><td></td><td><a href="https://github.com/fredwurd/Friday13thRecomp"><b>Friday the 13th NES Recomp</b></a></td><td>NES の「13日の金曜日」を NESRecomp で 6502 コードを翻訳してネイティブ Windows 版に。ROM は含まれず、2人プレイ、セーブステート、現代的なコントローラー対応。</td></tr>
+</table>
+
+<details>
+<summary>このカテゴリをすべて表示 (+9)</summary>
+
+<table>
+<tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
+<tr><td><a href="https://github.com/johnatan28/GabrielRecomp"><img src="https://opengraph.githubassets.com/39d54dcc98dbecf61ae92e9e67a255992b1c223b2d6fe9d1567b64b486696b50/johnatan28/GabrielRecomp" width="160" alt="johnatan28/GabrielRecomp"></a></td><td><a href="https://github.com/johnatan28/GabrielRecomp"><b>GabrielRecomp</b></a><br><sub>johnatan28</sub></td><td>2004年のオリジナル Xbox アクションゲーム『ヴァン・ヘルシング』のコードを静的再コンパイルしてネイティブな Windows プログラムにするプロジェクト。自分のディスクがあれば現代の PC で遊べる。</td></tr>
+<tr><td><a href="https://github.com/kiiro94/ViperRecomp"><img src="images/viperrecomp-og.png" width="160" alt="kiiro94/ViperRecomp"></a></td><td><a href="https://github.com/kiiro94/ViperRecomp"><b>ViperRecomp</b></a><br><sub>kiiro94</sub></td><td>1998年のPCレーシングゲーム『Viper Racing』を静的再コンパイルして、現代の Linux と Windows でエミュレータなしにネイティブ実行できるようにしたプロジェクト。</td></tr>
+<tr><td></td><td><a href="https://github.com/ff4tay-pixel/ff4tay-recomp"><b>Final Fantasy IV: The After Years Recomp</b></a></td><td>ファイナルファンタジーIV ザ・アフターイヤーズ（オリジナル WiiWare 版）を Windows でネイティブにプレイ。所有するゲームから再コンパイルし、高解像度、ベスティアリ、ミュージックプレイヤー、オプション mod を追加。</td></tr>
+<tr><td></td><td><a href="https://github.com/soarqin/dos-recomp"><b>dos-recomp</b></a><br><sub>soarqin</sub></td><td>天使帝国 II などのクラシックな DOS ゲームを静的再コンパイルして、PC・ウェブ・スマホで動くネイティブアプリに。</td></tr>
+<tr><td></td><td><a href="https://github.com/artem03r/alien-front-recomp"><b>Alien Front Online Recomp</b></a></td><td>ドリームキャストのオンラインシューター「Alien Front Online」のネイティブ Windows 再コンパイル。Vulkan レンダラ、高解像度、Dreamcast Live 経由の実験的オンライン対応。自分のディスクが必要。</td></tr>
+<tr><td></td><td><a href="https://github.com/TheAndersMadsen/d2-recomp"><b>d2-recomp</b></a><br><sub>TheAndersMadsen</sub></td><td>Diablo II: Lord of Destruction のプログラムを、エミュレータなしで Linux やスマホで直接動くネイティブコードに翻訳。まだ実験段階。</td></tr>
+<tr><td><a href="https://github.com/chrisc06/NFS-The-Run-android-Recomp"><img src="images/nfs-the-run-recomp-og.png" width="160" alt="chrisc06/NFS-The-Run-android-Recomp"></a></td><td><a href="https://github.com/chrisc06/NFS-The-Run-android-Recomp"><b>NFS-The-Run-android-Recomp</b></a><br><sub>chrisc06</sub></td><td>クローズドソースのAndroid版『ニード・フォー・スピード ザ・ラン』をネイティブ再コンパイルしてPCで動かせるようにしたもの。自分のゲームファイルが必要。</td></tr>
+<tr><td></td><td><a href="https://github.com/eadaradhiraj/whacked-recomp"><b>whacked-recomp</b></a><br><sub>eadaradhiraj</sub></td><td>昔の Xbox ゲーム『Whacked!』のマシンコードを、エミュレータなしで PC で直接動くプログラムに翻訳。自分のディスクが必要。</td></tr>
+<tr><td></td><td><a href="https://github.com/xeij/strongholdcrusader-recomp"><b>strongholdcrusader-recomp</b></a><br><sub>xeij</sub></td><td>Windows戦略ゲーム『Stronghold Crusader HD』（2002）を静的再コンパイルでAppleシリコンMacに移植：x86コードをC++に持ち上げてarm64にコンパイルし、古いDirectDrawをMetalに対応。</td></tr>
+</table>
+
+</details>
+
+
 #### アセット抽出・ツール
 
 <table>
@@ -1178,6 +1313,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td><a href="https://github.com/secdev/scapy"><img src="https://raw.githubusercontent.com/secdev/scapy/master/doc/scapy/graphics/scapy_logo.png" width="160" alt="secdev/scapy"></a></td><td><a href="https://github.com/secdev/scapy"><b>scapy</b></a><br><sub>secdev</sub></td><td>パケットの生成・捕捉・解析を行う Python ライブラリ。ネットワークプロトコルの逆解析と検証に使う。</td></tr>
 <tr><td><a href="https://github.com/wireshark/wireshark"><img src="images/wireshark-gui.png" width="160" alt="wireshark/wireshark"></a></td><td><a href="https://github.com/wireshark/wireshark"><b>wireshark</b></a><br><sub>wireshark</sub></td><td>ネットワーク上のパケットをすべてデコードして見る</td></tr>
 <tr><td><a href="https://github.com/postlund/pyatv"><img src="https://opengraph.githubassets.com/1/postlund/pyatv" width="160" alt="postlund/pyatv"></a></td><td><a href="https://github.com/postlund/pyatv"><b>pyatv</b></a><br><sub>postlund</sub></td><td>Python から Apple TV や AirPlay 機器を操作</td></tr>
+<tr><td></td><td><a href="https://github.com/ehmo/imsg"><b>imsg</b></a><br><sub>ehmo</sub></td><td>AppleのクローズドなiMessageプロトコルを純粋なRustでゼロから再実装。Appleのソフトなしでメッセージを送受信できる。</td></tr>
 <tr><td><a href="https://github.com/a-funk/open-appleremote"><img src="images/badged/a-funk-open-appleremote.webp" alt="a-funk/open-appleremote (Linux)" width="160"></a></td><td><a href="https://github.com/a-funk/open-appleremote"><b>open-appleremote</b></a><br><sub>a-funk</sub></td><td>初代 Siri Remote を Linux で、ジェスチャーまで対応</td></tr>
 <tr><td></td><td><a href="https://github.com/unixoide/5th-echelon"><b>5th Echelon</b></a></td><td>公式サーバー終了後も『スプリンターセル』シリーズ（特にブラックリスト）のマルチプレイを維持するコミュニティ運営の専用サーバー。</td></tr>
 <tr><td></td><td><a href="https://github.com/DarkEnergyProcessor/NPPS4"><b>NPPS4</b></a></td><td>サービス終了したモバイルゲーム『ラブライブ！スクールアイドルフェスティバル』のオンライン機能を再現するオープンソースのプライベートサーバー。</td></tr>
@@ -1188,14 +1324,14 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td></td><td><a href="https://github.com/ethanntann/massage-chair-mcp"><b>massage-chair-mcp</b></a><br><sub>ethanntann</sub></td><td>クローズドソースのOSIM uDiva3マッサージチェアのBluetooth LEプロトコルを逆解析し、AIエージェントが椅子を操作できるMCPサーバーにした。</td></tr>
 <tr><td><a href="https://github.com/notBlubbll/pg-decomp"><img src="https://opengraph.githubassets.com/1/notBlubbll/pg-decomp" width="160" alt="pg-decomp"></a></td><td><a href="https://github.com/notBlubbll/pg-decomp"><b>pg-decomp</b></a></td><td>2014年のクローズドソースゲーム Pangenesis のネットワークプロトコルとサーバー動作を、出荷バイナリの純粋なリバースエンジニアリングで復元したドキュメント。</td></tr>
 <tr><td></td><td><a href="https://github.com/squirelworks/Graal_analysis"><b>Graal_analysis</b></a><br><sub>squirelworks</sub></td><td>古いオンラインゲーム『Graal』の詳細なリバースエンジニアリングノート。ネットワークプロトコル、ファイル形式、NPCスクリプト言語、クライアント内部をカバー。</td></tr>
-<tr><td><a href="https://github.com/koprjaa/gree-local"><img src="https://opengraph.githubassets.com/1/koprjaa/gree-local" width="160" alt="gree-local"></a></td><td><a href="https://github.com/koprjaa/gree-local"><b>gree-local</b></a></td><td>Gree エアコンのクローズドソース WiFi モジュールのプロトコルをリバースエンジニアリングして作ったオープンソースのローカルコントローラー。ベンダーのクラウドやアプリなしで動作。</td></tr>
 </table>
 
 <details>
-<summary>このカテゴリをすべて表示 (+2)</summary>
+<summary>このカテゴリをすべて表示 (+3)</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
+<tr><td><a href="https://github.com/koprjaa/gree-local"><img src="https://opengraph.githubassets.com/1/koprjaa/gree-local" width="160" alt="gree-local"></a></td><td><a href="https://github.com/koprjaa/gree-local"><b>gree-local</b></a></td><td>Gree エアコンのクローズドソース WiFi モジュールのプロトコルをリバースエンジニアリングして作ったオープンソースのローカルコントローラー。ベンダーのクラウドやアプリなしで動作。</td></tr>
 <tr><td></td><td><a href="https://github.com/OhrElyon26/dplayx"><b>dplayx</b></a><br><sub>OhrElyon26</sub></td><td>Microsoftの古いDirectPlayネットワークライブラリ（バージョン2/3/4＋Lobby）をクリーンルームでRustでゼロから書き直したもの。元のクローズドソースDLLなしでWindowsプログラムが使える。</td></tr>
 <tr><td></td><td><a href="https://github.com/Chrissieleinchen/dooya-nobily-cc1101"><b>dooya-nobily-cc1101</b></a></td><td>Dooya/Nobily（PR5）433 MHz ローラーシャッタープロトコルのリバースエンジニアリング。ESP32 + CC1101 スニッファー、送信機、Web UI ファームウェア付き。</td></tr>
 </table>
@@ -1285,7 +1421,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 </table>
 
 <details>
-<summary>このカテゴリをすべて表示 (+207)</summary>
+<summary>このカテゴリをすべて表示 (+208)</summary>
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
@@ -1411,6 +1547,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td></td><td><a href="https://github.com/T4ctica1YT/UEWASM"><b>UEWASM</b></a><br><sub>T4ctica1YT</sub></td><td>Windows x64 の Unreal Engine 4/5 ゲームを静的再コンパイルして WebAssembly にし、ブラウザで動かせるようにする。</td></tr>
 <tr><td><a href="https://github.com/isledecomp/reprobit"><img src="images/reprobit-og.png" width="160" alt="isledecomp/reprobit"></a></td><td><a href="https://github.com/isledecomp/reprobit"><b>reprobit</b></a><br><sub>isledecomp</sub></td><td>マッチングデコンパイルプロジェクトがオリジナルコンパイラで古いソフトウェアをバイト単位で再構築し、結果が信頼できることを証明するのを助ける。</td></tr>
 <tr><td></td><td><a href="https://github.com/sp00nznet/recompclass"><b>recompclass</b></a><br><sub>sp00nznet</sub></td><td>静的バイナリ再コンパイルの公開講座。コンパイル済みプログラムを C にリフトして現代のハードウェア向けに再コンパイルする方法を、ラボと参考解答付きで学べます。</td></tr>
+<tr><td></td><td><a href="https://github.com/isneoz1/revelix"><b>revelix</b></a><br><sub>isneoz1</sub></td><td>GhidraデコンパイラをWebAssemblyとして組み込んだオープンなリバースエンジニアリングツールキット。MCPサーバー、CLI、ウェブUIとしてAIエージェントと人間の両方で使える。</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/decompdecomp"><b>decompdecomp</b></a><br><sub>RetroReversing</sub></td><td>decompdecompのフォークで、所有するゲームのAI支援マッチング逆コンパイルをより速く安くする</td></tr>
 <tr><td><a href="https://github.com/lingbol088-spec/local-binary-index"><img src="https://opengraph.githubassets.com/1/lingbol088-spec/local-binary-index" width="160" alt="lingbol088-spec/local-binary-index"></a></td><td><a href="https://github.com/lingbol088-spec/local-binary-index"><b>local-binary-index</b></a><br><sub>lingbol088-spec</sub></td><td>Windowsプログラムファイルの中を調べてパッカーや元の入口、インポートテーブル、アンチデバッグを見つけ、MCPでAIエージェントと話せる無料オフラインツール。</td></tr>
 <tr><td><a href="https://github.com/giacomo-folli/awesome-ai-craft"><img src="images/awesome-ai-craft-og.png" width="160" alt="giacomo-folli/awesome-ai-craft"></a></td><td><a href="https://github.com/giacomo-folli/awesome-ai-craft"><b>awesome-ai-craft</b></a><br><sub>giacomo-folli</sub></td><td>AI駆動のクリーンルーム再実装とリバースエンジニアリングでゼロから再構築されたソフトウェアとゲームの厳選リスト。</td></tr>

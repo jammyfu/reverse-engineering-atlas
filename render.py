@@ -52,7 +52,7 @@ L={'en': {'f': 'README.md',
                 'ds': 'Nintendo DS',
                 '_3ds': 'Nintendo 3DS',
                 'ps1': 'PlayStation',
-                'ps2': 'PlayStation 2',
+                'ps2': 'PlayStation 2', 'psp': 'PlayStation Portable',
                 'saturn': 'Sega Saturn',
                 'xbox': 'Xbox / Xbox 360',
                 'official': 'Official REA showcases',
@@ -69,7 +69,7 @@ L={'en': {'f': 'README.md',
                 'firmware': 'Firmware / Drivers',
                 'security': 'Security / Evaluations',
                 'tooling': 'Reverse-engineering tools'},
-        'sub': {'decomp': 'Decompilation / Recomp',
+        'sub': {'decomp': 'Decompilation / Recomp', 'recomp': 'Static Recompilation',
                 'remake': 'Remake / Port',
                 'tools': 'Asset extraction & tools'},
         'thx': 'See also / thanks: many REA community entries were cross-checked against '
@@ -81,7 +81,7 @@ L={'en': {'f': 'README.md',
                    'ds': 'NDS',
                    '_3ds': '3DS',
                    'ps1': 'PS1',
-                   'ps2': 'PS2',
+                   'ps2': 'PS2', 'psp': 'PSP',
                    'saturn': '世嘉土星',
                    'xbox': 'Xbox / Xbox 360',
                    'official': 'REA 官方 Showcase',
@@ -98,7 +98,7 @@ L={'en': {'f': 'README.md',
                    'firmware': '固件 / 驱动',
                    'security': '安全 / 评测',
                    'tooling': '逆向工具'},
-           'sub': {'decomp': '反编译 / 重编译', 'remake': '重制 / 移植', 'tools': '资源提取与工具'},
+           'sub': {'decomp': '反编译 / 重编译', 'remake': '重制 / 移植', 'recomp': '静态重编译', 'tools': '资源提取与工具'},
            'thx': '另见 / 致谢：许多 REA 社区条目参考并核对了 '
                   '[AIshihzong/awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything)。',
            'c': '贡献指南见 [CONTRIBUTING.md](CONTRIBUTING.md)。许可：[CC0-1.0](LICENSE)。'},
@@ -108,7 +108,7 @@ L={'en': {'f': 'README.md',
                    'ds': 'NDS',
                    '_3ds': '3DS',
                    'ps1': 'PS1',
-                   'ps2': 'PS2',
+                   'ps2': 'PS2', 'psp': 'PSP',
                    'saturn': 'SEGA Saturn',
                    'xbox': 'Xbox / Xbox 360',
                    'official': 'REA 官方 Showcase',
@@ -125,7 +125,7 @@ L={'en': {'f': 'README.md',
                    'firmware': '韌體 / 驅動',
                    'security': '資安 / 評測',
                    'tooling': '逆向工具'},
-           'sub': {'decomp': '反編譯 / 重編譯', 'remake': '重製 / 移植', 'tools': '資源擷取與工具'},
+           'sub': {'decomp': '反編譯 / 重編譯', 'remake': '重製 / 移植', 'recomp': '靜態重編譯', 'tools': '資源擷取與工具'},
            'thx': '另見 / 致謝：許多 REA 社群條目參考並比對了 '
                   '[AIshihzong/awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything)。',
            'c': '貢獻指南見 [CONTRIBUTING.md](CONTRIBUTING.md)。授權：[CC0-1.0](LICENSE)。'},
@@ -135,7 +135,7 @@ L={'en': {'f': 'README.md',
                 'ds': 'ニンテンドーDS',
                 '_3ds': 'ニンテンドー3DS',
                 'ps1': 'PlayStation',
-                'ps2': 'PlayStation 2',
+                'ps2': 'PlayStation 2', 'psp': 'PlayStation Portable',
                 'saturn': 'セガサターン',
                 'xbox': 'Xbox / Xbox 360',
                 'official': 'REA 公式ショーケース',
@@ -152,7 +152,7 @@ L={'en': {'f': 'README.md',
                 'firmware': 'ファームウェア / ドライバ',
                 'security': 'セキュリティ / 評価',
                 'tooling': 'リバースエンジニアリングツール'},
-        'sub': {'decomp': '逆コンパイル / 再コンパイル', 'remake': 'リメイク / 移植', 'tools': 'アセット抽出・ツール'},
+        'sub': {'decomp': '逆コンパイル / 再コンパイル', 'remake': 'リメイク / 移植', 'recomp': '静的再コンパイル', 'tools': 'アセット抽出・ツール'},
         'thx': '関連リスト／謝辞：REA コミュニティの多くの項目は '
                '[AIshihzong/awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) '
                'を参照・照合しました。',
@@ -163,7 +163,7 @@ L={'en': {'f': 'README.md',
                 'ds': '닌텐도 DS',
                 '_3ds': '닌텐도 3DS',
                 'ps1': 'PlayStation',
-                'ps2': 'PlayStation 2',
+                'ps2': 'PlayStation 2', 'psp': 'PlayStation Portable',
                 'saturn': '세가 새턴',
                 'xbox': 'Xbox / Xbox 360',
                 'official': 'REA 공식 쇼케이스',
@@ -180,13 +180,13 @@ L={'en': {'f': 'README.md',
                 'firmware': '펌웨어 / 드라이버',
                 'security': '보안 / 평가',
                 'tooling': '리버싱 도구'},
-        'sub': {'decomp': '디컴파일 / 리컴파일', 'remake': '리메이크 / 포팅', 'tools': '에셋 추출 및 도구'},
+        'sub': {'decomp': '디컴파일 / 리컴파일', 'remake': '리메이크 / 포팅', 'recomp': '정적 리컴파일', 'tools': '에셋 추출 및 도구'},
         'thx': '참고 / 감사: 많은 REA 커뮤니티 항목은 '
                '[AIshihzong/awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything)을 '
                '참고해 확인했습니다.',
         'c': '기여 방법: [CONTRIBUTING.md](CONTRIBUTING.md). 라이선스: [CC0-1.0](LICENSE).'}}
 bar=" · ".join(f"[{n}]({L[k]['f']})" for k,n in [('en','English'),('zh-CN','简体中文'),('zh-TW','繁體中文'),('ja','日本語'),('ko','한국어')])
-plats=['switch2','switch','nes','snes','md','saturn','gb','gba','n64','gc','wii','ds','3ds','ps1','ps2','xbox','pc']
+plats=['switch2','switch','nes','snes','md','saturn','gb','gba','n64','gc','wii','ds','3ds','ps1','ps2','psp','xbox','pc']
 import re,html
 DS=json.load(open('descriptions.json'))
 X={
@@ -295,7 +295,7 @@ for k,d in L.items():
     for _, group, members in sorted(blocks,key=lambda item: item[0],reverse=True):
       title=group['titles'][k];slug(title,seen)
       body += [f'#### {title}','']+preview_table(d,x,members,k)+['']
-    for section in ['decomp','remake','tools']:
+    for section in ['decomp','remake','recomp','tools']:
       subset=sorted([e for e in es if e[1]==section and e[2] not in grouped_names],key=star_key,reverse=True)
       if subset:
         title=d['sub'][section];slug(title,seen)

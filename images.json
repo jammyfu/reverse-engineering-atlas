@@ -3172,5 +3172,15 @@
     "cover",
     "images/south-park-n64-cover.jpg",
     "Wikipedia cover art for South Park (N64)"
+  ],
+  "ehmo/imsg": [
+    "shot",
+    "images/ehmo-imsg-og.png",
+    "GitHub opengraph image for ehmo/imsg"
+  ],
+  "isneoz1/revelix": [
+    "shot",
+    "images/isneoz1-revelix-og.png",
+    "GitHub opengraph image for isneoz1/revelix"
   ]
 }

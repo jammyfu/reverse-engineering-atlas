@@ -6522,5 +6522,19 @@
     "zh-TW": "一個帶友好介面的多主機靜態重編譯器，可以把你自己的遊戲光碟直接變成原生 PC 程式，類似專門做重編譯的 RetroArch",
     "ja": "自分のゲームディスクをネイティブ PC プログラムに変える、使いやすいフロントエンド付きのマルチコンソール静的再コンパイラ。再コンパイル版の RetroArch のようなもの",
     "ko": "자신의 게임 디스크를 네이티브 PC 프로그램으로 바꾸는 친화적인 프론트엔드가 있는 멀티 콘솔 정적 재컴파일러. 재컴파일용 RetroArch 같은 도구"
+  },
+  "ehmo/imsg": {
+    "en": "A pure-Rust reimplementation of Apple's closed-source iMessage protocol, so you can send and receive messages without Apple's software.",
+    "zh-CN": "用纯 Rust 从零重写了苹果闭源的 iMessage 协议，让你不用苹果软件也能收发消息。",
+    "zh-TW": "用純 Rust 從零重寫了蘋果閉源的 iMessage 協定，讓你不用蘋果軟體也能收發訊息。",
+    "ja": "AppleのクローズドなiMessageプロトコルを純粋なRustでゼロから再実装。Appleのソフトなしでメッセージを送受信できる。",
+    "ko": "Apple의 비공개 iMessage 프로토콜을 순수 Rust로 처음부터 다시 구현해, Apple 소프트웨어 없이도 메시지를 주고받을 수 있게 함."
+  },
+  "isneoz1/revelix": {
+    "en": "An open reverse-engineering toolkit with a built-in Ghidra decompiler (as WebAssembly) that works as an MCP server, CLI, or web UI for AI agents and humans.",
+    "zh-CN": "开源逆向工程工具包，内置编译成 WebAssembly 的 Ghidra 反编译器，可作为 MCP 服务器、命令行或网页界面，供 AI 代理和人使用。",
+    "zh-TW": "開源逆向工程工具包，內建編譯成 WebAssembly 的 Ghidra 反編譯器，可作為 MCP 伺服器、命令列或網頁介面，供 AI 代理和人使用。",
+    "ja": "GhidraデコンパイラをWebAssemblyとして組み込んだオープンなリバースエンジニアリングツールキット。MCPサーバー、CLI、ウェブUIとしてAIエージェントと人間の両方で使える。",
+    "ko": "Ghidra 디컴파일러를 WebAssembly로 내장한 오픈 리버스 엔지니어링 툴킷. MCP 서버, CLI, 웹 UI로 AI 에이전트와 사람 모두가 사용 가능."
   }
 }

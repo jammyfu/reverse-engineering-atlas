@@ -6163,6 +6163,324 @@
       "kind": "research",
       "source": "catalog",
       "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "ehmo/imsg": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "isneoz1/revelix": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "emirmrkaljevic/usb-rea": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Flankrat/RecompArch": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "SomeoneIsWorking/toystory2-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "ch3mic4l/mega_man_legends_1_decompiled": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "ZoliQua/Prehistorik-2-Reboot": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "ACFA-Recomp (Armored Core: For Answer)": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Sarks0/binary-mcp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "kidoz/sleuthre": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "ManoloEightBits/timesplitters-fp-ps2-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "SomeoneIsWorking/crash3-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Shank-Mods/SonyDAS-Decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "FrankHardman/Recompiled-At-Dawn": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Borderlands 2 decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Byrgenwerth-Labs/sev2-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "majbal87/silent-hill-4-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "DabDavis/eqoa-rust-client-vanilla": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "FaceShip: Super Mario Galaxy 2": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "kalil0321/reverse-api-engineer": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "dooya-nobily-cc1101": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Cloudiny/totk-ps5-recomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Shank-Mods/WinDAS-Decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "ITC-Recomp (Import Tuner Challenge)": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "doldecomp/brawl": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "OhMyBinary": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Feerdus95/dw3-native-port": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Gouki": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "imjustprism/borer": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "castanhojfc/HogsOfWarRecomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "verdite-project/secret-of-mana-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Lucky & Wild Reloaded HD": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "isledecomp/racers-portable": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "vVKamiVv/New-Persona-3D": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Phobos": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "momusdigital/f4_decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "codefather-labs/autoreverse": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "SHSMRe: Silent Hill Shattered Memories": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "DMS3 firmware analysis": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Zekken01/prey360-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "chaosen3/open-decomp-library": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "no-thanks-bro/resident-evil-4-decomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "open-mt7927-fw": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "FE: Android APK reverse workbench": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "wootbeer/millianhero": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "dynacord-usb-linux": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "mchughalex/skate3recomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "Titanium Legion: Steel Battalion": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "huangzhuzhu75-bit/game-release-guard": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "ChunMargin/ac5recomp-android": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "hammerill/universal-decompiler": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "hruayala/openkami": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
+    },
+    "ADHD-TISM/South-Park-Recomp": {
+      "systems": [],
+      "kind": "research",
+      "source": "catalog",
+      "evidence": "No named target runtime in the catalog note, English description."
     }
   }
 }
