@@ -7614,5 +7614,45 @@
     "https://github.com/ScourgeLDK/London2012-Recompiled",
     "No",
     "Play your own copy of Mario & Sonic at the London 2012 Olympic Games (Wii) natively on Windows, no emulator. No game files included."
+  ],
+  [
+    "pc",
+    "decomp",
+    "skyre-project/skyre",
+    "https://github.com/skyre-project/skyre",
+    "No",
+    "Readable C++ source of Skyrim Special Edition (1.7.104) reconstructed from the executable. Bring your own copy."
+  ],
+  [
+    "n64",
+    "recomp",
+    "n64hub/mario-party-trinity-recomp",
+    "https://github.com/n64hub/mario-party-trinity-recomp",
+    "No",
+    "AI-written static recompilation combining Mario Party 1, 2 and 3 (N64) into one native PC game. Bring your own ROMs."
+  ],
+  [
+    "pc",
+    "decomp",
+    "NL-Retro-Decomps/a2racer2",
+    "https://github.com/NL-Retro-Decomps/a2racer2",
+    "No",
+    "Matching decompilation of A2 Racer II (1998 Windows racing game) with Linux and browser ports. Needs your own copy."
+  ],
+  [
+    "pc",
+    "decomp",
+    "maluramichael/re-funkflitzer",
+    "https://github.com/maluramichael/re-funkflitzer",
+    "No",
+    "Open-source C++ engine and matching decompilation of Funk-Flitzer / 3-D Ultra Radio Control Racers (1999). Bring your own copy."
+  ],
+  [
+    "pc",
+    "recomp",
+    "bdkoeh/typing-of-the-dead-dreamcast-pc-recompilation",
+    "https://github.com/bdkoeh/typing-of-the-dead-dreamcast-pc-recompilation",
+    "No",
+    "Native Windows port of The Typing of the Dead (Dreamcast) via static recompilation of SH-4 code. Bring your own disc image."
   ]
 ]

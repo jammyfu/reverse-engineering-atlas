@@ -6662,5 +6662,40 @@
     "zh-TW": "讓你能在 Windows 上原生執行自己的閉源 Wii 遊戲《瑪利歐與索尼克 2012 倫敦奧運》，不用模擬器。不含遊戲檔案。",
     "ja": "クローズドソースの Wii ゲーム『マリオ&ソニック AT ロンドンオリンピック』を自分のディスクでエミュレータなしに Windows でネイティブプレイできるようにしたもの。ゲームファイルは含まず。",
     "ko": "폐쇄형 소스인 Wii 게임 『마리오와 소닉 2012 런던 올림픽』을 자신의 디스크로 에뮬레이터 없이 윈도우에서 네이티브로 플레이할 수 있게 한 것. 게임 파일은 포함되지 않음."
+  },
+  "skyre-project/skyre": {
+    "en": "Readable C++ source rebuilt from Skyrim Special Edition's executable so you can study or modify the engine. Bring your own copy of the game.",
+    "zh-CN": "从《上古卷轴5：天际》特别版可执行文件重建出的可读 C++ 源码，方便研究和修改引擎。需要自备游戏正版。",
+    "zh-TW": "從《上古卷軸5：天際》特別版執行檔重建出的可讀 C++ 原始碼，方便研究和修改引擎。需要自備遊戲正版。",
+    "ja": "Skyrim Special Edition の実行ファイルから再構築した読みやすい C++ ソース。エンジンの研究や改造に。ゲーム本体は自分で用意。",
+    "ko": "스카이림 스페셜 에디션 실행 파일에서 재구성한 읽기 쉬운 C++ 소스. 엔진 연구나 수정에 사용. 게임 본체는 본인이 준비."
+  },
+  "n64hub/mario-party-trinity-recomp": {
+    "en": "AI-written native PC version that combines Mario Party 1, 2 and 3 into one game via static recompilation. Bring your own N64 ROMs.",
+    "zh-CN": "用 AI 写的静态重编译，把《马里奥派对》1、2、3 合成一个原生 PC 游戏。需要自备 N64 ROM。",
+    "zh-TW": "用 AI 寫的靜態重編譯，把《瑪利歐派對》1、2、3 合成一個原生 PC 遊戲。需要自備 N64 ROM。",
+    "ja": "AI が書いた静的再コンパイルで、マリオパーティ 1・2・3 を一つのネイティブ PC ゲームに統合。N64 ROM は自分で用意。",
+    "ko": "AI가 작성한 정적 재컴파일로 마리오 파티 1, 2, 3을 하나의 네이티브 PC 게임으로 합친 것. N64 ROM은 본인이 준비."
+  },
+  "NL-Retro-Decomps/a2racer2": {
+    "en": "Matching decompilation of the 1998 Dutch racing game A2 Racer II, with ports that run on Linux and in the browser. Needs your own copy.",
+    "zh-CN": "1998 年荷兰赛车游戏《A2 Racer II》的逐字节匹配反编译，并提供 Linux 和浏览器可运行的移植。需要自备游戏。",
+    "zh-TW": "1998 年荷蘭賽車遊戲《A2 Racer II》的逐位元組匹配反編譯，並提供 Linux 和瀏覽器可執行的移植。需要自備遊戲。",
+    "ja": "1998年のオランダ製レーシングゲーム A2 Racer II のバイト一致デコンパイルと、Linux・ブラウザで動く移植。ゲーム本体は自分で用意。",
+    "ko": "1998년 네덜란드 레이싱 게임 A2 Racer II의 바이트 일치 디컴파일과 Linux·브라우저 이식. 게임 본체는 본인이 준비."
+  },
+  "maluramichael/re-funkflitzer": {
+    "en": "Open-source C++ engine plus matching decompilation of the 1999 radio-controlled racing game Funk-Flitzer (also known as 3-D Ultra Radio Control Racers). Bring your own copy.",
+    "zh-CN": "1999 年遥控赛车游戏《Funk-Flitzer》（又名 3-D Ultra Radio Control Racers）的开源 C++ 引擎和匹配反编译。需要自备游戏。",
+    "zh-TW": "1999 年遙控賽車遊戲《Funk-Flitzer》（又名 3-D Ultra Radio Control Racers）的開源 C++ 引擎和匹配反編譯。需要自備遊戲。",
+    "ja": "1999年のラジコンレーシングゲーム Funk-Flitzer（3-D Ultra Radio Control Racers）のオープンソース C++ エンジンとマッチングデコンパイル。ゲームは自分で用意。",
+    "ko": "1999년 라디오 컨트롤 레이싱 게임 Funk-Flitzer(3-D Ultra Radio Control Racers)의 오픈소스 C++ 엔진과 매칭 디컴파일. 게임은 본인이 준비."
+  },
+  "bdkoeh/typing-of-the-dead-dreamcast-pc-recompilation": {
+    "en": "Native Windows port of the Dreamcast version of The Typing of the Dead, made by statically recompiling the SH-4 code (not an emulator). Bring your own disc image.",
+    "zh-CN": "《死亡打字机》Dreamcast 版的原生 Windows 移植，通过静态重编译 SH-4 代码实现（不是模拟器）。需要自备光盘镜像。",
+    "zh-TW": "《死亡打字機》Dreamcast 版的原生 Windows 移植，透過靜態重編譯 SH-4 程式碼實現（不是模擬器）。需要自備光碟映像。",
+    "ja": "ドリームキャスト版 The Typing of the Dead のネイティブ Windows 移植。SH-4 コードを静的再コンパイルしたもの（エミュレータではない）。ディスクイメージは自分で用意。",
+    "ko": "드림캐스트판 The Typing of the Dead의 네이티브 Windows 이식. SH-4 코드를 정적 재컴파일한 것(에뮬레이터 아님). 디스크 이미지는 본인이 준비."
   }
 }
