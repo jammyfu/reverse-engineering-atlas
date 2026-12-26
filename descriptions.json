@@ -6564,5 +6564,103 @@
     "zh-TW": "《Aero Fighters Assault》（N64）的匹配反編譯：絕大部分函式已重寫成能編譯出與原版完全一樣位元組的 C 程式碼。從 decompdecomp 起步，需要自備 ROM。",
     "ja": "N64『Aero Fighters Assault』のマッチング逆コンパイル。ほぼ全ての関数がオリジナルと同じバイト列にコンパイルされるCで書き直されています。decompdecompから開始。ROMは自分で用意。",
     "ko": "N64 《Aero Fighters Assault》 매칭 디컴파일. 거의 모든 함수가 원본과 정확히 같은 바이트로 컴파일되는 C로 다시 작성되었습니다. decompdecomp에서 시작. ROM은 직접 준비하세요."
+  },
+  "BenGlut/RaymanRecomp": {
+    "en": "Turns the original closed-source Rayman (PlayStation 1) into a native PC port by static recompilation. Bring your own disc.",
+    "zh-CN": "把原来闭源的 PS1 游戏《雷曼》通过静态重编译做成能在电脑上原生运行的版本。需要自备游戏盘。",
+    "zh-TW": "把原來閉源的 PS1 遊戲《雷曼》透過靜態重編譯做成能在電腦上原生執行的版本。需要自備遊戲光碟。",
+    "ja": "元のクローズドソースの PS1 ゲーム『レイマン』を静的再コンパイルでネイティブ PC 移植にしたもの。自分のディスクを用意してください。",
+    "ko": "원래 폐쇄형 소스인 PS1 게임 『레이맨』을 정적 재컴파일로 네이티브 PC 포트로 만든 것. 자신의 디스크를 준비하세요."
+  },
+  "Wiesel-1A4/Harvest_Moon_DS_EU_decomp": {
+    "en": "A matching decompilation of the closed-source Harvest Moon DS (Europe): C/C++ code that rebuilds the original ROM byte for byte.",
+    "zh-CN": "把闭源的《牧场物语 DS》（欧版）反编译成能逐字节匹配原 ROM 的 C/C++ 源码。",
+    "zh-TW": "把閉源的《牧場物語 DS》（歐版）反編譯成能逐位元組匹配原 ROM 的 C/C++ 原始碼。",
+    "ja": "クローズドソースの『牧場物語 DS』（ヨーロッパ版）を、元の ROM とバイト単位で一致する C/C++ に逆コンパイルしたもの。",
+    "ko": "폐쇄형 소스인 『목장이야기 DS』(유럽판)를 원본 ROM과 바이트 단위로 일치하는 C/C++로 디컴파일한 것."
+  },
+  "mutterbutter123/sims2-decomp": {
+    "en": "Matching decompilation of the closed-source The Sims 2 Legacy Collection. No game files included.",
+    "zh-CN": "把闭源的《模拟人生 2 遗产合集》反编译成匹配的源码。不含游戏文件。",
+    "zh-TW": "把閉源的《模擬市民 2 遺產合集》反編譯成匹配的原始碼。不含遊戲檔案。",
+    "ja": "クローズドソースの『ザ・シムズ 2 レガシーコレクション』のマッチング逆コンパイル。ゲームファイルは含まず。",
+    "ko": "폐쇄형 소스인 『심즈 2 레거시 컬렉션』의 매칭 디컴파일. 게임 파일은 포함되지 않음."
+  },
+  "ElDavoo/open-qca9377-firmware": {
+    "en": "Open-source replacement firmware for the closed-source Qualcomm Atheros QCA9377 Wi-Fi chip (found in some Samsung tablets), adding monitor mode and documentation.",
+    "zh-CN": "为闭源的高通 Atheros QCA9377 Wi-Fi 芯片（部分三星平板使用）写的开源固件，支持监听模式并带硬件文档。",
+    "zh-TW": "為閉源的高通 Atheros QCA9377 Wi-Fi 晶片（部分三星平板使用）寫的開源韌體，支援監聽模式並帶硬體文件。",
+    "ja": "クローズドソースの Qualcomm Atheros QCA9377 Wi-Fi チップ（一部 Samsung タブレット搭載）用のオープンソースファームウェア。モニターモードとドキュメント付き。",
+    "ko": "폐쇄형 소스인 Qualcomm Atheros QCA9377 Wi-Fi 칩(일부 삼성 태블릿 탑재)을 위한 오픈소스 펌웨어. 모니터 모드와 문서 포함."
+  },
+  "md1qamar/harforge": {
+    "en": "A tool that reverse-engineers closed or undocumented web APIs from HAR traces, cURL logs and JavaScript bundles, then generates typed TypeScript SDKs and OpenAPI specs.",
+    "zh-CN": "一个工具，能从 HAR 记录、cURL 日志和 JS 包里逆向分析闭源或无文档的网页 API，然后自动生成带类型的 TypeScript SDK 和 OpenAPI 规范。",
+    "zh-TW": "一個工具，能從 HAR 記錄、cURL 日誌和 JS 套件裡逆向分析閉源或無文件的網頁 API，然後自動生成帶類型的 TypeScript SDK 和 OpenAPI 規範。",
+    "ja": "HAR トレースや cURL ログ、JS バンドルからクローズドまたは文書化されていない Web API をリバースエンジニアリングし、型付き TypeScript SDK と OpenAPI 仕様を生成するツール。",
+    "ko": "HAR 추적, cURL 로그, JS 번들에서 폐쇄형이거나 문서화되지 않은 웹 API를 리버스 엔지니어링한 후 타입 지정 TypeScript SDK와 OpenAPI 스펙을 생성하는 도구."
+  },
+  "sp00nznet/nfs-recomp": {
+    "en": "Static recompilation of the closed-source classic The Need for Speed (EA, 1995 DOS) into native C that can run on modern systems. Bring your own copy.",
+    "zh-CN": "把闭源的经典 DOS 游戏《极品飞车》（EA，1995）静态重编译成能在现代系统上跑的原生 C 代码。需要自备原版。",
+    "zh-TW": "把閉源的經典 DOS 遊戲《極速快感》（EA，1995）靜態重編譯成能在現代系統上跑的原生 C 程式碼。需要自備原版。",
+    "ja": "クローズドソースのクラシック DOS ゲーム『ニード・フォー・スピード』（EA、1995）を静的再コンパイルして現代のシステムで動くネイティブ C にしたもの。自分のコピーを用意してください。",
+    "ko": "폐쇄형 소스의 클래식 DOS 게임 『니드 포 스피드』(EA, 1995)를 정적 재컴파일하여 현대 시스템에서 돌아가는 네이티브 C로 만든 것. 자신의 사본을 준비하세요."
+  },
+  "rigaz29/Origins-R": {
+    "en": "A PC port of the closed-source God of War: Origins Collection (PS3) made by static recompilation. No game files included.",
+    "zh-CN": "通过静态重编译把闭源的 PS3 游戏《战神：起源合集》移植到 PC。不含游戏文件。",
+    "zh-TW": "透過靜態重編譯把閉源的 PS3 遊戲《戰神：起源合集》移植到 PC。不含遊戲檔案。",
+    "ja": "静的再コンパイルでクローズドソースの PS3 ゲーム『ゴッド・オブ・ウォー オリジンズ コレクション』を PC 移植したもの。ゲームファイルは含まず。",
+    "ko": "정적 재컴파일로 폐쇄형 소스인 PS3 게임 『갓 오브 워: 오리진스 컬렉션』을 PC로 포팅한 것. 게임 파일은 포함되지 않음."
+  },
+  "maceromsdahl/mk7recomp": {
+    "en": "A pure-Rust static recompiler that turns the closed-source Mario Kart 7 (3DS) into a native Linux program. Bring your own decrypted .cia.",
+    "zh-CN": "用纯 Rust 写的静态重编译器，把闭源的 3DS 游戏《马里奥卡丁车 7》变成能在 Linux 上原生运行的程序。需要自备解密后的 .cia。",
+    "zh-TW": "用純 Rust 寫的靜態重編譯器，把閉源的 3DS 遊戲《瑪利歐賽車 7》變成能在 Linux 上原生執行的程式。需要自備解密後的 .cia。",
+    "ja": "クローズドソースの 3DS ゲーム『マリオカート 7』をネイティブ Linux プログラムに変える純粋な Rust の静的再コンパイラ。自分の復号済み .cia を用意してください。",
+    "ko": "폐쇄형 소스인 3DS 게임 『마리오 카트 7』을 네이티브 리눅스 프로그램으로 바꾸는 순수 Rust 정적 재컴파일러. 자신의 복호화된 .cia를 준비하세요."
+  },
+  "djultra64/Ninety-Nine-Nights-Recomp": {
+    "en": "Static recompilation of the closed-source Xbox 360 game Ninety-Nine Nights so it runs natively on Windows and Linux. Bring your own disc.",
+    "zh-CN": "把闭源的 Xbox 360 游戏《九十九夜》静态重编译成能在 Windows 和 Linux 上原生运行的版本。需要自备游戏盘。",
+    "zh-TW": "把閉源的 Xbox 360 遊戲《九十九夜》靜態重編譯成能在 Windows 和 Linux 上原生執行的版本。需要自備遊戲光碟。",
+    "ja": "クローズドソースの Xbox 360 ゲーム『九十九夜』を静的再コンパイルして Windows と Linux でネイティブに動くようにしたもの。自分のディスクを用意してください。",
+    "ko": "폐쇄형 소스인 Xbox 360 게임 『나인티 나인 나이츠』를 정적 재컴파일하여 윈도우와 리눅스에서 네이티브로 돌아가게 한 것. 자신의 디스크를 준비하세요."
+  },
+  "Gaster0215/The-Polar-Ex-Recomp": {
+    "en": "Unofficial static recompilation of the closed-source GBA game The Polar Express, with added 16:9 widescreen. No game data included.",
+    "zh-CN": "把闭源的 GBA 游戏《极地特快》非官方静态重编译成支持 16:9 宽屏的版本。不含游戏数据。",
+    "zh-TW": "把閉源的 GBA 遊戲《極地特快》非官方靜態重編譯成支援 16:9 寬螢幕的版本。不含遊戲資料。",
+    "ja": "クローズドソースの GBA ゲーム『ポーラー・エクスプレス』を非公式に静的再コンパイルし、16:9 ワイドスクリーンに対応させたもの。ゲームデータは含まず。",
+    "ko": "폐쇄형 소스인 GBA 게임 『폴라 익스프레스』를 비공식 정적 재컴파일하여 16:9 와이드스크린을 지원하게 한 것. 게임 데이터는 포함되지 않음."
+  },
+  "sp00nznet/capplus-recomp": {
+    "en": "Static recompilation of the closed-source business sim Capitalism Plus (Enlight, 1997) into native C that runs on modern systems. Bring your own copy.",
+    "zh-CN": "把闭源的经营模拟游戏《资本主义加强版》（Enlight，1997）静态重编译成能在现代系统上跑的原生 C。需要自备原版。",
+    "zh-TW": "把閉源的經營模擬遊戲《資本主義加強版》（Enlight，1997）靜態重編譯成能在現代系統上跑的原生 C。需要自備原版。",
+    "ja": "クローズドソースの経営シミュレーション『キャピタリズムプラス』（Enlight、1997）を静的再コンパイルして現代のシステムで動くネイティブ C にしたもの。自分のコピーを用意してください。",
+    "ko": "폐쇄형 소스인 경영 시뮬레이션 『캐피털리즘 플러스』(Enlight, 1997)를 정적 재컴파일하여 현대 시스템에서 돌아가는 네이티브 C로 만든 것. 자신의 사본을 준비하세요."
+  },
+  "sp00nznet/expinball-recomp": {
+    "en": "Static recompilation of the closed-source Extreme Pinball (Epic MegaGames, 1995) into native C with working sound and all four tables. Bring your own copy.",
+    "zh-CN": "把闭源的弹球游戏《极限弹球》（Epic MegaGames，1995）静态重编译成带声音、四张台面都能玩的原生 C。需要自备原版。",
+    "zh-TW": "把閉源的彈珠台遊戲《極限彈珠台》（Epic MegaGames，1995）靜態重編譯成有聲音、四張台面都能玩的原生 C。需要自備原版。",
+    "ja": "クローズドソースのピンボールゲーム『エクストリームピンボール』（Epic MegaGames、1995）を静的再コンパイルし、サウンド付きで全4テーブルが遊べるネイティブ C にしたもの。自分のコピーを用意してください。",
+    "ko": "폐쇄형 소스인 핀볼 게임 『익스트림 핀볼』(Epic MegaGames, 1995)를 정적 재컴파일하여 사운드와 함께 네 테이블 모두 플레이 가능한 네이티브 C로 만든 것. 자신의 사본을 준비하세요."
+  },
+  "lemiur/xgiii-europe-decomp": {
+    "en": "Matching decompilation of the closed-source PS2 game XGIII: Extreme G Racing (Europe).",
+    "zh-CN": "把闭源的 PS2 游戏《XGIII：极限摩托》（欧版）反编译成匹配的源码。",
+    "zh-TW": "把閉源的 PS2 遊戲《XGIII：極限摩托》（歐版）反編譯成匹配的原始碼。",
+    "ja": "クローズドソースの PS2 ゲーム『XGIII: Extreme G Racing』（ヨーロッパ版）のマッチング逆コンパイル。",
+    "ko": "폐쇄형 소스인 PS2 게임 『XGIII: Extreme G Racing』(유럽판)의 매칭 디컴파일."
+  },
+  "ScourgeLDK/London2012-Recompiled": {
+    "en": "Lets you play your own copy of the closed-source Wii game Mario & Sonic at the London 2012 Olympic Games natively on Windows without an emulator. No game files included.",
+    "zh-CN": "让你能在 Windows 上原生运行自己的闭源 Wii 游戏《马里奥与索尼克 2012 伦敦奥运会》，不用模拟器。不含游戏文件。",
+    "zh-TW": "讓你能在 Windows 上原生執行自己的閉源 Wii 遊戲《瑪利歐與索尼克 2012 倫敦奧運》，不用模擬器。不含遊戲檔案。",
+    "ja": "クローズドソースの Wii ゲーム『マリオ&ソニック AT ロンドンオリンピック』を自分のディスクでエミュレータなしに Windows でネイティブプレイできるようにしたもの。ゲームファイルは含まず。",
+    "ko": "폐쇄형 소스인 Wii 게임 『마리오와 소닉 2012 런던 올림픽』을 자신의 디스크로 에뮬레이터 없이 윈도우에서 네이티브로 플레이할 수 있게 한 것. 게임 파일은 포함되지 않음."
   }
 }

@@ -7502,5 +7502,117 @@
     "https://github.com/RetroReversing/aero-fighters-assault-decomp",
     "No",
     "Matching decompilation of Aero Fighters Assault (N64); ~97% of functions rebuilt as C that matches the original bytes. Started with decompdecomp. Bring your own ROM."
+  ],
+  [
+    "ps1",
+    "recomp",
+    "BenGlut/RaymanRecomp",
+    "https://github.com/BenGlut/RaymanRecomp",
+    "No",
+    "Static recompilation of Rayman (PS1, PAL) to native code with psxrecomp. No game data included; bring your own disc."
+  ],
+  [
+    "ds",
+    "decomp",
+    "Wiesel-1A4/Harvest_Moon_DS_EU_decomp",
+    "https://github.com/Wiesel-1A4/Harvest_Moon_DS_EU_decomp",
+    "No",
+    "Matching decompilation of Harvest Moon DS (EU): C/C++ source that rebuilds the ROM byte for byte. Bring your own ROM."
+  ],
+  [
+    "pc",
+    "decomp",
+    "mutterbutter123/sims2-decomp",
+    "https://github.com/mutterbutter123/sims2-decomp",
+    "No",
+    "Matching decompilation of The Sims 2 Legacy Collection. No game files included."
+  ],
+  [
+    "firmware",
+    "",
+    "ElDavoo/open-qca9377-firmware",
+    "https://github.com/ElDavoo/open-qca9377-firmware",
+    "No",
+    "Open source firmware for the Qualcomm Atheros QCA9377 Wi-Fi chip (ath10k, SDIO) with WPA2, monitor mode, 2.4/5 GHz and docs. For Samsung Galaxy Tab A 10.1 2016."
+  ],
+  [
+    "tooling",
+    "",
+    "md1qamar/harforge",
+    "https://github.com/md1qamar/harforge",
+    "No",
+    "Zero-LLM API reverse-engineering compiler: turns HAR traces, cURL logs, NDJSON fetches and JS/TS bundles into typed TypeScript SDKs, OpenAPI specs and offline replay suites."
+  ],
+  [
+    "pc",
+    "recomp",
+    "sp00nznet/nfs-recomp",
+    "https://github.com/sp00nznet/nfs-recomp",
+    "No",
+    "The Need for Speed (EA, 1995) statically recompiled to native C with pcrecomp: stages and circuit races run to the finish. Bring your own copy."
+  ],
+  [
+    "pc",
+    "recomp",
+    "rigaz29/Origins-R",
+    "https://github.com/rigaz29/Origins-R",
+    "No",
+    "PC port of God of War: Origins Collection (PS3) by static recompilation. No game files included."
+  ],
+  [
+    "3ds",
+    "recomp",
+    "maceromsdahl/mk7recomp",
+    "https://github.com/maceromsdahl/mk7recomp",
+    "No",
+    "Pure-Rust static recompiler and native Linux runtime for user-supplied decrypted Nintendo 3DS Mario Kart 7 .cia files."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "djultra64/Ninety-Nine-Nights-Recomp",
+    "https://github.com/djultra64/Ninety-Nine-Nights-Recomp",
+    "No",
+    "Ninety-Nine Nights (Xbox 360) statically recompiled for Windows and Linux with ReXGlue. Bring your own disc."
+  ],
+  [
+    "gba",
+    "recomp",
+    "Gaster0215/The-Polar-Ex-Recomp",
+    "https://github.com/Gaster0215/The-Polar-Ex-Recomp",
+    "No",
+    "Unofficial static recompilation of The Polar Express (GBA) with 16:9 widescreen. No game data included."
+  ],
+  [
+    "pc",
+    "recomp",
+    "sp00nznet/capplus-recomp",
+    "https://github.com/sp00nznet/capplus-recomp",
+    "No",
+    "Capitalism Plus (Enlight, 1997) statically recompiled to native C with pcrecomp: tutorial, new games, scenarios and saves work. Bring your own copy."
+  ],
+  [
+    "pc",
+    "recomp",
+    "sp00nznet/expinball-recomp",
+    "https://github.com/sp00nznet/expinball-recomp",
+    "No",
+    "Extreme Pinball (Epic MegaGames, 1995) statically recompiled to native C with pcrecomp: all four tables play, with sound. Bring your own copy."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "lemiur/xgiii-europe-decomp",
+    "https://github.com/lemiur/xgiii-europe-decomp",
+    "No",
+    "Matching decompilation of XGIII - Extreme G Racing (Europe, PS2)."
+  ],
+  [
+    "wii",
+    "recomp",
+    "ScourgeLDK/London2012-Recompiled",
+    "https://github.com/ScourgeLDK/London2012-Recompiled",
+    "No",
+    "Play your own copy of Mario & Sonic at the London 2012 Olympic Games (Wii) natively on Windows, no emulator. No game files included."
   ]
 ]
