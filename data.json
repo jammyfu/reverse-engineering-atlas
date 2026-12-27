@@ -7678,5 +7678,69 @@
     "https://github.com/OpenCommunityEdition/halo2",
     "No",
     "Matching decompilation of multiple Halo 2 builds (Xbox/Windows tools and game); function-level verification."
+  ],
+  [
+    "ps2",
+    "recomp",
+    "awakening-of-mono/awakening-of-mono",
+    "https://github.com/awakening-of-mono/awakening-of-mono",
+    "No",
+    "Native open-source port of Shadow of the Colossus (PS2) to Windows, Linux and Android. Needs your own disc."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "TheRealAfsan/Path-of-Neo-Remastered-Recomp",
+    "https://github.com/TheRealAfsan/Path-of-Neo-Remastered-Recomp",
+    "No",
+    "Native PC recompilation of The Matrix: Path of Neo (original Xbox). Bring your own disc."
+  ],
+  [
+    "switch",
+    "recomp",
+    "LoLrD/tlou-nx",
+    "https://github.com/LoLrD/tlou-nx",
+    "No",
+    "Unofficial native port of The Last of Us Remastered (PS4) to the Nintendo Switch by static recompilation."
+  ],
+  [
+    "pc",
+    "recomp",
+    "davidptrssvea/OutRun-2-SP-SDX-Recomp",
+    "https://github.com/davidptrssvea/OutRun-2-SP-SDX-Recomp",
+    "No",
+    "Unofficial OutRun 2 SP SDX recompilation for Windows. Requires your own arcade files."
+  ],
+  [
+    "ds",
+    "decomp",
+    "999sian/four-swords-anniversary-decomp",
+    "https://github.com/999sian/four-swords-anniversary-decomp",
+    "No",
+    "Matching C/C++ decompilation of The Legend of Zelda: Four Swords Anniversary Edition (Nintendo DSiWare)."
+  ],
+  [
+    "pc",
+    "decomp",
+    "sushi-shi/homm4-decomp",
+    "https://github.com/sushi-shi/homm4-decomp",
+    "No",
+    "Matching decompilation of Heroes of Might and Magic IV."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Torisutan/flatout-pc-sdl",
+    "https://github.com/Torisutan/flatout-pc-sdl",
+    "No",
+    "SDL3 port of FlatOut (PC, 2004) with bit-identical physics, based on the decompilation. Needs your own game."
+  ],
+  [
+    "tooling",
+    "",
+    "k1yr5/binlens-mcp",
+    "https://github.com/k1yr5/binlens-mcp",
+    "No",
+    "Pure-Python MCP server + CLI for static binary triage: PE/ELF/Mach-O, strings, imports, entropy, IOCs."
   ]
 ]

@@ -6718,5 +6718,61 @@
     "zh-TW": "把原版 Xbox 和 Windows 版《最後一戰2》（包括工具）反編譯成能編譯回完全一樣程式碼的原始碼",
     "ja": "オリジナル Xbox と Windows 版 Halo 2（ツール含む）のマッチング逆コンパイル。同じコードにコンパイルできるソース",
     "ko": "오리지널 Xbox와 Windows용 Halo 2(도구 포함)의 매칭 디컴파일. 같은 코드로 컴파일되는 소스"
+  },
+  "awakening-of-mono/awakening-of-mono": {
+    "en": "Free open-source recreation of the PS2 classic Shadow of the Colossus, playable on PC, Linux and Android (bring your own disc)",
+    "zh-CN": "把 PS2 经典《旺达与巨像》从零做成可在 Windows、Linux 和安卓上玩的免费开源版（需要自备光盘）",
+    "zh-TW": "把 PS2 經典《汪達與巨像》從零做成可在 Windows、Linux 和 Android 上玩的免費開源版（需要自備光碟）",
+    "ja": "PS2 の名作『ワンダと巨像』を Windows・Linux・Android で遊べる無料オープンソース版として再構築（ディスクは各自用意）",
+    "ko": "PS2 명작 『완다와 거상』을 Windows, Linux, Android에서 플레이할 수 있는 무료 오픈소스로 재구현(디스크는 직접 준비)"
+  },
+  "TheRealAfsan/Path-of-Neo-Remastered-Recomp": {
+    "en": "Native PC recompilation of the Xbox game The Matrix: Path of Neo, so you can play the original on modern Windows (bring your own disc)",
+    "zh-CN": "把 Xbox 上的《黑客帝国：尼奥之路》用静态重编译做成能在现代 PC 上跑的原版（需要自备光盘）",
+    "zh-TW": "把 Xbox 上的《駭客任務：尼奧之路》用靜態重編譯做成能在現代 PC 上跑的原版（需要自備光碟）",
+    "ja": "Xbox 版『マトリックス：パス・オブ・ネオ』を静的再コンパイルして現代の PC で遊べるようにした（ディスクは各自用意）",
+    "ko": "Xbox 게임 『매트릭스: 패스 오브 네오』를 정적 재컴파일로 현대 PC에서 실행할 수 있게 함(디스크는 직접 준비)"
+  },
+  "LoLrD/tlou-nx": {
+    "en": "Unofficial native Nintendo Switch port of The Last of Us Remastered (PS4) made by static recompilation (bring your own game)",
+    "zh-CN": "用静态重编译把 PS4 的《最后生还者 重制版》做成能在任天堂 Switch 上原生运行的非官方移植（需要自备游戏）",
+    "zh-TW": "用靜態重編譯把 PS4 的《最後生還者 重製版》做成能在任天堂 Switch 上原生運行的非官方移植（需要自備遊戲）",
+    "ja": "PS4 版『The Last of Us Remastered』を静的再コンパイルで Nintendo Switch 向けネイティブ移植した非公式プロジェクト（ゲームは各自用意）",
+    "ko": "PS4 『라스트 오브 어스 리마스터』를 정적 재컴파일로 닌텐도 스위치에서 네이티브로 실행되게 한 비공식 포트(게임은 직접 준비)"
+  },
+  "davidptrssvea/OutRun-2-SP-SDX-Recomp": {
+    "en": "Unofficial Windows recompilation of the arcade racing classic OutRun 2 SP SDX, with split-screen and modern features (needs your own arcade files)",
+    "zh-CN": "把街机经典赛车《OutRun 2 SP SDX》重编译成能在 Windows 上玩的版本，支持分屏等现代功能（需要自备街机文件）",
+    "zh-TW": "把街機經典賽車《OutRun 2 SP SDX》重編譯成能在 Windows 上玩的版本，支援分屏等現代功能（需要自備街機檔案）",
+    "ja": "アーケードの名作レーシング『アウトラン2 SP SDX』を Windows 向けに再コンパイル。分割画面など現代機能付き（アーケードファイルは各自用意）",
+    "ko": "아케이드 명작 레이싱 『OutRun 2 SP SDX』를 Windows용으로 재컴파일. 분할 화면 등 현대 기능 포함(아케이드 파일은 직접 준비)"
+  },
+  "999sian/four-swords-anniversary-decomp": {
+    "en": "Matching decompilation of the Nintendo DSiWare Zelda game Four Swords Anniversary Edition, turning the binary back into readable C/C++ source",
+    "zh-CN": "把任天堂 DSiWare 上的塞尔达《四支剑 周年纪念版》做匹配反编译，把二进制还原成可读的 C/C++ 源码",
+    "zh-TW": "把任天堂 DSiWare 上的薩爾達《四支劍 週年紀念版》做匹配反編譯，把二進位還原成可讀的 C/C++ 原始碼",
+    "ja": "ニンテンドー DSiWare のゼルダ『四つの剣 25周年記念版』をマッチング逆コンパイルし、バイナリを読みやすい C/C++ ソースに戻す",
+    "ko": "닌텐도 DSiWare 젤다 『포 소드 애니버서리 에디션』을 매칭 디컴파일하여 바이너리를 읽기 쉬운 C/C++ 소스로 복원"
+  },
+  "sushi-shi/homm4-decomp": {
+    "en": "Matching decompilation of the classic PC strategy game Heroes of Might and Magic IV, reconstructing the original source from the binary",
+    "zh-CN": "对经典 PC 策略游戏《魔法门之英雄无敌 IV》做匹配反编译，从二进制还原出原始源码",
+    "zh-TW": "對經典 PC 策略遊戲《魔法門之英雄無敵 IV》做匹配反編譯，從二進位還原出原始原始碼",
+    "ja": "クラシック PC ストラテジー『ヒーローズ・オブ・マイト＆マジック IV』のマッチング逆コンパイル。バイナリから元のソースを再構築",
+    "ko": "클래식 PC 전략 게임 『히어로즈 오브 마이트 앤 매직 IV』 매칭 디컴파일. 바이너리에서 원본 소스 복원"
+  },
+  "Torisutan/flatout-pc-sdl": {
+    "en": "SDL3 port of the 2004 PC racing game FlatOut with bit-identical physics, built on top of its decompilation (needs your own copy)",
+    "zh-CN": "基于反编译成果，用 SDL3 把 2004 年 PC 赛车游戏《FlatOut》做成物理完全一致的跨平台移植（需要自备游戏）",
+    "zh-TW": "基於反編譯成果，用 SDL3 把 2004 年 PC 賽車遊戲《FlatOut》做成物理完全一致的跨平台移植（需要自備遊戲）",
+    "ja": "2004年の PC レーシング『フラットアウト』を SDL3 で移植。逆コンパイル成果を基に物理が完全一致（ゲームは各自用意）",
+    "ko": "2004년 PC 레이싱 게임 『FlatOut』을 SDL3로 포트. 디컴파일 기반으로 물리 완전 동일(게임은 직접 준비)"
+  },
+  "k1yr5/binlens-mcp": {
+    "en": "Open-source MCP server and CLI that lets AI agents analyze PE/ELF/Mach-O binaries: strings, imports, entropy, IOCs and more",
+    "zh-CN": "给 AI 代理用的开源 MCP 服务器和命令行工具，能静态分析 PE/ELF/Mach-O 二进制：提取字符串、导入表、熵、IOC 等",
+    "zh-TW": "給 AI 代理用的開源 MCP 伺服器和命令列工具，能靜態分析 PE/ELF/Mach-O 二進位：提取字串、匯入表、熵、IOC 等",
+    "ja": "AI エージェントが PE/ELF/Mach-O バイナリを静的解析できるようにするオープンソース MCP サーバー＋CLI。文字列・インポート・エントロピー・IOC など",
+    "ko": "AI 에이전트가 PE/ELF/Mach-O 바이너리를 정적 분석할 수 있게 하는 오픈소스 MCP 서버 + CLI. 문자열, 임포트, 엔트로피, IOC 등"
   }
 }
