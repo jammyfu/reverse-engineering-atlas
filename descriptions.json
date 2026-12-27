@@ -6697,5 +6697,26 @@
     "zh-TW": "《死亡打字機》Dreamcast 版的原生 Windows 移植，透過靜態重編譯 SH-4 程式碼實現（不是模擬器）。需要自備光碟映像。",
     "ja": "ドリームキャスト版 The Typing of the Dead のネイティブ Windows 移植。SH-4 コードを静的再コンパイルしたもの（エミュレータではない）。ディスクイメージは自分で用意。",
     "ko": "드림캐스트판 The Typing of the Dead의 네이티브 Windows 이식. SH-4 코드를 정적 재컴파일한 것(에뮬레이터 아님). 디스크 이미지는 본인이 준비."
+  },
+  "caos-obliquo/tboi-recomp": {
+    "en": "Turns The Binding of Isaac: Repentance+ into a native Android app that runs without an emulator (bring your own Steam files)",
+    "zh-CN": "把《以撒的结合：忏悔+》做成能在安卓手机上原生运行的版本（素材自己从 Steam 拷）",
+    "zh-TW": "把《以撒的結合：懺悔+》做成能在 Android 手機上原生執行的版本（素材需自備 Steam 檔案）",
+    "ja": "The Binding of Isaac: Repentance+ をエミュなしで Android 上で動くネイティブ版にした（Steam のファイルは自分で用意）",
+    "ko": "The Binding of Isaac: Repentance+ 를 에뮬 없이 안드로이드에서 네이티브로 돌아가게 만든 것 (Steam 파일은 직접 준비)"
+  },
+  "second-impressions/caesar2-reconstruction": {
+    "en": "Rebuilt the 1995 DOS city-builder Caesar II from scratch so it compiles back to the exact same bytes as the original",
+    "zh-CN": "从零重写了 1995 年的 DOS 城市建造游戏《凯撒二世》，编译后和原版二进制完全一致",
+    "zh-TW": "從零重寫了 1995 年的 DOS 城市建造遊戲《凱撒二世》，編譯後和原版二進位完全一致",
+    "ja": "1995年のDOS都市建設ゲーム Caesar II を一から書き直して、元のバイナリと完全に同じバイトになるようにした",
+    "ko": "1995년 DOS 도시 건설 게임 시저 2를 처음부터 다시 써서 원본 바이너리와 완전히 같은 바이트가 나오게 함"
+  },
+  "OpenCommunityEdition/halo2": {
+    "en": "Matching decompilation of Halo 2 (and its tools) for original Xbox and Windows builds; source that compiles to the same code",
+    "zh-CN": "把原版 Xbox 和 Windows 版《光环2》（包括工具）反编译成能编译回完全一样代码的源码",
+    "zh-TW": "把原版 Xbox 和 Windows 版《最後一戰2》（包括工具）反編譯成能編譯回完全一樣程式碼的原始碼",
+    "ja": "オリジナル Xbox と Windows 版 Halo 2（ツール含む）のマッチング逆コンパイル。同じコードにコンパイルできるソース",
+    "ko": "오리지널 Xbox와 Windows용 Halo 2(도구 포함)의 매칭 디컴파일. 같은 코드로 컴파일되는 소스"
   }
 }

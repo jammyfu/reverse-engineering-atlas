@@ -7654,5 +7654,29 @@
     "https://github.com/bdkoeh/typing-of-the-dead-dreamcast-pc-recompilation",
     "No",
     "Native Windows port of The Typing of the Dead (Dreamcast) via static recompilation of SH-4 code. Bring your own disc image."
+  ],
+  [
+    "pc",
+    "recomp",
+    "caos-obliquo/tboi-recomp",
+    "https://github.com/caos-obliquo/tboi-recomp",
+    "No",
+    "Native Android arm64 static recompilation of The Binding of Isaac: Repentance+; bring your own Steam copy."
+  ],
+  [
+    "pc",
+    "decomp",
+    "second-impressions/caesar2-reconstruction",
+    "https://github.com/second-impressions/caesar2-reconstruction",
+    "No",
+    "Byte-exact clean-room reconstruction of Caesar II (1995 DOS) from Watcom C; supporting tools included."
+  ],
+  [
+    "xbox",
+    "decomp",
+    "OpenCommunityEdition/halo2",
+    "https://github.com/OpenCommunityEdition/halo2",
+    "No",
+    "Matching decompilation of multiple Halo 2 builds (Xbox/Windows tools and game); function-level verification."
   ]
 ]
