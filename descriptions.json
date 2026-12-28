@@ -6774,5 +6774,54 @@
     "zh-TW": "給 AI 代理用的開源 MCP 伺服器和命令列工具，能靜態分析 PE/ELF/Mach-O 二進位：提取字串、匯入表、熵、IOC 等",
     "ja": "AI エージェントが PE/ELF/Mach-O バイナリを静的解析できるようにするオープンソース MCP サーバー＋CLI。文字列・インポート・エントロピー・IOC など",
     "ko": "AI 에이전트가 PE/ELF/Mach-O 바이너리를 정적 분석할 수 있게 하는 오픈소스 MCP 서버 + CLI. 문자열, 임포트, 엔트로피, IOC 등"
+  },
+  "Dead Cells v35 decomp": {
+    "en": "Rebuilt the Haxe source of the action game Dead Cells (v35) so you can study how it works",
+    "zh-CN": "把动作游戏《死亡细胞》v35 的 Haxe 源码从零重写出来，方便研究它怎么运作",
+    "zh-TW": "把動作遊戲《死亡細胞》v35 的 Haxe 原始碼從零重寫出來，方便研究它怎麼運作",
+    "ja": "アクションゲーム Dead Cells v35 の Haxe ソースをゼロから再構築して、仕組みを調べられるようにした",
+    "ko": "액션 게임 데드 셀즈 v35의 Haxe 소스를 처음부터 다시 만들어 어떻게 동작하는지 연구할 수 있게 함"
+  },
+  "Illbleed (Dreamcast) recomp": {
+    "en": "Turned the Dreamcast horror game Illbleed into a native Windows program you can run from your own disc",
+    "zh-CN": "把 Dreamcast 恐怖游戏《Illbleed》静态重编译成能在 Windows 上原生运行的程序（用你自己的盘）",
+    "zh-TW": "把 Dreamcast 恐怖遊戲《Illbleed》靜態重編譯成能在 Windows 上原生執行的程式（用你自己的盤）",
+    "ja": "Dreamcast のホラーゲーム Illbleed を、自分のディスクから Windows でネイティブに動くプログラムに再コンパイルした",
+    "ko": "드림캐스트 호러 게임 Illbleed를 자신의 디스크로 Windows에서 네이티브로 실행되는 프로그램으로 재컴파일함"
+  },
+  "LEGO Star Wars II PC decomp": {
+    "en": "Matching decompilation of the PC version of LEGO Star Wars II so the source matches the original binary",
+    "zh-CN": "把 PC 版《乐高星球大战 II》做了逐字节匹配的反编译，源码能还原成原来的程序",
+    "zh-TW": "把 PC 版《樂高星際大戰 II》做了逐位元組匹配的反編譯，原始碼能還原成原來的程式",
+    "ja": "PC版 LEGO Star Wars II をバイト単位で一致する逆コンパイルにして、元のバイナリと一致するソースにした",
+    "ko": "PC판 레고 스타워즈 II를 바이트 단위로 일치하는 디컴파일로 만들어 원본 바이너리와 맞는 소스로 만듦"
+  },
+  "corehost": {
+    "en": "Open-source reimplementation of Windows conhost, the program that runs the classic console windows",
+    "zh-CN": "从零重写了 Windows 的 conhost（经典控制台窗口的宿主程序），开源替代品",
+    "zh-TW": "從零重寫了 Windows 的 conhost（經典主控台視窗的宿主程式），開源替代品",
+    "ja": "Windows の conhost（クラシックなコンソールウィンドウを動かすプログラム）をゼロから再実装したオープンソース版",
+    "ko": "Windows의 conhost(클래식 콘솔 창을 실행하는 프로그램)를 처음부터 다시 만든 오픈소스 버전"
+  },
+  "Full Auto Xbox 360 recomp": {
+    "en": "Native PC port of the Xbox 360 combat racing game Full Auto, built from your own disc",
+    "zh-CN": "把 Xbox 360 的战斗赛车游戏《Full Auto》做成能在 PC 上原生玩的版本（用你自己的盘）",
+    "zh-TW": "把 Xbox 360 的戰鬥賽車遊戲《Full Auto》做成能在 PC 上原生玩的版本（用你自己的盤）",
+    "ja": "Xbox 360 のコンバットレーシングゲーム Full Auto を、自分のディスクから PC でネイティブに遊べる版にした",
+    "ko": "Xbox 360 전투 레이싱 게임 Full Auto를 자신의 디스크로 PC에서 네이티브로 플레이할 수 있는 버전으로 만듦"
+  },
+  "Tales of Symphonia GC recomp": {
+    "en": "Recompiled Tales of Symphonia (GameCube) into a native program for Windows and Android from your own discs",
+    "zh-CN": "把 GameCube 版《传说的共生》静态重编译成 Windows 和 Android 上能原生运行的程序（用你自己的盘）",
+    "zh-TW": "把 GameCube 版《傳說的共生》靜態重編譯成 Windows 和 Android 上能原生執行的程式（用你自己的盤）",
+    "ja": "ゲームキューブ版 テイルズ オブ シンフォニア を、自分のディスクから Windows と Android でネイティブに動くプログラムに再コンパイルした",
+    "ko": "게임큐브판 테일즈 오브 심포니아를 자신의 디스크로 Windows와 Android에서 네이티브로 실행되는 프로그램으로 재컴파일함"
+  },
+  "Rule of Rose PS2 decomp": {
+    "en": "Almost complete matching decompilation of the PS2 horror game Rule of Rose into C++ for native ports",
+    "zh-CN": "把 PS2 恐怖游戏《Rule of Rose》几乎完整地逐字节反编译成 C++，用来做原生移植",
+    "zh-TW": "把 PS2 恐怖遊戲《Rule of Rose》幾乎完整地逐位元組反編譯成 C++，用來做原生移植",
+    "ja": "PS2 のホラーゲーム Rule of Rose をほぼ完全にバイト一致で C++ に逆コンパイルして、ネイティブ移植の基礎にした",
+    "ko": "PS2 호러 게임 Rule of Rose를 거의 완전한 바이트 일치 디컴파일로 C++로 만들어 네이티브 포트의 기초로 삼음"
   }
 }

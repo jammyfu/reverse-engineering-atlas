@@ -7742,5 +7742,61 @@
     "https://github.com/k1yr5/binlens-mcp",
     "No",
     "Pure-Python MCP server + CLI for static binary triage: PE/ELF/Mach-O, strings, imports, entropy, IOCs."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Dead Cells v35 decomp",
+    "https://github.com/N3rdL0rd/DeadCellsDecomp",
+    "No",
+    "Matching Haxe decompilation of Dead Cells v35 for PC."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Illbleed (Dreamcast) recomp",
+    "https://github.com/DCRecomp/IllbleedRecomp",
+    "No",
+    "Illbleed (Dreamcast) recompiled to native C++ for Windows from your own disc."
+  ],
+  [
+    "pc",
+    "decomp",
+    "LEGO Star Wars II PC decomp",
+    "https://github.com/opensagadev/lsw2",
+    "No",
+    "Matching decompilation of LEGO Star Wars II: The Original Trilogy (PC version)."
+  ],
+  [
+    "app",
+    "",
+    "corehost",
+    "https://github.com/YexuanXiao/corehost",
+    "No",
+    "Reimplementation of Windows conhost (console host)."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "Full Auto Xbox 360 recomp",
+    "https://github.com/BlashtedPC/Full-Auto-Xbox-360-Recompilation",
+    "No",
+    "Native PC recompilation of Full Auto (Xbox 360, 2006) from your own disc."
+  ],
+  [
+    "gc",
+    "recomp",
+    "Tales of Symphonia GC recomp",
+    "https://github.com/MolotovMan1263/competingworlds-recomp",
+    "No",
+    "Unofficial recompilation of Tales of Symphonia (GameCube, USA) for Windows and Android. Bring your own discs."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "Rule of Rose PS2 decomp",
+    "https://github.com/notmanrivera/ruleofrose-decomp",
+    "No",
+    "Full matching decompilation of Rule of Rose (PS2) into C++ as basis for native ports."
   ]
 ]
