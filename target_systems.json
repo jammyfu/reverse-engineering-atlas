@@ -6505,6 +6505,14 @@
       "kind": "game",
       "source": "catalog",
       "evidence": "Added in maintenance; see catalog entry."
+    },
+    "PipeKnight/dirt3-apple-silicon-launcher": {
+      "systems": [
+        "macos"
+      ],
+      "kind": "tool",
+      "source": "catalog",
+      "evidence": "Catalog text names the tool's own runtime, not an analysis subject."
     }
   }
 }

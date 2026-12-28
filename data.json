@@ -7742,5 +7742,13 @@
     "https://github.com/k1yr5/binlens-mcp",
     "No",
     "Pure-Python MCP server + CLI for static binary triage: PE/ELF/Mach-O, strings, imports, entropy, IOCs."
+  ],
+  [
+    "pc",
+    "tools",
+    "PipeKnight/dirt3-apple-silicon-launcher",
+    "https://github.com/PipeKnight/dirt3-apple-silicon-launcher",
+    "No",
+    "Compatibility launcher for Mac that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later."
   ]
 ]

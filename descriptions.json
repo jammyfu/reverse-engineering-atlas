@@ -6774,5 +6774,12 @@
     "zh-TW": "給 AI 代理用的開源 MCP 伺服器和命令列工具，能靜態分析 PE/ELF/Mach-O 二進位：提取字串、匯入表、熵、IOC 等",
     "ja": "AI エージェントが PE/ELF/Mach-O バイナリを静的解析できるようにするオープンソース MCP サーバー＋CLI。文字列・インポート・エントロピー・IOC など",
     "ko": "AI 에이전트가 PE/ELF/Mach-O 바이너리를 정적 분석할 수 있게 하는 오픈소스 MCP 서버 + CLI. 문자열, 임포트, 엔트로피, IOC 등"
+  },
+  "PipeKnight/dirt3-apple-silicon-launcher": {
+    "en": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later.",
+    "zh-CN": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later.",
+    "zh-TW": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later.",
+    "ja": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later.",
+    "ko": "macOS compatibility launcher that runs the original 32-bit Intel Mac port of DiRT 3 Complete Edition on Apple silicon via mac32 dynamic recompilation. Requires an installed Mac copy, Rosetta and macOS 15 or later."
   }
 }
