@@ -3014,5 +3014,315 @@
     "readme",
     "https://raw.githubusercontent.com/NeverSight/NeverD/main/docs/assets/neverd-logo-light.svg",
     "Project logo from the README"
+  ],
+  "Face-Off Amiga to PC Port": [
+    "readme",
+    "https://raw.githubusercontent.com/acortes085/faceoff-port-pc/main/docs/menu.png",
+    "Main menu screenshot from the project README"
+  ],
+  "TheSaltySorcerer/bl2_decomp": [
+    "readme",
+    "https://opengraph.githubassets.com/1/TheSaltySorcerer/bl2_decomp",
+    ""
+  ],
+  "rockenrooster/Smash64DS_Port": [
+    "readme",
+    "https://opengraph.githubassets.com/1/rockenrooster/Smash64DS_Port",
+    ""
+  ],
+  "rwjblue/ft-891-firmware-study": [
+    "readme",
+    "https://opengraph.githubassets.com/1/rwjblue/ft-891-firmware-study",
+    ""
+  ],
+  "loremipsum1077/NSD3Recomp": [
+    "readme",
+    "https://opengraph.githubassets.com/1/loremipsum1077/NSD3Recomp",
+    ""
+  ],
+  "koute/ghidra-decompiler": [
+    "readme",
+    "https://opengraph.githubassets.com/1/koute/ghidra-decompiler",
+    ""
+  ],
+  "Cloudiny/orb-ps5-recomp": [
+    "readme",
+    "https://opengraph.githubassets.com/1/Cloudiny/orb-ps5-recomp",
+    ""
+  ],
+  "kvthweatt/IDEKA": [
+    "readme",
+    "https://opengraph.githubassets.com/1/kvthweatt/IDEKA",
+    ""
+  ],
+  "MooPuu/droid-recomp": [
+    "readme",
+    "https://opengraph.githubassets.com/1/MooPuu/droid-recomp",
+    ""
+  ],
+  "albertoha94/Rust.Recomp.RE4": [
+    "readme",
+    "https://github.com/user-attachments/assets/1738ccc5-4349-4f33-9f30-97c9d2e30c14",
+    "Title screen screenshot from the project README"
+  ],
+  "PotatoRecomp/HCTP-PS2Recomp": [
+    [
+      "og",
+      "images/hctp-ps2recomp-og.png",
+      "GitHub OpenGraph image for PotatoRecomp/HCTP-PS2Recomp"
+    ]
+  ],
+  "NightSightProductions/DOOM-The-Dark-Ages-Recomp": [
+    [
+      "og",
+      "images/doom-dark-ages-recomp-og.png",
+      "GitHub OpenGraph image for NightSightProductions/DOOM-The-Dark-Ages-Recomp"
+    ]
+  ],
+  "BigDaddyJRich/hctp-recomp": [
+    [
+      "og",
+      "images/hctp-recomp-og.png",
+      "GitHub OpenGraph image for BigDaddyJRich/hctp-recomp"
+    ]
+  ],
+  "kalil0321/reverse-api-engineer": [
+    "shot",
+    "images/reverse-api-engineer.png",
+    "Open Graph image from the GitHub repository"
+  ],
+  "huangzhuzhu75-bit/game-release-guard": [
+    "shot",
+    "images/game-release-guard.png",
+    "Open Graph image from the GitHub repository"
+  ],
+  "imjustprism/borer": [
+    "shot",
+    "images/borer.png",
+    "Open Graph image from the GitHub repository"
+  ],
+  "FaceShip: Super Mario Galaxy 2": [
+    "site",
+    "https://opengraph.githubassets.com/1/tangerineturtle1/Faceship",
+    "GitHub opengraph image"
+  ],
+  "SHSMRe: Silent Hill Shattered Memories": [
+    "readme",
+    "https://raw.githubusercontent.com/Trejomonster/SHSMRe/main/docs/images/cover.jpg",
+    "Cover image from project README"
+  ],
+  "Titanium Legion: Steel Battalion": [
+    "site",
+    "https://opengraph.githubassets.com/1/AsukaNeo/titanium-legion",
+    "GitHub opengraph image"
+  ],
+  "FE: Android APK reverse workbench": [
+    "site",
+    "https://opengraph.githubassets.com/1/Seren0721/FE",
+    "GitHub opengraph image"
+  ],
+  "Shank-Mods/WinDAS-Decomp": [
+    "card",
+    "https://opengraph.githubassets.com/1/Shank-Mods/WinDAS-Decomp",
+    "GitHub opengraph card for the WinDAS decompilation repository"
+  ],
+  "Cloudiny/totk-ps5-recomp": [
+    "card",
+    "https://opengraph.githubassets.com/1/Cloudiny/totk-ps5-recomp",
+    "GitHub opengraph card for the TotK PS5 recomp repository"
+  ],
+  "Borderlands 2 decomp": [],
+  "Gouki": [],
+  "Phobos": [],
+  "DMS3 firmware analysis": [],
+  "OhMyBinary": [],
+  "open-mt7927-fw": [],
+  "dynacord-usb-linux": [],
+  "dooya-nobily-cc1101": [],
+  "emirmrkaljevic/usb-rea": [
+    "readme",
+    "https://opengraph.githubassets.com/6e873c6821a4c8480f570968565e8061c94187676f2e91e4e3003b77284bc52c/emirmrkaljevic/usb-rea"
+  ],
+  "isledecomp/racers-portable": [
+    "readme",
+    "https://opengraph.githubassets.com/fb79e41b758dd81a56e9e1b68407a370b1e8c494132542e87fcaf3322c3d960b/isledecomp/racers-portable"
+  ],
+  "momusdigital/f4_decomp": [
+    "readme",
+    "https://opengraph.githubassets.com/35b4410253d668c653a52fe162a27ebdfa5fd4775796126d1f24d7517256ccde/momusdigital/f4_decomp"
+  ],
+  "doldecomp/brawl": [
+    "readme",
+    "https://opengraph.githubassets.com/d56d59a346b7710e3a8de23a4df292a6b3a906db9e7cd0699bc4d258e8088775/doldecomp/brawl"
+  ],
+  "no-thanks-bro/resident-evil-4-decomp": [
+    "readme",
+    "https://repository-images.githubusercontent.com/1507714297/655ad51d-795d-4860-8383-8d1f60daf6f9"
+  ],
+  "majbal87/silent-hill-4-decomp": [
+    "readme",
+    "https://opengraph.githubassets.com/62266fab7b0b475ba376bfd01b5241d82256ab8af3e180a1cf74c6e390048517/majbal87/silent-hill-4-decomp"
+  ],
+  "castanhojfc/HogsOfWarRecomp": [
+    "cover",
+    "images/hogs-of-war-cover.jpg",
+    "Wikipedia cover art for Hogs of War"
+  ],
+  "ADHD-TISM/South-Park-Recomp": [
+    "cover",
+    "images/south-park-n64-cover.jpg",
+    "Wikipedia cover art for South Park (N64)"
+  ],
+  "ehmo/imsg": [
+    "shot",
+    "images/ehmo-imsg-og.png",
+    "GitHub opengraph image for ehmo/imsg"
+  ],
+  "isneoz1/revelix": [
+    "shot",
+    "images/isneoz1-revelix-og.png",
+    "GitHub opengraph image for isneoz1/revelix"
+  ],
+  "BenGlut/RaymanRecomp": [
+    "card",
+    "https://opengraph.githubassets.com/1/BenGlut/RaymanRecomp",
+    "GitHub opengraph card for the repository"
+  ],
+  "Wiesel-1A4/Harvest_Moon_DS_EU_decomp": [
+    "card",
+    "https://opengraph.githubassets.com/1/Wiesel-1A4/Harvest_Moon_DS_EU_decomp",
+    "GitHub opengraph card for the repository"
+  ],
+  "mutterbutter123/sims2-decomp": [
+    "card",
+    "https://opengraph.githubassets.com/1/mutterbutter123/sims2-decomp",
+    "GitHub opengraph card for the repository"
+  ],
+  "ElDavoo/open-qca9377-firmware": [
+    "card",
+    "https://opengraph.githubassets.com/1/ElDavoo/open-qca9377-firmware",
+    "GitHub opengraph card for the repository"
+  ],
+  "md1qamar/harforge": [
+    "card",
+    "https://opengraph.githubassets.com/1/md1qamar/harforge",
+    "GitHub opengraph card for the repository"
+  ],
+  "sp00nznet/nfs-recomp": [
+    "card",
+    "https://opengraph.githubassets.com/1/sp00nznet/nfs-recomp",
+    "GitHub opengraph card for the repository"
+  ],
+  "rigaz29/Origins-R": [
+    "card",
+    "https://opengraph.githubassets.com/1/rigaz29/Origins-R",
+    "GitHub opengraph card for the repository"
+  ],
+  "maceromsdahl/mk7recomp": [
+    "card",
+    "https://opengraph.githubassets.com/1/maceromsdahl/mk7recomp",
+    "GitHub opengraph card for the repository"
+  ],
+  "djultra64/Ninety-Nine-Nights-Recomp": [
+    "card",
+    "https://opengraph.githubassets.com/1/djultra64/Ninety-Nine-Nights-Recomp",
+    "GitHub opengraph card for the repository"
+  ],
+  "Gaster0215/The-Polar-Ex-Recomp": [
+    "card",
+    "https://opengraph.githubassets.com/1/Gaster0215/The-Polar-Ex-Recomp",
+    "GitHub opengraph card for the repository"
+  ],
+  "sp00nznet/capplus-recomp": [
+    "card",
+    "https://opengraph.githubassets.com/1/sp00nznet/capplus-recomp",
+    "GitHub opengraph card for the repository"
+  ],
+  "sp00nznet/expinball-recomp": [
+    "card",
+    "https://opengraph.githubassets.com/1/sp00nznet/expinball-recomp",
+    "GitHub opengraph card for the repository"
+  ],
+  "lemiur/xgiii-europe-decomp": [
+    "card",
+    "https://opengraph.githubassets.com/1/lemiur/xgiii-europe-decomp",
+    "GitHub opengraph card for the repository"
+  ],
+  "ScourgeLDK/London2012-Recompiled": [
+    "card",
+    "https://opengraph.githubassets.com/1/ScourgeLDK/London2012-Recompiled",
+    "GitHub opengraph card for the repository"
+  ],
+  "skyre-project/skyre": [
+    "card",
+    "https://opengraph.githubassets.com/1/skyre-project/skyre",
+    "GitHub opengraph card for the repository"
+  ],
+  "n64hub/mario-party-trinity-recomp": [
+    "card",
+    "https://opengraph.githubassets.com/1/n64hub/mario-party-trinity-recomp",
+    "GitHub opengraph card for the repository"
+  ],
+  "NL-Retro-Decomps/a2racer2": [
+    "card",
+    "https://opengraph.githubassets.com/1/NL-Retro-Decomps/a2racer2",
+    "GitHub opengraph card for the repository"
+  ],
+  "maluramichael/re-funkflitzer": [
+    "card",
+    "https://opengraph.githubassets.com/1/maluramichael/re-funkflitzer",
+    "GitHub opengraph card for the repository"
+  ],
+  "bdkoeh/typing-of-the-dead-dreamcast-pc-recompilation": [
+    "card",
+    "https://opengraph.githubassets.com/1/bdkoeh/typing-of-the-dead-dreamcast-pc-recompilation",
+    "GitHub opengraph card for the repository"
+  ],
+  "caos-obliquo/tboi-recomp": [
+    "readme",
+    "https://opengraph.githubassets.com/1/caos-obliquo/tboi-recomp",
+    "GitHub OpenGraph image"
+  ],
+  "second-impressions/caesar2-reconstruction": [
+    "readme",
+    "https://opengraph.githubassets.com/1/second-impressions/caesar2-reconstruction",
+    "GitHub OpenGraph image"
+  ],
+  "OpenCommunityEdition/halo2": [
+    "readme",
+    "https://opengraph.githubassets.com/1/OpenCommunityEdition/halo2",
+    "GitHub OpenGraph image"
+  ],
+  "awakening-of-mono/awakening-of-mono": [
+    "card",
+    "https://opengraph.githubassets.com/1/awakening-of-mono/awakening-of-mono"
+  ],
+  "TheRealAfsan/Path-of-Neo-Remastered-Recomp": [
+    "card",
+    "https://opengraph.githubassets.com/1/TheRealAfsan/Path-of-Neo-Remastered-Recomp"
+  ],
+  "LoLrD/tlou-nx": [
+    "card",
+    "https://opengraph.githubassets.com/1/LoLrD/tlou-nx"
+  ],
+  "davidptrssvea/OutRun-2-SP-SDX-Recomp": [
+    "card",
+    "https://opengraph.githubassets.com/1/davidptrssvea/OutRun-2-SP-SDX-Recomp"
+  ],
+  "999sian/four-swords-anniversary-decomp": [
+    "card",
+    "https://opengraph.githubassets.com/1/999sian/four-swords-anniversary-decomp"
+  ],
+  "sushi-shi/homm4-decomp": [
+    "card",
+    "https://opengraph.githubassets.com/1/sushi-shi/homm4-decomp"
+  ],
+  "Torisutan/flatout-pc-sdl": [
+    "card",
+    "https://opengraph.githubassets.com/1/Torisutan/flatout-pc-sdl"
+  ],
+  "k1yr5/binlens-mcp": [
+    "card",
+    "https://opengraph.githubassets.com/1/k1yr5/binlens-mcp"
   ]
 }
