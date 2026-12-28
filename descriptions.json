@@ -6823,5 +6823,33 @@
     "zh-TW": "把 PS2 恐怖遊戲《Rule of Rose》幾乎完整地逐位元組反編譯成 C++，用來做原生移植",
     "ja": "PS2 のホラーゲーム Rule of Rose をほぼ完全にバイト一致で C++ に逆コンパイルして、ネイティブ移植の基礎にした",
     "ko": "PS2 호러 게임 Rule of Rose를 거의 완전한 바이트 일치 디컴파일로 C++로 만들어 네이티브 포트의 기초로 삼음"
+  },
+  "Maikiller/d3-decomp": {
+    "en": "Matching decompilation of the closed-source Diablo III 2.8.0 Windows client into readable C/C++ that compiles back to the original bytes.",
+    "zh-CN": "把闭源的《暗黑破坏神 III》2.8.0 Windows 客户端逐函数反编译成可读的 C/C++，编译后能和原版字节完全一致。",
+    "zh-TW": "把閉源的《暗黑破壞神 III》2.8.0 Windows 用戶端逐函數反編譯成可讀的 C/C++，編譯後能和原版位元組完全一致。",
+    "ja": "クローズドソースの Diablo III 2.8.0 Windows クライアントを関数ごとに可読な C/C++ に逆コンパイルし、元のバイトと一致するビルドを目指す。",
+    "ko": "클로즈드 소스인 디아블로 III 2.8.0 Windows 클라이언트를 함수 단위로 읽을 수 있는 C/C++로 디컴파일하여 원본과 바이트 단위로 일치하는 빌드를 목표로 한다."
+  },
+  "jnmartin84/waverace64-decomp": {
+    "en": "Complete matching decompilation of the closed-source Nintendo 64 game Wave Race 64 (USA Rev A) into C that rebuilds the original ROM byte for byte.",
+    "zh-CN": "把闭源的任天堂 64 游戏《水上摩托 64》（美国 Rev A）完整反编译成 C 代码，能逐字节重建原版 ROM。",
+    "zh-TW": "把閉源的任天堂 64 遊戲《水上摩托 64》（美國 Rev A）完整反編譯成 C 程式碼，能逐位元組重建原版 ROM。",
+    "ja": "クローズドソースの N64 ゲーム Wave Race 64（USA Rev A）を完全に C に逆コンパイルし、元の ROM をバイト単位で再構築する。",
+    "ko": "클로즈드 소스인 닌텐도 64 게임 웨이브 레이스 64(미국 Rev A)를 완전한 C 코드로 디컴파일하여 원본 ROM을 바이트 단위로 재구축한다."
+  },
+  "Megami-Decomps/p5r-decomp": {
+    "en": "Work-in-progress matching decompilation of the closed-source Nintendo Switch game Persona 5 Royal into C that rebuilds the main executable byte for byte.",
+    "zh-CN": "正在进行的《女神异闻录5 皇家版》任天堂 Switch 闭源主程序匹配反编译，目标是编译后和原版字节完全一致。",
+    "zh-TW": "正在進行的《女神異聞錄5 皇家版》任天堂 Switch 閉源主程式匹配反編譯，目標是編譯後和原版位元組完全一致。",
+    "ja": "クローズドソースの Switch 版 Persona 5 Royal のメイン実行ファイルを、バイト単位で一致する C に逆コンパイルする進行中のプロジェクト。",
+    "ko": "클로즈드 소스인 닌텐도 스위치 페르소나 5 로얄의 메인 실행 파일을 바이트 단위로 일치하는 C로 디컴파일하는 진행 중인 프로젝트."
+  },
+  "BenGlut/Wipeout3Recomp": {
+    "en": "Static recompilation of the closed-source PlayStation game Wipeout 3 Special Edition into a native program for Windows, macOS and Linux. Bring your own disc.",
+    "zh-CN": "把闭源的 PlayStation 游戏《Wipeout 3 Special Edition》静态重编译成可在 Windows、macOS 和 Linux 上原生运行的程序。需要自己的光盘。",
+    "zh-TW": "把閉源的 PlayStation 遊戲《Wipeout 3 Special Edition》靜態重編譯成可在 Windows、macOS 和 Linux 上原生運行的程式。需要自己的光碟。",
+    "ja": "クローズドソースの PlayStation ゲーム Wipeout 3 Special Edition を、Windows / macOS / Linux でネイティブに動くプログラムへ静的再コンパイル。ディスクは自分で用意。",
+    "ko": "클로즈드 소스인 PlayStation 게임 Wipeout 3 Special Edition을 Windows, macOS, Linux에서 네이티브로 실행되는 프로그램으로 정적 리컴파일. 자신의 디스크가 필요하다."
   }
 }

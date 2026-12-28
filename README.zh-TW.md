@@ -6,7 +6,7 @@
 
 依目標、平台與技術整理逆向專案、工具及 Agent 工作流程。開始實作前先查看既有成果：遊戲反編譯與重編譯、應用程式重新實作、Android 與 JavaScript 分析、協定、韌體及配套工具。
 
-**975 筆目錄記錄 · 969 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
+**979 筆目錄記錄 · 973 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
 
 Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內沿用累計 Star 快照排序，並非即時趨勢；原快照未記錄擷取時間，缺少數據者排在最後。所有項目皆保留。
 
@@ -190,6 +190,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/Dimi-Sama/OrbitalsPCRecomp"><img src="images/badged/OrbitalsPCRecomp.webp" alt="OrbitalsPCRecomp (Windows)" width="160"></a></td><td><a href="https://github.com/Dimi-Sama/OrbitalsPCRecomp"><b>OrbitalsPCRecomp</b></a></td><td>用靜態重編譯把閉源的任天堂 Switch 遊戲 Orbitals 做成原生 PC 版本。</td></tr>
 <tr><td><a href="https://github.com/ILFforever/YW4Recomp"><img src="images/badged/ILFforever-YW4Recomp.webp" alt="ILFforever/YW4Recomp (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/ILFforever/YW4Recomp"><b>YW4Recomp</b></a><br><sub>ILFforever</sub></td><td>把任天堂Switch上的《妖怪手錶4++》靜態重編譯成原生Windows和Linux程式，自帶Vulkan渲染器。</td></tr>
 <tr><td><a href="https://github.com/KevinBonnoron/xc2-decomp"><img src="https://opengraph.githubassets.com/1/KevinBonnoron/xc2-decomp" width="160" alt="KevinBonnoron/xc2-decomp"></a></td><td><a href="https://github.com/KevinBonnoron/xc2-decomp"><b>xc2-decomp</b></a><br><sub>KevinBonnoron</sub></td><td>任天堂Switch版《異度神劍2》的匹配反編譯：能重建原版遊戲二進位的原始碼專案。</td></tr>
+<tr><td><a href="https://github.com/Megami-Decomps/p5r-decomp"><img src="https://opengraph.githubassets.com/1/Megami-Decomps/p5r-decomp" width="160" alt="Megami-Decomps/p5r-decomp"></a></td><td><a href="https://github.com/Megami-Decomps/p5r-decomp"><b>p5r-decomp</b></a><br><sub>Megami-Decomps</sub></td><td>正在進行的《女神異聞錄5 皇家版》任天堂 Switch 閉源主程式匹配反編譯，目標是編譯後和原版位元組完全一致。</td></tr>
 </table>
 
 #### 重製 / 移植
@@ -438,7 +439,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+16)</summary>
+<summary>查看此分類的所有專案 (+17)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
@@ -457,6 +458,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td></td><td><a href="https://github.com/RetroReversing/new-tetris-n64-decomp"><b>new-tetris-n64-decomp</b></a><br><sub>RetroReversing</sub></td><td>任天堂 64 益智遊戲《新俄羅斯方塊》的匹配反編譯。大部分函式現在編譯出來的機器碼和原版完全一樣。</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/hydro-thunder-n64-decomp"><b>hydro-thunder-n64-decomp</b></a><br><sub>RetroReversing</sub></td><td>《Hydro Thunder》（N64）的匹配反編譯：大部分函數已重寫成能編譯出與原版完全一樣位元組的 C 程式碼。從 decompdecomp 起步，需要你自己的 ROM。</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/aero-fighters-assault-decomp"><b>aero-fighters-assault-decomp</b></a><br><sub>RetroReversing</sub></td><td>《Aero Fighters Assault》（N64）的匹配反編譯：絕大部分函式已重寫成能編譯出與原版完全一樣位元組的 C 程式碼。從 decompdecomp 起步，需要自備 ROM。</td></tr>
+<tr><td><a href="https://github.com/jnmartin84/waverace64-decomp"><img src="https://opengraph.githubassets.com/1/jnmartin84/waverace64-decomp" width="160" alt="jnmartin84/waverace64-decomp"></a></td><td><a href="https://github.com/jnmartin84/waverace64-decomp"><b>waverace64-decomp</b></a><br><sub>jnmartin84</sub></td><td>把閉源的任天堂 64 遊戲《水上摩托 64》（美國 Rev A）完整反編譯成 C 程式碼，能逐位元組重建原版 ROM。</td></tr>
 <tr><td></td><td><a href="https://github.com/MoAttic/BattleTanxDecomp"><b>BattleTanxDecomp</b></a><br><sub>MoAttic</sub></td><td>把閉源的《戰車》（Nintendo 64，1998）反編譯成可讀的 C。</td></tr>
 </table>
 
@@ -730,6 +732,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/castanhojfc/HogsOfWarRecomp"><img src="images/hogs-of-war-cover.jpg" width="160" alt="castanhojfc/HogsOfWarRecomp"></a></td><td><a href="https://github.com/castanhojfc/HogsOfWarRecomp"><b>HogsOfWarRecomp</b></a><br><sub>castanhojfc</sub></td><td>把經典 PS1 回合制策略遊戲《豬豬大戰》(Hogs of War) 透過靜態重編譯做成原生 PC 版，支援寬螢幕和更快載入</td></tr>
 <tr><td></td><td><a href="https://github.com/TerpToke/SmashingRecomp"><b>SmashingRecomp</b></a><br><sub>TerpToke</sub></td><td>把 PS1 上的閉源遊戲《野生刺毛人：動物冒險》靜態重編譯成可在 Windows 上原生執行的程式</td></tr>
 <tr><td><a href="https://github.com/BenGlut/RaymanRecomp"><img src="https://opengraph.githubassets.com/1/BenGlut/RaymanRecomp" width="160" alt="BenGlut/RaymanRecomp"></a></td><td><a href="https://github.com/BenGlut/RaymanRecomp"><b>RaymanRecomp</b></a><br><sub>BenGlut</sub></td><td>把原來閉源的 PS1 遊戲《雷曼》透過靜態重編譯做成能在電腦上原生執行的版本。需要自備遊戲光碟。</td></tr>
+<tr><td><a href="https://github.com/BenGlut/Wipeout3Recomp"><img src="https://opengraph.githubassets.com/1/BenGlut/Wipeout3Recomp" width="160" alt="BenGlut/Wipeout3Recomp"></a></td><td><a href="https://github.com/BenGlut/Wipeout3Recomp"><b>Wipeout3Recomp</b></a><br><sub>BenGlut</sub></td><td>把閉源的 PlayStation 遊戲《Wipeout 3 Special Edition》靜態重編譯成可在 Windows、macOS 和 Linux 上原生運行的程式。需要自己的光碟。</td></tr>
 </table>
 
 ### PS2
@@ -1016,7 +1019,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+88)</summary>
+<summary>查看此分類的所有專案 (+89)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
@@ -1096,6 +1099,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td><a href="https://github.com/acortes085/faceoff-port-pc"><img src="images/badged/Face-Off-Amiga-to-PC-Port.webp" alt="Face-Off Amiga to PC Port (Windows)" width="160"></a></td><td><a href="https://github.com/acortes085/faceoff-port-pc"><b>Face-Off Amiga to PC Port</b></a></td><td>1991 年 Amiga 冰球遊戲《Face-Off》的原生 Windows 移植版。68000 程式碼被用 C 重寫，只模擬了必要的 Amiga 硬體（螢幕、Blitter、聲音），看起來和聽起來一樣。</td></tr>
 <tr><td></td><td><a href="https://github.com/SomeoneIsWorking/bl2-decomp"><b>Borderlands 2 decomp</b></a></td><td>《邊緣禁地 2》Windows 版的逆向工程：符號映射、佈局筆記和鏡像驗證。需要自備遊戲安裝。</td></tr>
 <tr><td></td><td><a href="https://github.com/Shank-Mods/SonyDAS-Decomp"><b>SonyDAS-Decomp</b></a><br><sub>Shank-Mods</sub></td><td>用 AI 輔助反編譯，把索尼老舊的 DOS 版顯示器校準工具 SonyDAS 還原成可讀的 C++，而且編譯出來的機器碼和原版一致</td></tr>
+<tr><td><a href="https://github.com/Maikiller/d3-decomp"><img src="https://opengraph.githubassets.com/1/Maikiller/d3-decomp" width="160" alt="Maikiller/d3-decomp"></a></td><td><a href="https://github.com/Maikiller/d3-decomp"><b>d3-decomp</b></a><br><sub>Maikiller</sub></td><td>把閉源的《暗黑破壞神 III》2.8.0 Windows 用戶端逐函數反編譯成可讀的 C/C++，編譯後能和原版位元組完全一致。</td></tr>
 <tr><td><a href="https://github.com/smurflabs/league_decomp"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/League_of_Legends_2019_vector.svg/960px-League_of_Legends_2019_vector.svg.png" width="160" alt="smurflabs/league_decomp"></a></td><td><a href="https://github.com/smurflabs/league_decomp"><b>league_decomp</b></a><br><sub>smurflabs</sub></td><td>把舊版《英雄聯盟》客戶端（4.20 補丁）的二進位還原成逐位元組匹配的 C/C++ 原始碼。CC0 協議。</td></tr>
 <tr><td></td><td><a href="https://github.com/scarface-decomp/scarface_decomp"><b>Scarface: The World Is Yours decompilation</b></a></td><td>把 2006 年 PC 遊戲《疤面煞星：你的世界》的原始 C/C++ 原始碼反編譯出來，做到逐位元組一致重建，方便改模和保存。</td></tr>
 <tr><td><a href="https://github.com/zwaetschge/outlast-android"><img src="images/badged/zwaetschge-outlast-android.webp" alt="zwaetschge/outlast-android (Linux, Android)" width="160"></a></td><td><a href="https://github.com/zwaetschge/outlast-android"><b>outlast-android</b></a><br><sub>zwaetschge</sub></td><td>一款免費的安卓應用，能讓原始的 Outlast 恐怖遊戲（虛幻引擎 3 Linux 版）在 ARM 手機上原生運行，透過即時翻譯程式碼實現。需要自己提供合法副本。</td></tr>

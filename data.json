@@ -7798,5 +7798,37 @@
     "https://github.com/notmanrivera/ruleofrose-decomp",
     "No",
     "Full matching decompilation of Rule of Rose (PS2) into C++ as basis for native ports."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Maikiller/d3-decomp",
+    "https://github.com/Maikiller/d3-decomp",
+    "No",
+    "Matching decompilation of Diablo III 2.8.0 (Windows x64) client. MIT."
+  ],
+  [
+    "n64",
+    "decomp",
+    "jnmartin84/waverace64-decomp",
+    "https://github.com/jnmartin84/waverace64-decomp",
+    "No",
+    "Complete matching decompilation of Wave Race 64 (USA Rev A)."
+  ],
+  [
+    "switch",
+    "decomp",
+    "Megami-Decomps/p5r-decomp",
+    "https://github.com/Megami-Decomps/p5r-decomp",
+    "No",
+    "Matching decompilation of Persona 5 Royal (Nintendo Switch)."
+  ],
+  [
+    "ps1",
+    "recomp",
+    "BenGlut/Wipeout3Recomp",
+    "https://github.com/BenGlut/Wipeout3Recomp",
+    "No",
+    "Static recompilation of Wipeout 3 Special Edition (PAL) to native PC. Bring your own disc."
   ]
 ]

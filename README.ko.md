@@ -6,7 +6,7 @@
 
 역공학 프로젝트, 도구와 에이전트 작업 흐름을 대상·플랫폼·기술별로 모은 목록입니다. 게임 디컴파일과 리컴파일, 앱 재구현, Android·JavaScript 분석, 프로토콜과 펌웨어 분야에서 기존 작업을 먼저 찾아보세요.
 
-**목록 975개 · GitHub 저장소 969개 · skill 작업 흐름 10종 · README 5개 언어**
+**목록 979개 · GitHub 저장소 973개 · skill 작업 흐름 10종 · README 5개 언어**
 
 Switch 2는 편집상 우선순위이며 실측 인기 순위가 아닙니다. 분류 내에서는 기존 누적 Star 스냅샷을 사용하며 실시간 추세가 아닙니다. 수집 시각은 기록되지 않았으며 수치가 없는 항목은 마지막에 표시합니다. 모든 항목은 유지됩니다.
 
@@ -190,6 +190,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td><a href="https://github.com/Dimi-Sama/OrbitalsPCRecomp"><img src="images/badged/OrbitalsPCRecomp.webp" alt="OrbitalsPCRecomp (Windows)" width="160"></a></td><td><a href="https://github.com/Dimi-Sama/OrbitalsPCRecomp"><b>OrbitalsPCRecomp</b></a></td><td>폐쇄 소스 닌텐도 스위치 게임 Orbitals를 정적 재컴파일로 네이티브 PC 포트로 만든다.</td></tr>
 <tr><td><a href="https://github.com/ILFforever/YW4Recomp"><img src="images/badged/ILFforever-YW4Recomp.webp" alt="ILFforever/YW4Recomp (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/ILFforever/YW4Recomp"><b>YW4Recomp</b></a><br><sub>ILFforever</sub></td><td>닌텐도 스위치의 《요괴워치 4++》를 자체 Vulkan 렌더러를 가진 네이티브 Windows 및 Linux 프로그램으로 정적 재컴파일.</td></tr>
 <tr><td><a href="https://github.com/KevinBonnoron/xc2-decomp"><img src="https://opengraph.githubassets.com/1/KevinBonnoron/xc2-decomp" width="160" alt="KevinBonnoron/xc2-decomp"></a></td><td><a href="https://github.com/KevinBonnoron/xc2-decomp"><b>xc2-decomp</b></a><br><sub>KevinBonnoron</sub></td><td>닌텐도 스위치판 『제노블레이드 2』의 매칭 디컴파일: 오리지널 게임 바이너리를 재구성하는 소스.</td></tr>
+<tr><td><a href="https://github.com/Megami-Decomps/p5r-decomp"><img src="https://opengraph.githubassets.com/1/Megami-Decomps/p5r-decomp" width="160" alt="Megami-Decomps/p5r-decomp"></a></td><td><a href="https://github.com/Megami-Decomps/p5r-decomp"><b>p5r-decomp</b></a><br><sub>Megami-Decomps</sub></td><td>클로즈드 소스인 닌텐도 스위치 페르소나 5 로얄의 메인 실행 파일을 바이트 단위로 일치하는 C로 디컴파일하는 진행 중인 프로젝트.</td></tr>
 </table>
 
 #### 리메이크 / 포팅
@@ -438,7 +439,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+16)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+17)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
@@ -457,6 +458,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td></td><td><a href="https://github.com/RetroReversing/new-tetris-n64-decomp"><b>new-tetris-n64-decomp</b></a><br><sub>RetroReversing</sub></td><td>닌텐도 64 퍼즐 게임 『뉴 테트리스』의 매칭 디컴파일. 대부분의 함수가 원본과 바이트 단위로 같은 머신 코드로 컴파일됨.</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/hydro-thunder-n64-decomp"><b>hydro-thunder-n64-decomp</b></a><br><sub>RetroReversing</sub></td><td>N64 게임 Hydro Thunder의 매칭 디컴파일. 대부분의 함수가 원본과 정확히 같은 바이트로 컴파일되는 C로 다시 작성되었다. decompdecomp에서 시작. 자신의 ROM 필요.</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/aero-fighters-assault-decomp"><b>aero-fighters-assault-decomp</b></a><br><sub>RetroReversing</sub></td><td>N64 《Aero Fighters Assault》 매칭 디컴파일. 거의 모든 함수가 원본과 정확히 같은 바이트로 컴파일되는 C로 다시 작성되었습니다. decompdecomp에서 시작. ROM은 직접 준비하세요.</td></tr>
+<tr><td><a href="https://github.com/jnmartin84/waverace64-decomp"><img src="https://opengraph.githubassets.com/1/jnmartin84/waverace64-decomp" width="160" alt="jnmartin84/waverace64-decomp"></a></td><td><a href="https://github.com/jnmartin84/waverace64-decomp"><b>waverace64-decomp</b></a><br><sub>jnmartin84</sub></td><td>클로즈드 소스인 닌텐도 64 게임 웨이브 레이스 64(미국 Rev A)를 완전한 C 코드로 디컴파일하여 원본 ROM을 바이트 단위로 재구축한다.</td></tr>
 <tr><td></td><td><a href="https://github.com/MoAttic/BattleTanxDecomp"><b>BattleTanxDecomp</b></a><br><sub>MoAttic</sub></td><td>폐쇄 소스인 배틀탱크스(Nintendo 64, 1998)를 읽기 쉬운 C로 디컴파일.</td></tr>
 </table>
 
@@ -730,6 +732,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td><a href="https://github.com/castanhojfc/HogsOfWarRecomp"><img src="images/hogs-of-war-cover.jpg" width="160" alt="castanhojfc/HogsOfWarRecomp"></a></td><td><a href="https://github.com/castanhojfc/HogsOfWarRecomp"><b>HogsOfWarRecomp</b></a><br><sub>castanhojfc</sub></td><td>클래식 PS1 턴제 전략 게임 Hogs of War를 정적 재컴파일로 네이티브 PC 버전으로 만들고 와이드스크린과 빠른 로딩을 지원</td></tr>
 <tr><td></td><td><a href="https://github.com/TerpToke/SmashingRecomp"><b>SmashingRecomp</b></a><br><sub>TerpToke</sub></td><td>PS1의 비공개 게임 The Wild Thornberrys: Animal Adventures를 네이티브 Windows용 재컴파일</td></tr>
 <tr><td><a href="https://github.com/BenGlut/RaymanRecomp"><img src="https://opengraph.githubassets.com/1/BenGlut/RaymanRecomp" width="160" alt="BenGlut/RaymanRecomp"></a></td><td><a href="https://github.com/BenGlut/RaymanRecomp"><b>RaymanRecomp</b></a><br><sub>BenGlut</sub></td><td>원래 폐쇄형 소스인 PS1 게임 『레이맨』을 정적 재컴파일로 네이티브 PC 포트로 만든 것. 자신의 디스크를 준비하세요.</td></tr>
+<tr><td><a href="https://github.com/BenGlut/Wipeout3Recomp"><img src="https://opengraph.githubassets.com/1/BenGlut/Wipeout3Recomp" width="160" alt="BenGlut/Wipeout3Recomp"></a></td><td><a href="https://github.com/BenGlut/Wipeout3Recomp"><b>Wipeout3Recomp</b></a><br><sub>BenGlut</sub></td><td>클로즈드 소스인 PlayStation 게임 Wipeout 3 Special Edition을 Windows, macOS, Linux에서 네이티브로 실행되는 프로그램으로 정적 리컴파일. 자신의 디스크가 필요하다.</td></tr>
 </table>
 
 ### PlayStation 2
@@ -1016,7 +1019,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+88)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+89)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
@@ -1096,6 +1099,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td><a href="https://github.com/acortes085/faceoff-port-pc"><img src="images/badged/Face-Off-Amiga-to-PC-Port.webp" alt="Face-Off Amiga to PC Port (Windows)" width="160"></a></td><td><a href="https://github.com/acortes085/faceoff-port-pc"><b>Face-Off Amiga to PC Port</b></a></td><td>1991년 Amiga 아이스하키 게임 Face-Off의 네이티브 Windows 포트. 68000 코드를 C로 재작성하고 필요한 Amiga 하드웨어(화면, Blitter, 사운드)만 에뮬레이트하여 같은 모습과 소리로.</td></tr>
 <tr><td></td><td><a href="https://github.com/SomeoneIsWorking/bl2-decomp"><b>Borderlands 2 decomp</b></a></td><td>Borderlands 2 Windows 버전 리버스 엔지니어링: 심볼 맵, 레이아웃 노트, 이미지 검증. 직접 설치 필요.</td></tr>
 <tr><td></td><td><a href="https://github.com/Shank-Mods/SonyDAS-Decomp"><b>SonyDAS-Decomp</b></a><br><sub>Shank-Mods</sub></td><td>AI 지원으로 소니의 오래된 DOS용 모니터 보정 도구 SonyDAS를 원본 기계어와 일치하는 읽기 쉬운 C++로 복원한 프로젝트</td></tr>
+<tr><td><a href="https://github.com/Maikiller/d3-decomp"><img src="https://opengraph.githubassets.com/1/Maikiller/d3-decomp" width="160" alt="Maikiller/d3-decomp"></a></td><td><a href="https://github.com/Maikiller/d3-decomp"><b>d3-decomp</b></a><br><sub>Maikiller</sub></td><td>클로즈드 소스인 디아블로 III 2.8.0 Windows 클라이언트를 함수 단위로 읽을 수 있는 C/C++로 디컴파일하여 원본과 바이트 단위로 일치하는 빌드를 목표로 한다.</td></tr>
 <tr><td><a href="https://github.com/smurflabs/league_decomp"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/League_of_Legends_2019_vector.svg/960px-League_of_Legends_2019_vector.svg.png" width="160" alt="smurflabs/league_decomp"></a></td><td><a href="https://github.com/smurflabs/league_decomp"><b>league_decomp</b></a><br><sub>smurflabs</sub></td><td>구버전 리그 오브 레전드 클라이언트(패치 4.20)를 바이트 단위로 일치하는 C/C++ 소스로 되돌린 디컴파일. CC0.</td></tr>
 <tr><td></td><td><a href="https://github.com/scarface-decomp/scarface_decomp"><b>Scarface: The World Is Yours decompilation</b></a></td><td>2006년 PC 게임 『스카페이스: 더 월드 이즈 유어스』의 원본 C/C++ 소스를 디컴파일해 바이트 단위로 동일한 재빌드를 가능하게 함.</td></tr>
 <tr><td><a href="https://github.com/zwaetschge/outlast-android"><img src="images/badged/zwaetschge-outlast-android.webp" alt="zwaetschge/outlast-android (Linux, Android)" width="160"></a></td><td><a href="https://github.com/zwaetschge/outlast-android"><b>outlast-android</b></a><br><sub>zwaetschge</sub></td><td>원본 Outlast 호러 게임(언리얼 엔진 3 Linux 버전)을 ARM 폰에서 네이티브로 실행하는 무료 안드로이드 앱. 코드를 즉석에서 번역해서 돌림. 자신의 합법 복사본이 필요함.</td></tr>

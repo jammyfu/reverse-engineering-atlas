@@ -6,7 +6,7 @@
 
 A curated map of reverse-engineering projects, tools and agent workflows. Find existing work before starting your own: game decompilations and recompilations, application reimplementations, Android and JavaScript analysis, protocols, firmware and supporting tools.
 
-**975 catalog entries · 969 GitHub repositories · 10 skill workflows · 5 README languages**
+**979 catalog entries · 973 GitHub repositories · 10 skill workflows · 5 README languages**
 
 Switch 2 is an editorial priority, not a measured popularity claim. Within each section, projects use the existing cumulative Star snapshot, not live trending data. The snapshot has no capture timestamp; missing counts sort last. All entries remain available below.
 
@@ -190,6 +190,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/Dimi-Sama/OrbitalsPCRecomp"><img src="images/badged/OrbitalsPCRecomp.webp" alt="OrbitalsPCRecomp (Windows)" width="160"></a></td><td><a href="https://github.com/Dimi-Sama/OrbitalsPCRecomp"><b>OrbitalsPCRecomp</b></a></td><td>Native PC port of the closed-source Nintendo Switch game Orbitals made by static recompilation.</td></tr>
 <tr><td><a href="https://github.com/ILFforever/YW4Recomp"><img src="images/badged/ILFforever-YW4Recomp.webp" alt="ILFforever/YW4Recomp (Windows, Linux)" width="160"></a></td><td><a href="https://github.com/ILFforever/YW4Recomp"><b>YW4Recomp</b></a><br><sub>ILFforever</sub></td><td>Turns the Nintendo Switch game Yo-kai Watch 4++ into a native Windows and Linux program with its own Vulkan renderer.</td></tr>
 <tr><td><a href="https://github.com/KevinBonnoron/xc2-decomp"><img src="https://opengraph.githubassets.com/1/KevinBonnoron/xc2-decomp" width="160" alt="KevinBonnoron/xc2-decomp"></a></td><td><a href="https://github.com/KevinBonnoron/xc2-decomp"><b>xc2-decomp</b></a><br><sub>KevinBonnoron</sub></td><td>Matching decompilation of Xenoblade Chronicles 2 on Nintendo Switch: source that rebuilds the original game binary.</td></tr>
+<tr><td><a href="https://github.com/Megami-Decomps/p5r-decomp"><img src="https://opengraph.githubassets.com/1/Megami-Decomps/p5r-decomp" width="160" alt="Megami-Decomps/p5r-decomp"></a></td><td><a href="https://github.com/Megami-Decomps/p5r-decomp"><b>p5r-decomp</b></a><br><sub>Megami-Decomps</sub></td><td>Work-in-progress matching decompilation of the closed-source Nintendo Switch game Persona 5 Royal into C that rebuilds the main executable byte for byte.</td></tr>
 </table>
 
 #### Remake / Port
@@ -438,7 +439,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+16)</summary>
+<summary>Browse the complete category (+17)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
@@ -457,6 +458,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td></td><td><a href="https://github.com/RetroReversing/new-tetris-n64-decomp"><b>new-tetris-n64-decomp</b></a><br><sub>RetroReversing</sub></td><td>A matching decompilation of the Nintendo 64 puzzle game New Tetris. Most functions now compile to exactly the same machine code as the original.</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/hydro-thunder-n64-decomp"><b>hydro-thunder-n64-decomp</b></a><br><sub>RetroReversing</sub></td><td>Matching decompilation of the N64 game Hydro Thunder: most functions have been rewritten in C that compiles to exactly the same bytes as the original. Started with decompdecomp. Needs your own ROM.</td></tr>
 <tr><td></td><td><a href="https://github.com/RetroReversing/aero-fighters-assault-decomp"><b>aero-fighters-assault-decomp</b></a><br><sub>RetroReversing</sub></td><td>Matching decompilation of the N64 game Aero Fighters Assault: nearly all functions have been rewritten in C that compiles to exactly the same bytes as the original. Started with decompdecomp. Needs your own ROM.</td></tr>
+<tr><td><a href="https://github.com/jnmartin84/waverace64-decomp"><img src="https://opengraph.githubassets.com/1/jnmartin84/waverace64-decomp" width="160" alt="jnmartin84/waverace64-decomp"></a></td><td><a href="https://github.com/jnmartin84/waverace64-decomp"><b>waverace64-decomp</b></a><br><sub>jnmartin84</sub></td><td>Complete matching decompilation of the closed-source Nintendo 64 game Wave Race 64 (USA Rev A) into C that rebuilds the original ROM byte for byte.</td></tr>
 <tr><td></td><td><a href="https://github.com/MoAttic/BattleTanxDecomp"><b>BattleTanxDecomp</b></a><br><sub>MoAttic</sub></td><td>Decompilation of the closed-source BattleTanx (Nintendo 64, 1998) into readable C.</td></tr>
 </table>
 
@@ -730,6 +732,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/castanhojfc/HogsOfWarRecomp"><img src="images/hogs-of-war-cover.jpg" width="160" alt="castanhojfc/HogsOfWarRecomp"></a></td><td><a href="https://github.com/castanhojfc/HogsOfWarRecomp"><b>HogsOfWarRecomp</b></a><br><sub>castanhojfc</sub></td><td>Static recompilation that turns the classic PlayStation turn-based strategy game Hogs of War into a native PC program with widescreen and faster loading</td></tr>
 <tr><td></td><td><a href="https://github.com/TerpToke/SmashingRecomp"><b>SmashingRecomp</b></a><br><sub>TerpToke</sub></td><td>Native Windows recompilation of the closed-source PS1 game The Wild Thornberrys: Animal Adventures</td></tr>
 <tr><td><a href="https://github.com/BenGlut/RaymanRecomp"><img src="https://opengraph.githubassets.com/1/BenGlut/RaymanRecomp" width="160" alt="BenGlut/RaymanRecomp"></a></td><td><a href="https://github.com/BenGlut/RaymanRecomp"><b>RaymanRecomp</b></a><br><sub>BenGlut</sub></td><td>Turns the original closed-source Rayman (PlayStation 1) into a native PC port by static recompilation. Bring your own disc.</td></tr>
+<tr><td><a href="https://github.com/BenGlut/Wipeout3Recomp"><img src="https://opengraph.githubassets.com/1/BenGlut/Wipeout3Recomp" width="160" alt="BenGlut/Wipeout3Recomp"></a></td><td><a href="https://github.com/BenGlut/Wipeout3Recomp"><b>Wipeout3Recomp</b></a><br><sub>BenGlut</sub></td><td>Static recompilation of the closed-source PlayStation game Wipeout 3 Special Edition into a native program for Windows, macOS and Linux. Bring your own disc.</td></tr>
 </table>
 
 ### PlayStation 2
@@ -1016,7 +1019,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+88)</summary>
+<summary>Browse the complete category (+89)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
@@ -1096,6 +1099,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td><a href="https://github.com/acortes085/faceoff-port-pc"><img src="images/badged/Face-Off-Amiga-to-PC-Port.webp" alt="Face-Off Amiga to PC Port (Windows)" width="160"></a></td><td><a href="https://github.com/acortes085/faceoff-port-pc"><b>Face-Off Amiga to PC Port</b></a></td><td>A native Windows port of the 1991 Amiga ice hockey game Face-Off. The 68000 code was rewritten in C, and only the necessary Amiga hardware (screen, blitter, sound) is emulated so it looks and sounds the same.</td></tr>
 <tr><td></td><td><a href="https://github.com/SomeoneIsWorking/bl2-decomp"><b>Borderlands 2 decomp</b></a></td><td>Reverse engineering of Borderlands 2 for Windows: symbol maps, layout notes, and image verification. Bring your own install.</td></tr>
 <tr><td></td><td><a href="https://github.com/Shank-Mods/SonyDAS-Decomp"><b>SonyDAS-Decomp</b></a><br><sub>Shank-Mods</sub></td><td>AI-assisted decompilation that reconstructs Sony&#x27;s old DOS monitor calibration tool SonyDAS into readable C++ that matches the original machine code</td></tr>
+<tr><td><a href="https://github.com/Maikiller/d3-decomp"><img src="https://opengraph.githubassets.com/1/Maikiller/d3-decomp" width="160" alt="Maikiller/d3-decomp"></a></td><td><a href="https://github.com/Maikiller/d3-decomp"><b>d3-decomp</b></a><br><sub>Maikiller</sub></td><td>Matching decompilation of the closed-source Diablo III 2.8.0 Windows client into readable C/C++ that compiles back to the original bytes.</td></tr>
 <tr><td><a href="https://github.com/smurflabs/league_decomp"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/League_of_Legends_2019_vector.svg/960px-League_of_Legends_2019_vector.svg.png" width="160" alt="smurflabs/league_decomp"></a></td><td><a href="https://github.com/smurflabs/league_decomp"><b>league_decomp</b></a><br><sub>smurflabs</sub></td><td>Decompilation of the old League of Legends client (patch 4.20) into matching C/C++ source that rebuilds byte-for-byte. CC0.</td></tr>
 <tr><td></td><td><a href="https://github.com/scarface-decomp/scarface_decomp"><b>Scarface: The World Is Yours decompilation</b></a></td><td>Recover the original C/C++ source of the 2006 PC game Scarface: The World Is Yours so it can be rebuilt byte-for-byte for mods and preservation.</td></tr>
 <tr><td><a href="https://github.com/zwaetschge/outlast-android"><img src="images/badged/zwaetschge-outlast-android.webp" alt="zwaetschge/outlast-android (Linux, Android)" width="160"></a></td><td><a href="https://github.com/zwaetschge/outlast-android"><b>outlast-android</b></a><br><sub>zwaetschge</sub></td><td>A free Android app that runs the original Outlast horror game (Unreal Engine 3 Linux version) natively on ARM phones by translating its code on the fly. Bring your own legal copy.</td></tr>
