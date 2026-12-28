@@ -7830,5 +7830,53 @@
     "https://github.com/BenGlut/Wipeout3Recomp",
     "No",
     "Static recompilation of Wipeout 3 Special Edition (PAL) to native PC. Bring your own disc."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "HUNK2/silent-hill-3-decomp",
+    "https://github.com/HUNK2/silent-hill-3-decomp",
+    "No",
+    "Matching decompilation of Silent Hill 3 (PS2 USA) that builds to the original bytes. Game not included."
+  ],
+  [
+    "xbox",
+    "decomp",
+    "summers-aaron/halo-3-xbox-360",
+    "https://github.com/summers-aaron/halo-3-xbox-360",
+    "No",
+    "100% byte-matching decompilation of Halo 3 for Xbox 360."
+  ],
+  [
+    "pc",
+    "decomp",
+    "taumpp/moorhuhn-decomp",
+    "https://github.com/taumpp/moorhuhn-decomp",
+    "No",
+    "Decompilation of the 1999 PC game Moorhuhnjagd; C that compiles to the original machine code."
+  ],
+  [
+    "app",
+    "decomp",
+    "thatuniversaltv/chroisen2r",
+    "https://github.com/thatuniversaltv/chroisen2r",
+    "No",
+    "Byte-for-byte decompilation of the Korean mobile RPG The Chronicles of Chroisen 2, plus Linux/Android port. Bring your own APK."
+  ],
+  [
+    "gc",
+    "recomp",
+    "CBOC-Vita-Lab/mario-party-4-vita",
+    "https://github.com/CBOC-Vita-Lab/mario-party-4-vita",
+    "No",
+    "Native port of Mario Party 4 to PS Vita/PS TV: widescreen, multiplayer, no emulator. Bring your own disc."
+  ],
+  [
+    "pc",
+    "decomp",
+    "opensagadev/lij2",
+    "https://github.com/opensagadev/lij2",
+    "No",
+    "Matching decompilation of LEGO Indiana Jones 2: The Adventure Continues (PC)."
   ]
 ]

@@ -6851,5 +6851,47 @@
     "zh-TW": "把閉源的 PlayStation 遊戲《Wipeout 3 Special Edition》靜態重編譯成可在 Windows、macOS 和 Linux 上原生運行的程式。需要自己的光碟。",
     "ja": "クローズドソースの PlayStation ゲーム Wipeout 3 Special Edition を、Windows / macOS / Linux でネイティブに動くプログラムへ静的再コンパイル。ディスクは自分で用意。",
     "ko": "클로즈드 소스인 PlayStation 게임 Wipeout 3 Special Edition을 Windows, macOS, Linux에서 네이티브로 실행되는 프로그램으로 정적 리컴파일. 자신의 디스크가 필요하다."
+  },
+  "HUNK2/silent-hill-3-decomp": {
+    "en": "Turned the PlayStation 2 horror game Silent Hill 3 into readable C code that compiles back to the exact original bytes.",
+    "zh-CN": "把 PlayStation 2 恐怖游戏《寂静岭3》反编译成可读的 C 代码，编译后和原版二进制完全一致。",
+    "zh-TW": "把 PlayStation 2 恐怖遊戲《寂靜嶺3》反編譯成可讀的 C 程式碼，編譯後和原版二進位完全一致。",
+    "ja": "PlayStation 2 のホラーゲーム『サイレントヒル3』を、元のバイナリと完全に一致する C コードに逆コンパイルしたプロジェクト。",
+    "ko": "PlayStation 2 공포 게임 사일런트 힐 3을 원본 바이너리와 완전히 같은 C 코드로 디컴파일한 프로젝트."
+  },
+  "summers-aaron/halo-3-xbox-360": {
+    "en": "Fully reverse-engineered Halo 3 on Xbox 360 into C that matches every original byte.",
+    "zh-CN": "把 Xbox 360 上的《光环3》完全反编译成和原版字节完全一致的 C 代码。",
+    "zh-TW": "把 Xbox 360 上的《最後一戰3》完全反編譯成和原版位元組完全一致的 C 程式碼。",
+    "ja": "Xbox 360 版『Halo 3』を、元のバイトと完全に一致する C に完全逆コンパイル。",
+    "ko": "Xbox 360의 헤일로 3을 원본 바이트와 완전히 일치하는 C로 완전 디컴파일."
+  },
+  "taumpp/moorhuhn-decomp": {
+    "en": "Decompiled the classic 1999 PC shooting game Moorhuhnjagd into C that rebuilds the original machine code.",
+    "zh-CN": "把 1999 年经典 PC 射击游戏《 Moorhuhnjagd》反编译成能编译回原版机器码的 C 代码。",
+    "zh-TW": "把 1999 年經典 PC 射擊遊戲《 Moorhuhnjagd》反編譯成能編譯回原版機器碼的 C 程式碼。",
+    "ja": "1999年のクラシックPCシューティング『Moorhuhnjagd』を、元のマシンコードに戻る C に逆コンパイル。",
+    "ko": "1999년 클래식 PC 슈팅 게임 Moorhuhnjagd를 원본 머신 코드로 돌아가는 C로 디컴파일."
+  },
+  "thatuniversaltv/chroisen2r": {
+    "en": "Turned the old Korean mobile RPG The Chronicles of Chroisen 2 into readable C that matches the original byte for byte, and made a Linux/Android port.",
+    "zh-CN": "把老韩国手机 RPG《The Chronicles of Chroisen 2》反编译成逐字节一致的可读 C，并做了 Linux/Android 移植。",
+    "zh-TW": "把老韓國手機 RPG《The Chronicles of Chroisen 2》反編譯成逐位元組一致的可讀 C，並做了 Linux/Android 移植。",
+    "ja": "古い韓国製モバイルRPG『The Chronicles of Chroisen 2』をバイト単位で一致する C に逆コンパイルし、Linux/Android ポートも作成。",
+    "ko": "오래된 한국 모바일 RPG The Chronicles of Chroisen 2를 바이트 단위로 일치하는 C로 디컴파일하고 Linux/Android 포트를 만듦."
+  },
+  "CBOC-Vita-Lab/mario-party-4-vita": {
+    "en": "Made Mario Party 4 run natively on PS Vita and PS TV with widescreen and multiplayer, no emulator needed. Bring your own disc.",
+    "zh-CN": "让《马里奥派对4》原生运行在 PS Vita 和 PS TV 上，支持宽屏和多人，不用模拟器。需要自备光盘。",
+    "zh-TW": "讓《瑪利歐派對4》原生運行在 PS Vita 和 PS TV 上，支援寬螢幕和多人，不用模擬器。需要自備光碟。",
+    "ja": "『マリオパーティ4』をエミュレーターなしで PS Vita / PS TV 上でネイティブ動作させ、ワイドスクリーンとマルチプレイ対応。ディスクは自分で用意。",
+    "ko": "에뮬레이터 없이 PS Vita와 PS TV에서 마리오 파티 4를 네이티브로 실행, 와이드스크린과 멀티플레이 지원. 디스크는 직접 준비."
+  },
+  "opensagadev/lij2": {
+    "en": "Matching decompilation of the PC version of LEGO Indiana Jones 2: The Adventure Continues.",
+    "zh-CN": "把 PC 版《乐高印第安纳琼斯2：冒险继续》反编译成和原版匹配的代码。",
+    "zh-TW": "把 PC 版《樂高印第安納瓊斯2：冒險繼續》反編譯成和原版匹配的程式碼。",
+    "ja": "PC版『LEGO インディ・ジョーンズ2』のマッチング逆コンパイル。",
+    "ko": "PC 버전 레고 인디아나 존스 2의 매칭 디컴파일."
   }
 }
