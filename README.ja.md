@@ -6,7 +6,7 @@
 
 逆解析プロジェクト、ツール、エージェントのワークフローを対象・プラットフォーム・技術別に整理したカタログです。ゲームの逆コンパイルと再コンパイル、アプリの再実装、Android・JavaScript 解析、プロトコル、ファームウェアの既存成果を探せます。
 
-**1009 件の項目 · 1003 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
+**1012 件の項目 · 1006 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
 
 Switch 2 は編集上の優先項目であり、人気の実測順位ではありません。各分類は既存の累計 Star スナップショット順で、リアルタイムのトレンドではありません。取得日時は未記録、件数不明の項目は末尾です。全項目を保持しています。
 
@@ -854,6 +854,8 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td></td><td><a href="https://github.com/PotatoRecomp/HCTP-PS2Recomp"><b>HCTP-PS2Recomp</b></a><br><sub>PotatoRecomp</sub></td><td>昔のPS2レスリングゲーム『WWE SmackDown! Here Comes the Pain』を、自分のディスクを使って現代のPCやAndroidスマホでネイティブに遊べるアプリにしたもの。</td></tr>
 <tr><td></td><td><a href="https://github.com/ChunMargin/ac5recomp-android"><b>ac5recomp-android</b></a><br><sub>ChunMargin</sub></td><td>エースコンバット5の静的再コンパイルを Android に非公式移植し、JIT と Vulkan で PS2 ゲームをスマホ上でネイティブ実行</td></tr>
 <tr><td></td><td><a href="https://github.com/gotolouco/ChronoVan"><b>ChronoVan (Sly Cooper: Thieves in Time)</b></a></td><td>PS Vita版『Sly Cooper: Thieves in Time』を事前に静的再コンパイルして、エミュレータなしで動くネイティブWindowsプログラムにするプロジェクト。</td></tr>
+<tr><td><a href="https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp"><img src="images/ultraman-nexus-ps2recomp.png" width="160" alt="PotatoRecomp/UltramanNexus-PS2Recomp"></a></td><td><a href="https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp"><b>UltramanNexus-PS2Recomp</b></a><br><sub>PotatoRecomp</sub></td><td>非公式の静的再コンパイルで、クローズドソースの PS2 ゲーム『ウルトラマンネクサス』を PC と Android でネイティブに動くようにしたポート。自分のゲームファイルが必要です。</td></tr>
+<tr><td><a href="https://github.com/PotatoRecomp/MotoGP08-PS2Recomp"><img src="images/motogp08-ps2recomp.png" width="160" alt="PotatoRecomp/MotoGP08-PS2Recomp"></a></td><td><a href="https://github.com/PotatoRecomp/MotoGP08-PS2Recomp"><b>MotoGP08-PS2Recomp</b></a><br><sub>PotatoRecomp</sub></td><td>非公式の静的再コンパイルで、クローズドソースの PS2 ゲーム『MotoGP 08』を Android と PC でネイティブに動くようにしたポート。自分のゲームファイルが必要です。</td></tr>
 <tr><td></td><td><a href="https://github.com/BigDaddyJRich/hctp-recomp"><b>hctp-recomp</b></a><br><sub>BigDaddyJRich</sub></td><td>もう一つのコミュニティ版：クラシックなPS2レスリングゲーム『WWE SmackDown! Here Comes the Pain』を静的再コンパイルでWindowsネイティブプログラムにしたもの。自分のディスクを使う。</td></tr>
 <tr><td></td><td><a href="https://github.com/kuzituri/kaido3-recomp"><b>kaido3-recomp</b></a><br><sub>kuzituri</sub></td><td>レーシングゲーム KAIDO（東京エクストリームレーサー：ドリフト2）をネイティブ PC プログラムとしてゼロから再実装し、自分のディスクを読む。</td></tr>
 </table>
@@ -872,6 +874,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
+<tr><td><a href="https://github.com/PotatoRecomp/Attack-on-Titan-Recomp"><img src="images/attack-on-titan-recomp.png" width="160" alt="PotatoRecomp/Attack-on-Titan-Recomp"></a></td><td><a href="https://github.com/PotatoRecomp/Attack-on-Titan-Recomp"><b>Attack-on-Titan-Recomp</b></a><br><sub>PotatoRecomp</sub></td><td>非公式の静的再コンパイルで、クローズドソースの PS Vita ゲーム『進撃の巨人』を Android でネイティブに動くようにしたポート。自分のゲームファイルが必要です。</td></tr>
 <tr><td></td><td><a href="https://github.com/giogosgame8/AnyPSP"><b>AnyPSP</b></a><br><sub>giogosgame8</sub></td><td>復号した PSP の実行ファイルを、完全なエミュレータを使わずにネイティブの Windows/Linux プログラムに静的再コンパイルする。</td></tr>
 </table>
 

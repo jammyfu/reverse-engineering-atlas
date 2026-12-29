@@ -8070,5 +8070,29 @@
     "https://github.com/Shank-Mods/Rock-Raiders-Decomp",
     "No",
     "Complete byte-matched decompilation of Lego Rock Raiders."
+  ],
+  [
+    "ps2",
+    "recomp",
+    "PotatoRecomp/UltramanNexus-PS2Recomp",
+    "https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp",
+    "No",
+    "Unofficial native PC (Windows x64) and Android (ARM64) port of Ultraman Nexus (PS2) via static recompilation. Bring your own game files."
+  ],
+  [
+    "ps2",
+    "recomp",
+    "PotatoRecomp/MotoGP08-PS2Recomp",
+    "https://github.com/PotatoRecomp/MotoGP08-PS2Recomp",
+    "No",
+    "Unofficial native Android (ARM64) and PC (Windows x64) port of MotoGP 08 (PS2) via static recompilation. Bring your own game files."
+  ],
+  [
+    "psp",
+    "recomp",
+    "PotatoRecomp/Attack-on-Titan-Recomp",
+    "https://github.com/PotatoRecomp/Attack-on-Titan-Recomp",
+    "No",
+    "Unofficial native Android port of Attack on Titan (PS Vita) via static recompilation. Bring your own copy of the game."
   ]
 ]

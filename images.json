@@ -3394,5 +3394,20 @@
     "og",
     "images/encore-lite-og.png",
     "GitHub opengraph image for the Encore-Lite iOS binary compatibility layer"
+  ],
+  "PotatoRecomp/UltramanNexus-PS2Recomp": [
+    "shot",
+    "images/ultraman-nexus-ps2recomp.png",
+    "GitHub opengraph image for the Ultraman Nexus PS2 static recompilation project"
+  ],
+  "PotatoRecomp/MotoGP08-PS2Recomp": [
+    "shot",
+    "images/motogp08-ps2recomp.png",
+    "GitHub opengraph image for the MotoGP 08 PS2 static recompilation project"
+  ],
+  "PotatoRecomp/Attack-on-Titan-Recomp": [
+    "shot",
+    "images/attack-on-titan-recomp.png",
+    "GitHub opengraph image for the Attack on Titan PS Vita static recompilation project"
   ]
 }

@@ -6,7 +6,7 @@
 
 역공학 프로젝트, 도구와 에이전트 작업 흐름을 대상·플랫폼·기술별로 모은 목록입니다. 게임 디컴파일과 리컴파일, 앱 재구현, Android·JavaScript 분석, 프로토콜과 펌웨어 분야에서 기존 작업을 먼저 찾아보세요.
 
-**목록 1009개 · GitHub 저장소 1003개 · skill 작업 흐름 10종 · README 5개 언어**
+**목록 1012개 · GitHub 저장소 1006개 · skill 작업 흐름 10종 · README 5개 언어**
 
 Switch 2는 편집상 우선순위이며 실측 인기 순위가 아닙니다. 분류 내에서는 기존 누적 Star 스냅샷을 사용하며 실시간 추세가 아닙니다. 수집 시각은 기록되지 않았으며 수치가 없는 항목은 마지막에 표시합니다. 모든 항목은 유지됩니다.
 
@@ -854,6 +854,8 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td></td><td><a href="https://github.com/PotatoRecomp/HCTP-PS2Recomp"><b>HCTP-PS2Recomp</b></a><br><sub>PotatoRecomp</sub></td><td>오래된 PS2 레슬링 게임 WWE SmackDown! Here Comes the Pain을 자신의 게임 디스크로 현대 PC와 안드로이드 폰에서 네이티브로 플레이할 수 있게 만든 프로젝트.</td></tr>
 <tr><td></td><td><a href="https://github.com/ChunMargin/ac5recomp-android"><b>ac5recomp-android</b></a><br><sub>ChunMargin</sub></td><td>에이스 컴뱃 5 정적 재컴파일의 비공식 안드로이드 포트로, JIT와 Vulkan을 사용해 PS2 게임을 휴대폰에서 네이티브로 실행</td></tr>
 <tr><td></td><td><a href="https://github.com/gotolouco/ChronoVan"><b>ChronoVan (Sly Cooper: Thieves in Time)</b></a></td><td>PS Vita 버전 『Sly Cooper: Thieves in Time』을 정적으로 재컴파일하여 에뮬레이터 없이 실행되는 네이티브 Windows 프로그램으로 만드는 프로젝트.</td></tr>
+<tr><td><a href="https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp"><img src="images/ultraman-nexus-ps2recomp.png" width="160" alt="PotatoRecomp/UltramanNexus-PS2Recomp"></a></td><td><a href="https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp"><b>UltramanNexus-PS2Recomp</b></a><br><sub>PotatoRecomp</sub></td><td>비공식 정적 재컴파일로 클로즈드 소스 PS2 게임 《울트라맨 넥서스》를 PC와 안드로이드에서 네이티브로 실행되게 한 포트. 본인 게임 파일이 필요합니다.</td></tr>
+<tr><td><a href="https://github.com/PotatoRecomp/MotoGP08-PS2Recomp"><img src="images/motogp08-ps2recomp.png" width="160" alt="PotatoRecomp/MotoGP08-PS2Recomp"></a></td><td><a href="https://github.com/PotatoRecomp/MotoGP08-PS2Recomp"><b>MotoGP08-PS2Recomp</b></a><br><sub>PotatoRecomp</sub></td><td>비공식 정적 재컴파일로 클로즈드 소스 PS2 게임 《MotoGP 08》를 안드로이드와 PC에서 네이티브로 실행되게 한 포트. 본인 게임 파일이 필요합니다.</td></tr>
 <tr><td></td><td><a href="https://github.com/BigDaddyJRich/hctp-recomp"><b>hctp-recomp</b></a><br><sub>BigDaddyJRich</sub></td><td>또 다른 커뮤니티 포트: 클래식 PS2 레슬링 게임 WWE SmackDown! Here Comes the Pain을 정적 재컴파일로 Windows 네이티브 프로그램으로 만든 것. 자신의 디스크를 사용.</td></tr>
 <tr><td></td><td><a href="https://github.com/kuzituri/kaido3-recomp"><b>kaido3-recomp</b></a><br><sub>kuzituri</sub></td><td>레이싱 게임 KAIDO（도쿄 익스트림 레이서: 드리프트 2）를 네이티브 PC 프로그램으로 처음부터 다시 구현하여 자신의 디스크를 읽음.</td></tr>
 </table>
@@ -872,6 +874,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
+<tr><td><a href="https://github.com/PotatoRecomp/Attack-on-Titan-Recomp"><img src="images/attack-on-titan-recomp.png" width="160" alt="PotatoRecomp/Attack-on-Titan-Recomp"></a></td><td><a href="https://github.com/PotatoRecomp/Attack-on-Titan-Recomp"><b>Attack-on-Titan-Recomp</b></a><br><sub>PotatoRecomp</sub></td><td>비공식 정적 재컴파일로 클로즈드 소스 PS Vita 게임 《진격의 거인》을 안드로이드에서 네이티브로 실행되게 한 포트. 본인 게임 파일이 필요합니다.</td></tr>
 <tr><td></td><td><a href="https://github.com/giogosgame8/AnyPSP"><b>AnyPSP</b></a><br><sub>giogosgame8</sub></td><td>복호화된 PSP 실행 파일을 전체 에뮬레이터 없이 네이티브 Windows/Linux 프로그램으로 정적 재컴파일함.</td></tr>
 </table>
 

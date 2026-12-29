@@ -6,7 +6,7 @@
 
 A curated map of reverse-engineering projects, tools and agent workflows. Find existing work before starting your own: game decompilations and recompilations, application reimplementations, Android and JavaScript analysis, protocols, firmware and supporting tools.
 
-**1009 catalog entries · 1003 GitHub repositories · 10 skill workflows · 5 README languages**
+**1012 catalog entries · 1006 GitHub repositories · 10 skill workflows · 5 README languages**
 
 Switch 2 is an editorial priority, not a measured popularity claim. Within each section, projects use the existing cumulative Star snapshot, not live trending data. The snapshot has no capture timestamp; missing counts sort last. All entries remain available below.
 
@@ -854,6 +854,8 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td></td><td><a href="https://github.com/PotatoRecomp/HCTP-PS2Recomp"><b>HCTP-PS2Recomp</b></a><br><sub>PotatoRecomp</sub></td><td>Turns the old PS2 wrestling game WWE SmackDown! Here Comes the Pain into a native Windows and Android app you can play on modern PCs and phones, using your own game disc.</td></tr>
 <tr><td></td><td><a href="https://github.com/ChunMargin/ac5recomp-android"><b>ac5recomp-android</b></a><br><sub>ChunMargin</sub></td><td>Unofficial Android port of the Ace Combat 5 static recompilation that runs the PS2 game natively on phones using JIT and Vulkan</td></tr>
 <tr><td></td><td><a href="https://github.com/gotolouco/ChronoVan"><b>ChronoVan (Sly Cooper: Thieves in Time)</b></a></td><td>Turns the PS Vita version of Sly Cooper: Thieves in Time into a native Windows program by statically recompiling its code ahead of time, without emulating.</td></tr>
+<tr><td><a href="https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp"><img src="images/ultraman-nexus-ps2recomp.png" width="160" alt="PotatoRecomp/UltramanNexus-PS2Recomp"></a></td><td><a href="https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp"><b>UltramanNexus-PS2Recomp</b></a><br><sub>PotatoRecomp</sub></td><td>Unofficial native PC and Android port of the closed-source PS2 game Ultraman Nexus, rebuilt via static recompilation. Bring your own game files.</td></tr>
+<tr><td><a href="https://github.com/PotatoRecomp/MotoGP08-PS2Recomp"><img src="images/motogp08-ps2recomp.png" width="160" alt="PotatoRecomp/MotoGP08-PS2Recomp"></a></td><td><a href="https://github.com/PotatoRecomp/MotoGP08-PS2Recomp"><b>MotoGP08-PS2Recomp</b></a><br><sub>PotatoRecomp</sub></td><td>Unofficial native Android and PC port of the closed-source PS2 game MotoGP 08, rebuilt via static recompilation. Bring your own game files.</td></tr>
 <tr><td></td><td><a href="https://github.com/BigDaddyJRich/hctp-recomp"><b>hctp-recomp</b></a><br><sub>BigDaddyJRich</sub></td><td>Another community port that turns the classic PS2 wrestling game WWE SmackDown! Here Comes the Pain into a native Windows program, built from your own disc with static recompilation.</td></tr>
 <tr><td></td><td><a href="https://github.com/kuzituri/kaido3-recomp"><b>kaido3-recomp</b></a><br><sub>kuzituri</sub></td><td>Rebuilds the racing game KAIDO (Tokyo Xtreme Racer: Drift 2) as a native PC program that reads your own disc.</td></tr>
 </table>
@@ -872,6 +874,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
+<tr><td><a href="https://github.com/PotatoRecomp/Attack-on-Titan-Recomp"><img src="images/attack-on-titan-recomp.png" width="160" alt="PotatoRecomp/Attack-on-Titan-Recomp"></a></td><td><a href="https://github.com/PotatoRecomp/Attack-on-Titan-Recomp"><b>Attack-on-Titan-Recomp</b></a><br><sub>PotatoRecomp</sub></td><td>Unofficial native Android port of the closed-source PS Vita game Attack on Titan, rebuilt via static recompilation. Bring your own copy of the game.</td></tr>
 <tr><td></td><td><a href="https://github.com/giogosgame8/AnyPSP"><b>AnyPSP</b></a><br><sub>giogosgame8</sub></td><td>Turns decrypted PSP game executables into native Windows and Linux programs without running a full emulator.</td></tr>
 </table>
 

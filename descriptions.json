@@ -7061,5 +7061,26 @@
     "zh-TW": "對電腦遊戲《Lego Rock Raiders》進行完整的位元組匹配反編譯。",
     "ja": "PC ゲーム『Lego Rock Raiders』の完全なバイト一致デコンパイル。",
     "ko": "PC 게임 Lego Rock Raiders의 완전한 바이트 매칭 디컴파일."
+  },
+  "PotatoRecomp/UltramanNexus-PS2Recomp": {
+    "en": "Unofficial native PC and Android port of the closed-source PS2 game Ultraman Nexus, rebuilt via static recompilation. Bring your own game files.",
+    "zh-CN": "用静态重编译把闭源的 PS2 游戏《奥特曼 Nexus》做成能在电脑和安卓上原生运行的版本。需要自己提供游戏文件。",
+    "zh-TW": "用靜態重編譯把閉源的 PS2 遊戲《超人力霸王 Nexus》做成能在電腦和安卓上原生執行的版本。需要自己提供遊戲檔案。",
+    "ja": "非公式の静的再コンパイルで、クローズドソースの PS2 ゲーム『ウルトラマンネクサス』を PC と Android でネイティブに動くようにしたポート。自分のゲームファイルが必要です。",
+    "ko": "비공식 정적 재컴파일로 클로즈드 소스 PS2 게임 《울트라맨 넥서스》를 PC와 안드로이드에서 네이티브로 실행되게 한 포트. 본인 게임 파일이 필요합니다."
+  },
+  "PotatoRecomp/MotoGP08-PS2Recomp": {
+    "en": "Unofficial native Android and PC port of the closed-source PS2 game MotoGP 08, rebuilt via static recompilation. Bring your own game files.",
+    "zh-CN": "用静态重编译把闭源的 PS2 游戏《MotoGP 08》做成能在安卓和电脑上原生运行的版本。需要自己提供游戏文件。",
+    "zh-TW": "用靜態重編譯把閉源的 PS2 遊戲《MotoGP 08》做成能在安卓和電腦上原生執行的版本。需要自己提供遊戲檔案。",
+    "ja": "非公式の静的再コンパイルで、クローズドソースの PS2 ゲーム『MotoGP 08』を Android と PC でネイティブに動くようにしたポート。自分のゲームファイルが必要です。",
+    "ko": "비공식 정적 재컴파일로 클로즈드 소스 PS2 게임 《MotoGP 08》를 안드로이드와 PC에서 네이티브로 실행되게 한 포트. 본인 게임 파일이 필요합니다."
+  },
+  "PotatoRecomp/Attack-on-Titan-Recomp": {
+    "en": "Unofficial native Android port of the closed-source PS Vita game Attack on Titan, rebuilt via static recompilation. Bring your own copy of the game.",
+    "zh-CN": "用静态重编译把闭源的 PS Vita 游戏《进击的巨人》做成能在安卓上原生运行的版本。需要自己提供游戏文件。",
+    "zh-TW": "用靜態重編譯把閉源的 PS Vita 遊戲《進擊的巨人》做成能在安卓上原生執行的版本。需要自己提供遊戲檔案。",
+    "ja": "非公式の静的再コンパイルで、クローズドソースの PS Vita ゲーム『進撃の巨人』を Android でネイティブに動くようにしたポート。自分のゲームファイルが必要です。",
+    "ko": "비공식 정적 재컴파일로 클로즈드 소스 PS Vita 게임 《진격의 거인》을 안드로이드에서 네이티브로 실행되게 한 포트. 본인 게임 파일이 필요합니다."
   }
 }

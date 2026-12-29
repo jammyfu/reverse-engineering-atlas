@@ -6,7 +6,7 @@
 
 依目標、平台與技術整理逆向專案、工具及 Agent 工作流程。開始實作前先查看既有成果：遊戲反編譯與重編譯、應用程式重新實作、Android 與 JavaScript 分析、協定、韌體及配套工具。
 
-**1009 筆目錄記錄 · 1003 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
+**1012 筆目錄記錄 · 1006 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
 
 Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內沿用累計 Star 快照排序，並非即時趨勢；原快照未記錄擷取時間，缺少數據者排在最後。所有項目皆保留。
 
@@ -854,6 +854,8 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td></td><td><a href="https://github.com/PotatoRecomp/HCTP-PS2Recomp"><b>HCTP-PS2Recomp</b></a><br><sub>PotatoRecomp</sub></td><td>把老 PS2 摔角遊戲《WWE SmackDown! Here Comes the Pain》變成能在現代電腦和安卓手機上原生執行的程式，自己提供遊戲光碟即可。</td></tr>
 <tr><td></td><td><a href="https://github.com/ChunMargin/ac5recomp-android"><b>ac5recomp-android</b></a><br><sub>ChunMargin</sub></td><td>《皇牌空戰5》靜態重編譯的非官方安卓移植版，用 JIT 和 Vulkan 在手機上原生執行這款 PS2 遊戲</td></tr>
 <tr><td></td><td><a href="https://github.com/gotolouco/ChronoVan"><b>ChronoVan (Sly Cooper: Thieves in Time)</b></a></td><td>把 PS Vita 版《神偷奶爸：時光之盜》靜態重編譯成原生 Windows 程式，不靠模擬器執行，需要自己提供遊戲檔案。</td></tr>
+<tr><td><a href="https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp"><img src="images/ultraman-nexus-ps2recomp.png" width="160" alt="PotatoRecomp/UltramanNexus-PS2Recomp"></a></td><td><a href="https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp"><b>UltramanNexus-PS2Recomp</b></a><br><sub>PotatoRecomp</sub></td><td>用靜態重編譯把閉源的 PS2 遊戲《超人力霸王 Nexus》做成能在電腦和安卓上原生執行的版本。需要自己提供遊戲檔案。</td></tr>
+<tr><td><a href="https://github.com/PotatoRecomp/MotoGP08-PS2Recomp"><img src="images/motogp08-ps2recomp.png" width="160" alt="PotatoRecomp/MotoGP08-PS2Recomp"></a></td><td><a href="https://github.com/PotatoRecomp/MotoGP08-PS2Recomp"><b>MotoGP08-PS2Recomp</b></a><br><sub>PotatoRecomp</sub></td><td>用靜態重編譯把閉源的 PS2 遊戲《MotoGP 08》做成能在安卓和電腦上原生執行的版本。需要自己提供遊戲檔案。</td></tr>
 <tr><td></td><td><a href="https://github.com/BigDaddyJRich/hctp-recomp"><b>hctp-recomp</b></a><br><sub>BigDaddyJRich</sub></td><td>另一個社群專案：把經典 PS2 摔角遊戲《WWE SmackDown! Here Comes the Pain》用靜態重編譯變成能在 Windows 上原生執行的程式，自己提供光碟。</td></tr>
 <tr><td></td><td><a href="https://github.com/kuzituri/kaido3-recomp"><b>kaido3-recomp</b></a><br><sub>kuzituri</sub></td><td>把街機賽車遊戲 KAIDO（東京極限賽：漂移2）從零重寫成原生 PC 程式，讀取你自己的光碟資料。</td></tr>
 </table>
@@ -872,6 +874,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
+<tr><td><a href="https://github.com/PotatoRecomp/Attack-on-Titan-Recomp"><img src="images/attack-on-titan-recomp.png" width="160" alt="PotatoRecomp/Attack-on-Titan-Recomp"></a></td><td><a href="https://github.com/PotatoRecomp/Attack-on-Titan-Recomp"><b>Attack-on-Titan-Recomp</b></a><br><sub>PotatoRecomp</sub></td><td>用靜態重編譯把閉源的 PS Vita 遊戲《進擊的巨人》做成能在安卓上原生執行的版本。需要自己提供遊戲檔案。</td></tr>
 <tr><td></td><td><a href="https://github.com/giogosgame8/AnyPSP"><b>AnyPSP</b></a><br><sub>giogosgame8</sub></td><td>把解密後的 PSP 遊戲可執行檔靜態重編譯成原生 Windows/Linux 程式，不用完整模擬器。</td></tr>
 </table>
 
