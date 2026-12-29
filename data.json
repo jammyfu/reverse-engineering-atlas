@@ -7878,5 +7878,101 @@
     "https://github.com/opensagadev/lij2",
     "No",
     "Matching decompilation of LEGO Indiana Jones 2: The Adventure Continues (PC)."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "CTR-tools/ctr-native",
+    "https://github.com/CTR-tools/ctr-native",
+    "No",
+    "Matching decompilation and native PC port of Crash Team Racing (PS1, 1999); builds byte-exact NTSC-U 926 PS1 binaries and Windows/Linux native builds from shared source. Bring your own disc."
+  ],
+  [
+    "tooling",
+    "tools",
+    "EynaExp/reva",
+    "https://github.com/EynaExp/reva",
+    "Yes",
+    "Self-hosted reverse engineering workbench with AI analyst, per-file Docker sandbox, and REA MCP toolchain for decompilation, disassembly, xrefs, crypto inspection and evidence-backed analysis of binaries and firmware."
+  ],
+  [
+    "app",
+    "tools",
+    "px86-dev/Encore-Lite",
+    "https://github.com/px86-dev/Encore-Lite",
+    "No",
+    "Binary rewriting and compatibility shim layer that lets App Store apps requiring newer iOS run on jailbroken iOS 16/17 by rewriting Mach-O imports and linking against shared compatibility libraries."
+  ],
+  [
+    "pc",
+    "decomp",
+    "N0zoM1z0/th128",
+    "https://github.com/N0zoM1z0/th128",
+    "No",
+    "Touhou 12.8 (Fairy Wars) 1.00a source reconstruction; matching against own copy with Ghidra."
+  ],
+  [
+    "app",
+    "",
+    "luohoa97/cordial",
+    "https://github.com/luohoa97/cordial",
+    "No",
+    "Open-source Roblox launcher and runtime for Linux; runs official Android client natively."
+  ],
+  [
+    "psp",
+    "recomp",
+    "giogosgame8/AnyPSP",
+    "https://github.com/giogosgame8/AnyPSP",
+    "No",
+    "Static recompiler turning decrypted PSP ELF/PRX into native Windows/Linux executables."
+  ],
+  [
+    "ps2",
+    "recomp",
+    "kuzituri/kaido3-recomp",
+    "https://github.com/kuzituri/kaido3-recomp",
+    "No",
+    "Native PC reimplementation of KAIDO / Tokyo Xtreme Racer: Drift 2; checked against PS2Recomp oracle."
+  ],
+  [
+    "xbox",
+    "decomp",
+    "2Jet2Set/Jet2Decomp",
+    "https://github.com/2Jet2Set/Jet2Decomp",
+    "No",
+    "Full matching decompilation of Jet Set Radio Future (Xbox); rebuilds the original XBE byte-for-byte."
+  ],
+  [
+    "pc",
+    "remake",
+    "RedMadKnight/sablewood",
+    "https://github.com/RedMadKnight/sablewood",
+    "No",
+    "Unofficial offline single-player Diablo IV engine in Godot 4; reads your own installed copy."
+  ],
+  [
+    "firmware",
+    "",
+    "yuyoi/Sp-808-rosetta-looper-OS-",
+    "https://github.com/yuyoi/Sp-808-rosetta-looper-OS-",
+    "No",
+    "Custom firmware for Roland SP-808; reverse-engineered H8S OS turning it into a guitar looper/MPC sampler."
+  ],
+  [
+    "protocol",
+    "",
+    "zhendongjia/feishu-open-client",
+    "https://github.com/zhendongjia/feishu-open-client",
+    "No",
+    "Independent open client and protocol engine for Feishu (Lark) desktop 8.12."
+  ],
+  [
+    "snes",
+    "tools",
+    "ViewtifulSlayer/rs1-baserom",
+    "https://github.com/ViewtifulSlayer/rs1-baserom",
+    "No",
+    "Baserom toolchain for Romancing SaGa (SFC): extraction, rebuild verification, and restoration planning."
   ]
 ]

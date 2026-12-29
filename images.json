@@ -3379,5 +3379,20 @@
     "readme",
     "https://opengraph.githubassets.com/1/BenGlut/Wipeout3Recomp",
     "GitHub opengraph image for the project"
+  ],
+  "CTR-tools/ctr-native": [
+    "og",
+    "images/ctr-native-og.png",
+    "GitHub opengraph image for the CTR Native Crash Team Racing decompilation and native port"
+  ],
+  "EynaExp/reva": [
+    "og",
+    "images/reva-og.png",
+    "GitHub opengraph image for the REVA self-hosted reverse engineering workbench"
+  ],
+  "px86-dev/Encore-Lite": [
+    "og",
+    "images/encore-lite-og.png",
+    "GitHub opengraph image for the Encore-Lite iOS binary compatibility layer"
   ]
 }

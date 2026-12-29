@@ -6893,5 +6893,89 @@
     "zh-TW": "把 PC 版《樂高印第安納瓊斯2：冒險繼續》反編譯成和原版匹配的程式碼。",
     "ja": "PC版『LEGO インディ・ジョーンズ2』のマッチング逆コンパイル。",
     "ko": "PC 버전 레고 인디아나 존스 2의 매칭 디컴파일."
+  },
+  "CTR-tools/ctr-native": {
+    "en": "Matching decompilation and native PC port of the 1999 PlayStation game Crash Team Racing; shared source builds byte-exact original PS1 binaries and Windows/Linux native builds.",
+    "zh-CN": "1999 年 PlayStation 游戏《古惑狼赛车》的逐字节匹配反编译与原生 PC 移植；同一套源码既能生成与原版完全一致的 PS1 二进制，也能构建 Windows/Linux 原生可执行文件。",
+    "zh-TW": "1999 年 PlayStation 遊戲《古惑狼賽車》的逐位元組匹配反編譯與原生 PC 移植；同一套原始碼既能生成與原版完全一致的 PS1 二進位，也能建置 Windows/Linux 原生執行檔。",
+    "ja": "1999年のPlayStationゲーム『クラッシュ・バンディクー レーシング』のバイト一致デコンパイルとネイティブPCポート。同じソースからオリジナルのPS1バイナリとWindows/Linuxネイティブビルドの両方を生成。",
+    "ko": "1999년 PlayStation 게임 《크래시 밴디쿠트 레이싱》의 바이트 단위 일치 디컴파일과 네이티브 PC 포트. 동일한 소스에서 원본 PS1 바이너리와 Windows/Linux 네이티브 빌드를 모두 생성."
+  },
+  "EynaExp/reva": {
+    "en": "Self-hosted reverse engineering workbench that runs real tools (via REA MCP) inside a per-file Docker sandbox and lets an AI analyst decompile, disassemble, inspect crypto and keep evidence-backed findings.",
+    "zh-CN": "自托管的逆向工程工作台：每个文件在独立 Docker 沙箱中运行真实工具（通过 REA MCP），AI 分析师可进行反编译、反汇编、加密检查，并保留带证据的发现。",
+    "zh-TW": "自托管的逆向工程工作台：每個檔案在獨立 Docker 沙箱中執行真實工具（透過 REA MCP），AI 分析師可進行反編譯、反組譯、加密檢查，並保留帶證據的發現。",
+    "ja": "自己ホスト型のリバースエンジニアリング作業台。ファイルごとのDockerサンドボックス内でREA MCP経由の実ツールを動かし、AIアナリストがデコンパイル・逆アセンブル・暗号検査を行い、証拠付きの発見を保持。",
+    "ko": "자체 호스팅 리버스 엔지니어링 작업대. 파일별 Docker 샌드박스에서 REA MCP를 통해 실제 도구를 실행하고, AI 분석가가 디컴파일·디스어셈블·암호화 검사를 수행하며 증거 기반 발견을 유지."
+  },
+  "px86-dev/Encore-Lite": {
+    "en": "Patches App Store apps on the fly so programs that need newer iOS can still run on older jailbroken iPhones and iPads.",
+    "zh-CN": "在越狱设备上改写 App Store 应用，让需要更高 iOS 版本的程序也能在旧系统上跑起来。",
+    "zh-TW": "在越獄裝置上改寫 App Store 應用，讓需要更高 iOS 版本的程式也能在舊系統上跑起來。",
+    "ja": "ジェイルブレイクした古い iPhone/iPad 上で、より新しい iOS が必要な App Store アプリを動かできるようにバイナリを書き換える。",
+    "ko": "탈옥된 구형 iPhone/iPad에서 더 높은 iOS가 필요한 App Store 앱을 실행할 수 있도록 바이너리를 수정함."
+  },
+  "N0zoM1z0/th128": {
+    "en": "Reconstructs the source code of Touhou 12.8 Fairy Wars so it can be rebuilt and studied from your own copy.",
+    "zh-CN": "把东方三月精（妖精大战争）的源码从零还原出来，让你可以用自己的游戏文件重新编译和研究。",
+    "zh-TW": "把東方三月精（妖精大戰爭）的原始碼從零還原出來，讓你可以用自己的遊戲檔案重新編譯和研究。",
+    "ja": "東方三月精（妖精大戦争）のソースコードをゼロから復元し、自分のコピーから再ビルドして研究できるようにする。",
+    "ko": "동방 3월정（요정 대전쟁）의 소스 코드를 처음부터 복원해서 자신의 복사본으로 다시 빌드하고 연구할 수 있게 함."
+  },
+  "luohoa97/cordial": {
+    "en": "An open-source way to run the official Roblox client natively on Linux without Wine or emulators.",
+    "zh-CN": "不用 Wine 也不用模拟器，直接在 Linux 上原生运行官方 Roblox 客户端的开源方案。",
+    "zh-TW": "不用 Wine 也不用模擬器，直接在 Linux 上原生執行官方 Roblox 客戶端的開源方案。",
+    "ja": "Wine やエミュレータなしで、Linux 上で公式 Roblox クライアントをネイティブに動かすオープンソースの方法。",
+    "ko": "Wine이나 에뮬레이터 없이 Linux에서 공식 Roblox 클라이언트를 네이티브로 실행하는 오픈소스 방법."
+  },
+  "giogosgame8/AnyPSP": {
+    "en": "Turns decrypted PSP game executables into native Windows and Linux programs without running a full emulator.",
+    "zh-CN": "把解密后的 PSP 游戏可执行文件静态重编译成原生 Windows/Linux 程序，不用完整模拟器。",
+    "zh-TW": "把解密後的 PSP 遊戲可執行檔靜態重編譯成原生 Windows/Linux 程式，不用完整模擬器。",
+    "ja": "復号した PSP の実行ファイルを、完全なエミュレータを使わずにネイティブの Windows/Linux プログラムに静的再コンパイルする。",
+    "ko": "복호화된 PSP 실행 파일을 전체 에뮬레이터 없이 네이티브 Windows/Linux 프로그램으로 정적 재컴파일함."
+  },
+  "kuzituri/kaido3-recomp": {
+    "en": "Rebuilds the racing game KAIDO (Tokyo Xtreme Racer: Drift 2) as a native PC program that reads your own disc.",
+    "zh-CN": "把街机赛车游戏 KAIDO（东京极限赛：漂移2）从零重写成原生 PC 程序，读取你自己的光盘数据。",
+    "zh-TW": "把街機賽車遊戲 KAIDO（東京極限賽：漂移2）從零重寫成原生 PC 程式，讀取你自己的光碟資料。",
+    "ja": "レーシングゲーム KAIDO（東京エクストリームレーサー：ドリフト2）をネイティブ PC プログラムとしてゼロから再実装し、自分のディスクを読む。",
+    "ko": "레이싱 게임 KAIDO（도쿄 익스트림 레이서: 드리프트 2）를 네이티브 PC 프로그램으로 처음부터 다시 구현하여 자신의 디스크를 읽음."
+  },
+  "2Jet2Set/Jet2Decomp": {
+    "en": "Fully decompiles Jet Set Radio Future so the Xbox game can be rebuilt from source matching the original bytes.",
+    "zh-CN": "把《喷射组合未来》完整反编译回源码，可以重新编译出和原版 Xbox 完全一致的文件。",
+    "zh-TW": "把《噴射組合未來》完整反編譯回原始碼，可以重新編譯出和原版 Xbox 完全一致的檔案。",
+    "ja": "ジェットセットラジオフューチャーを完全にデコンパイルし、元の Xbox と同じバイト列に再ビルドできるようにする。",
+    "ko": "제트셋 라디오 퓨처를 완전히 디컴파일하여 원본 Xbox와 동일한 바이트로 다시 빌드할 수 있게 함."
+  },
+  "RedMadKnight/sablewood": {
+    "en": "An unofficial offline single-player engine for Diablo IV built in Godot, meant for modding your own copy.",
+    "zh-CN": "用 Godot 从零写的非官方离线单机暗黑破坏神4引擎，方便你改自己的游戏文件。",
+    "zh-TW": "用 Godot 從零寫的非官方離線單機暗黑破壞神4引擎，方便你改自己的遊戲檔案。",
+    "ja": "Godot でゼロから作った非公式のオフライン・シングルプレイヤー用 Diablo IV エンジン。自分のコピーを改造するためのもの。",
+    "ko": "Godot으로 처음부터 만든 비공식 오프라인 싱글플레이어 디아블로 IV 엔진. 자신의 복사본을 모드할 수 있게 함."
+  },
+  "yuyoi/Sp-808-rosetta-looper-OS-": {
+    "en": "Custom firmware that turns the Roland SP-808 sampler into a guitar looper and MPC-style beat machine after reverse-engineering its OS.",
+    "zh-CN": "逆向工程了罗兰 SP-808 采样器的系统后，做成可以当吉他循环器和 MPC 风格鼓机用的自定义固件。",
+    "zh-TW": "逆向工程了羅蘭 SP-808 採樣器的系統後，做成可以當吉他循環器和 MPC 風格鼓機用的自訂韌體。",
+    "ja": "Roland SP-808 の OS をリバースエンジニアリングして、ギタールーパーや MPC スタイルのサンプラーとして使えるカスタムファームウェアを作った。",
+    "ko": "Roland SP-808의 OS를 리버스 엔지니어링한 후, 기타 루퍼와 MPC 스타일 비트 머신으로 쓸 수 있는 커스텀 펌웨어."
+  },
+  "zhendongjia/feishu-open-client": {
+    "en": "An independent open-source client that reimplements the Feishu (Lark) desktop protocol so you can connect without the official app.",
+    "zh-CN": "独立重写了飞书桌面端协议的开源客户端，不用官方软件也能连接。",
+    "zh-TW": "獨立重寫了飛書桌面端協定的開源客戶端，不用官方軟體也能連線。",
+    "ja": "Feishu（Lark）のデスクトッププロトコルを独立に再実装したオープンソースクライアント。公式アプリなしで接続できる。",
+    "ko": "Feishu(Lark) 데스크톱 프로토콜을 독립적으로 재구현한 오픈소스 클라이언트. 공식 앱 없이 연결 가능."
+  },
+  "ViewtifulSlayer/rs1-baserom": {
+    "en": "Tools to extract, verify and plan the restoration of the Super Famicom game Romancing SaGa from your own ROM.",
+    "zh-CN": "用来从自己的 ROM 提取、校验并规划如何还原超级任天堂游戏《浪漫沙加》的工具链。",
+    "zh-TW": "用來從自己的 ROM 提取、校驗並規劃如何還原超級任天堂遊戲《浪漫沙加》的工具鏈。",
+    "ja": "自分の ROM からスーパーファミコンの『ロマンシング サ・ガ』を抽出・検証し、復元を計画するためのツール。",
+    "ko": "자신의 ROM에서 슈퍼 패미컴 게임 로맨싱 사가를 추출·검증하고 복원을 계획하는 도구 모음."
   }
 }
