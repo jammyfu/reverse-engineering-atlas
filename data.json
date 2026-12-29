@@ -7974,5 +7974,101 @@
     "https://github.com/ViewtifulSlayer/rs1-baserom",
     "No",
     "Baserom toolchain for Romancing SaGa (SFC): extraction, rebuild verification, and restoration planning."
+  ],
+  [
+    "tooling",
+    "",
+    "nihilus/DecompilationCraft",
+    "https://github.com/nihilus/DecompilationCraft",
+    "No",
+    "Cross-platform Ghidra/IDA Pro-style disassembler and decompiler GUI written in Rust with egui."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Simon3Sarkis/resistance-fall-of-man-pc-recomp",
+    "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp",
+    "No",
+    "Native PC port of Resistance: Fall of Man (PS3) by static recompilation with Vulkan, upscalers, and Steam Deck support. Bring your own copy."
+  ],
+  [
+    "pc",
+    "recomp",
+    "MDashK/Daytona-USA-PC-Recomp",
+    "https://github.com/MDashK/Daytona-USA-PC-Recomp",
+    "No",
+    "Static recompilation of Daytona USA (Windows 95 PC port of the Saturn game) to modern Windows, Vita, and Xbox 360. Bring your own copy."
+  ],
+  [
+    "pc",
+    "recomp",
+    "tworth801/eviltwin-recomp",
+    "https://github.com/tworth801/eviltwin-recomp",
+    "No",
+    "Native Windows port of Evil Twin: Cyprien's Chronicles (2001) with modern features. Bring your own copy."
+  ],
+  [
+    "gc",
+    "decomp",
+    "fire-emblem-decomp/fepor",
+    "https://github.com/fire-emblem-decomp/fepor",
+    "No",
+    "Decompilation of Fire Emblem Path of Radiance (GameCube) with PC port using Aurora."
+  ],
+  [
+    "pc",
+    "remake",
+    "davetha/Open82",
+    "https://github.com/davetha/Open82",
+    "No",
+    "Clean-room Rust + WebAssembly engine reimplementation for Interstate '82 (1999) with modern multiplayer. Bring your own game files."
+  ],
+  [
+    "firmware",
+    "",
+    "dbalsom/uPD765",
+    "https://github.com/dbalsom/uPD765",
+    "No",
+    "Reverse-engineering of the NEC μPD765 floppy disk controller."
+  ],
+  [
+    "firmware",
+    "decomp",
+    "asprintf/EspressifDecomp",
+    "https://github.com/asprintf/EspressifDecomp",
+    "No",
+    "Byte-matching decompilation of the ESP32-H2 BootROM."
+  ],
+  [
+    "pc",
+    "decomp",
+    "d4n3436/as2-decomp",
+    "https://github.com/d4n3436/as2-decomp",
+    "No",
+    "Matching decompilation of Alien Shooter 2."
+  ],
+  [
+    "saturn",
+    "decomp",
+    "cnobis/rayman-saturn-decomp",
+    "https://github.com/cnobis/rayman-saturn-decomp",
+    "No",
+    "Decompilation of Rayman (1995) for Sega Saturn."
+  ],
+  [
+    "pc",
+    "decomp",
+    "pivasik-decomp/postal2-decomp",
+    "https://github.com/pivasik-decomp/postal2-decomp",
+    "No",
+    "Unofficial matching C/C++ decompilation of Postal 2."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Shank-Mods/Rock-Raiders-Decomp",
+    "https://github.com/Shank-Mods/Rock-Raiders-Decomp",
+    "No",
+    "Complete byte-matched decompilation of Lego Rock Raiders."
   ]
 ]

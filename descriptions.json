@@ -6977,5 +6977,89 @@
     "zh-TW": "用來從自己的 ROM 提取、校驗並規劃如何還原超級任天堂遊戲《浪漫沙加》的工具鏈。",
     "ja": "自分の ROM からスーパーファミコンの『ロマンシング サ・ガ』を抽出・検証し、復元を計画するためのツール。",
     "ko": "자신의 ROM에서 슈퍼 패미컴 게임 로맨싱 사가를 추출·검증하고 복원을 계획하는 도구 모음."
+  },
+  "nihilus/DecompilationCraft": {
+    "en": "A free open-source tool written from scratch in Rust that looks and works like Ghidra or IDA Pro for disassembling and decompiling programs.",
+    "zh-CN": "用 Rust 从零写了一个免费开源的反汇编和反编译工具，界面和功能类似 Ghidra 或 IDA Pro。",
+    "zh-TW": "用 Rust 從零寫了一個免費開源的反組譯和反編譯工具，介面和功能類似 Ghidra 或 IDA Pro。",
+    "ja": "Rust でゼロから作った、Ghidra や IDA Pro のような無料のオープンソース逆アセンブラ／デコンパイラ。",
+    "ko": "Rust로 처음부터 만든, Ghidra나 IDA Pro처럼 생긴 무료 오픈소스 디스어셈블러/디컴파일러."
+  },
+  "Simon3Sarkis/resistance-fall-of-man-pc-recomp": {
+    "en": "Turns the original PS3 game Resistance: Fall of Man into a native PC program that runs without an emulator, with modern features like high frame rates and upscaling. Bring your own copy.",
+    "zh-CN": "把原来的 PS3 游戏《Resistance: Fall of Man》用静态重编译做成了不用模拟器就能在电脑上原生运行的版本，还加了高帧率和超分辨率等现代功能。需要自备游戏文件。",
+    "zh-TW": "把原來的 PS3 遊戲《Resistance: Fall of Man》用靜態重編譯做成了不用模擬器就能在電腦上原生執行的版本，還加了高幀率和超解析度等現代功能。需要自備遊戲檔案。",
+    "ja": "PS3 の『Resistance: Fall of Man』を静的再コンパイルでエミュレータなしのネイティブ PC 版にし、高フレームレートやアップスケーリングなどの現代機能を追加。ゲームファイルは自分で用意。",
+    "ko": "PS3의 Resistance: Fall of Man을 정적 재컴파일로 에뮬레이터 없이 네이티브 PC에서 돌아가게 만들고, 고프레임과 업스케일링 같은 현대 기능을 추가. 게임 파일은 본인 것 필요."
+  },
+  "MDashK/Daytona-USA-PC-Recomp": {
+    "en": "Static recompilation of the old Windows 95 version of Daytona USA (the Saturn racing game port) so it runs natively on modern Windows, PS Vita, and Xbox 360. Bring your own copy.",
+    "zh-CN": "把老旧的 Windows 95 版《Daytona USA》（土星赛车游戏的 PC 移植版）用静态重编译做成能在现代电脑、PS Vita 和 Xbox 360 上原生运行的版本。需要自备游戏。",
+    "zh-TW": "把老舊的 Windows 95 版《Daytona USA》（土星賽車遊戲的 PC 移植版）用靜態重編譯做成能在現代電腦、PS Vita 和 Xbox 360 上原生執行的版本。需要自備遊戲。",
+    "ja": "Windows 95 版『Daytona USA』（サターンの移植版）を静的再コンパイルで現代の Windows、PS Vita、Xbox 360 でネイティブに動くようにした。ゲームは自分で用意。",
+    "ko": "Windows 95판 Daytona USA(세가 새턴 이식판)을 정적 재컴파일로 현대 Windows, PS Vita, Xbox 360에서 네이티브로 돌아가게 함. 게임 파일 본인 것 필요."
+  },
+  "tworth801/eviltwin-recomp": {
+    "en": "A modern native Windows port of the 2001 game Evil Twin: Cyprien's Chronicles, with better graphics options and controls. Bring your own copy of the original.",
+    "zh-CN": "把 2001 年的游戏《Evil Twin: Cyprien's Chronicles》做成了现代原生 Windows 版，支持更好的画质和操作。需要自备原版游戏。",
+    "zh-TW": "把 2001 年的遊戲《Evil Twin: Cyprien's Chronicles》做成了現代原生 Windows 版，支援更好的畫質和操作。需要自備原版遊戲。",
+    "ja": "2001 年のゲーム『Evil Twin: Cyprien's Chronicles』を現代的なネイティブ Windows 版に移植し、グラフィックと操作を改善。オリジナルは自分で用意。",
+    "ko": "2001년 게임 Evil Twin: Cyprien's Chronicles를 현대 네이티브 Windows 포트로 만들고 그래픽과 조작을 개선. 원본은 본인 것 필요."
+  },
+  "fire-emblem-decomp/fepor": {
+    "en": "Byte-matching decompilation of the GameCube strategy game Fire Emblem Path of Radiance, plus a PC port using the Aurora engine.",
+    "zh-CN": "对 GameCube 上的战略游戏《火焰纹章 苍炎之轨迹》进行字节匹配反编译，并提供用 Aurora 引擎做的 PC 移植版。",
+    "zh-TW": "對 GameCube 上的戰略遊戲《火焰紋章 蒼炎之軌跡》進行位元組匹配反編譯，並提供用 Aurora 引擎做的 PC 移植版。",
+    "ja": "ゲームキューブの戦略ゲーム『ファイアーエムブレム 蒼炎の軌跡』のバイト一致デコンパイルと、Aurora を使った PC 移植。",
+    "ko": "게임큐브 전략 게임 Fire Emblem Path of Radiance의 바이트 매칭 디컴파일과 Aurora 엔진을 사용한 PC 포트."
+  },
+  "davetha/Open82": {
+    "en": "A free open-source clean-room reimplementation of the engine for the 1999 vehicular combat game Interstate '82, written in Rust and runnable in the browser via WebAssembly. Bring your own game files.",
+    "zh-CN": "用 Rust 从零重写了一个类似 1999 年车辆对战游戏《Interstate '82》的免费开源引擎，还支持通过 WebAssembly 在浏览器里运行。需要自备游戏文件。",
+    "zh-TW": "用 Rust 從零重寫了一個類似 1999 年車輛對戰遊戲《Interstate '82》的免費開源引擎，還支援透過 WebAssembly 在瀏覽器裡執行。需要自備遊戲檔案。",
+    "ja": "1999 年の車輌戦闘ゲーム『Interstate '82』のエンジンを Rust でクリーンルーム再実装した無料オープンソース版。WebAssembly でブラウザでも動く。ゲームファイルは自分で用意。",
+    "ko": "1999년 차량 전투 게임 Interstate '82 엔진을 Rust로 클린룸 재구현한 무료 오픈소스. WebAssembly로 브라우저에서도 실행. 게임 파일은 본인 것 필요."
+  },
+  "dbalsom/uPD765": {
+    "en": "Reverse engineering of the classic NEC μPD765 floppy disk controller chip used in many old computers.",
+    "zh-CN": "对许多老电脑里用过的经典 NEC μPD765 软盘控制器芯片进行逆向工程。",
+    "zh-TW": "對許多老電腦裡用過的經典 NEC μPD765 軟碟控制器晶片進行逆向工程。",
+    "ja": "多くの古いパソコンで使われた古典的な NEC μPD765 フロッピーディスクコントローラのリバースエンジニアリング。",
+    "ko": "많은 오래된 컴퓨터에서 쓰인 고전적인 NEC μPD765 플로피 디스크 컨트롤러 칩의 리버스 엔지니어링."
+  },
+  "asprintf/EspressifDecomp": {
+    "en": "Byte-matching decompilation of the BootROM from the ESP32-H2 microcontroller.",
+    "zh-CN": "对 ESP32-H2 微控制器的 BootROM 进行字节匹配反编译。",
+    "zh-TW": "對 ESP32-H2 微控制器的 BootROM 進行位元組匹配反編譯。",
+    "ja": "ESP32-H2 マイクロコントローラの BootROM のバイト一致デコンパイル。",
+    "ko": "ESP32-H2 마이크로컨트롤러의 BootROM에 대한 바이트 매칭 디컴파일."
+  },
+  "d4n3436/as2-decomp": {
+    "en": "Matching decompilation of the PC game Alien Shooter 2.",
+    "zh-CN": "对电脑游戏《Alien Shooter 2》进行匹配反编译。",
+    "zh-TW": "對電腦遊戲《Alien Shooter 2》進行匹配反編譯。",
+    "ja": "PC ゲーム『Alien Shooter 2』のマッチングデコンパイル。",
+    "ko": "PC 게임 Alien Shooter 2의 매칭 디컴파일."
+  },
+  "cnobis/rayman-saturn-decomp": {
+    "en": "Decompilation of the 1995 platformer Rayman for the Sega Saturn.",
+    "zh-CN": "对 1995 年世嘉土星平台游戏《雷曼》进行反编译。",
+    "zh-TW": "對 1995 年世嘉土星平台遊戲《雷曼》進行反編譯。",
+    "ja": "1995 年のセガサターン用プラットフォームゲーム『レイマン』のデコンパイル。",
+    "ko": "1995년 세가 새턴 플랫포머 게임 Rayman의 디컴파일."
+  },
+  "pivasik-decomp/postal2-decomp": {
+    "en": "Unofficial matching decompilation of the PC game Postal 2.",
+    "zh-CN": "对电脑游戏《Postal 2》进行非官方的匹配反编译。",
+    "zh-TW": "對電腦遊戲《Postal 2》進行非官方的匹配反編譯。",
+    "ja": "PC ゲーム『Postal 2』の非公式マッチングデコンパイル。",
+    "ko": "PC 게임 Postal 2의 비공식 매칭 디컴파일."
+  },
+  "Shank-Mods/Rock-Raiders-Decomp": {
+    "en": "Complete byte-matched decompilation of the PC game Lego Rock Raiders.",
+    "zh-CN": "对电脑游戏《Lego Rock Raiders》进行完整的字节匹配反编译。",
+    "zh-TW": "對電腦遊戲《Lego Rock Raiders》進行完整的位元組匹配反編譯。",
+    "ja": "PC ゲーム『Lego Rock Raiders』の完全なバイト一致デコンパイル。",
+    "ko": "PC 게임 Lego Rock Raiders의 완전한 바이트 매칭 디컴파일."
   }
 }
