@@ -6775,6 +6775,335 @@
     "ja": "AI エージェントが PE/ELF/Mach-O バイナリを静的解析できるようにするオープンソース MCP サーバー＋CLI。文字列・インポート・エントロピー・IOC など",
     "ko": "AI 에이전트가 PE/ELF/Mach-O 바이너리를 정적 분석할 수 있게 하는 오픈소스 MCP 서버 + CLI. 문자열, 임포트, 엔트로피, IOC 등"
   },
+  "Dead Cells v35 decomp": {
+    "en": "Rebuilt the Haxe source of the action game Dead Cells (v35) so you can study how it works",
+    "zh-CN": "把动作游戏《死亡细胞》v35 的 Haxe 源码从零重写出来，方便研究它怎么运作",
+    "zh-TW": "把動作遊戲《死亡細胞》v35 的 Haxe 原始碼從零重寫出來，方便研究它怎麼運作",
+    "ja": "アクションゲーム Dead Cells v35 の Haxe ソースをゼロから再構築して、仕組みを調べられるようにした",
+    "ko": "액션 게임 데드 셀즈 v35의 Haxe 소스를 처음부터 다시 만들어 어떻게 동작하는지 연구할 수 있게 함"
+  },
+  "Illbleed (Dreamcast) recomp": {
+    "en": "Turned the Dreamcast horror game Illbleed into a native Windows program you can run from your own disc",
+    "zh-CN": "把 Dreamcast 恐怖游戏《Illbleed》静态重编译成能在 Windows 上原生运行的程序（用你自己的盘）",
+    "zh-TW": "把 Dreamcast 恐怖遊戲《Illbleed》靜態重編譯成能在 Windows 上原生執行的程式（用你自己的盤）",
+    "ja": "Dreamcast のホラーゲーム Illbleed を、自分のディスクから Windows でネイティブに動くプログラムに再コンパイルした",
+    "ko": "드림캐스트 호러 게임 Illbleed를 자신의 디스크로 Windows에서 네이티브로 실행되는 프로그램으로 재컴파일함"
+  },
+  "LEGO Star Wars II PC decomp": {
+    "en": "Matching decompilation of the PC version of LEGO Star Wars II so the source matches the original binary",
+    "zh-CN": "把 PC 版《乐高星球大战 II》做了逐字节匹配的反编译，源码能还原成原来的程序",
+    "zh-TW": "把 PC 版《樂高星際大戰 II》做了逐位元組匹配的反編譯，原始碼能還原成原來的程式",
+    "ja": "PC版 LEGO Star Wars II をバイト単位で一致する逆コンパイルにして、元のバイナリと一致するソースにした",
+    "ko": "PC판 레고 스타워즈 II를 바이트 단위로 일치하는 디컴파일로 만들어 원본 바이너리와 맞는 소스로 만듦"
+  },
+  "corehost": {
+    "en": "Open-source reimplementation of Windows conhost, the program that runs the classic console windows",
+    "zh-CN": "从零重写了 Windows 的 conhost（经典控制台窗口的宿主程序），开源替代品",
+    "zh-TW": "從零重寫了 Windows 的 conhost（經典主控台視窗的宿主程式），開源替代品",
+    "ja": "Windows の conhost（クラシックなコンソールウィンドウを動かすプログラム）をゼロから再実装したオープンソース版",
+    "ko": "Windows의 conhost(클래식 콘솔 창을 실행하는 프로그램)를 처음부터 다시 만든 오픈소스 버전"
+  },
+  "Full Auto Xbox 360 recomp": {
+    "en": "Native PC port of the Xbox 360 combat racing game Full Auto, built from your own disc",
+    "zh-CN": "把 Xbox 360 的战斗赛车游戏《Full Auto》做成能在 PC 上原生玩的版本（用你自己的盘）",
+    "zh-TW": "把 Xbox 360 的戰鬥賽車遊戲《Full Auto》做成能在 PC 上原生玩的版本（用你自己的盤）",
+    "ja": "Xbox 360 のコンバットレーシングゲーム Full Auto を、自分のディスクから PC でネイティブに遊べる版にした",
+    "ko": "Xbox 360 전투 레이싱 게임 Full Auto를 자신의 디스크로 PC에서 네이티브로 플레이할 수 있는 버전으로 만듦"
+  },
+  "Tales of Symphonia GC recomp": {
+    "en": "Recompiled Tales of Symphonia (GameCube) into a native program for Windows and Android from your own discs",
+    "zh-CN": "把 GameCube 版《传说的共生》静态重编译成 Windows 和 Android 上能原生运行的程序（用你自己的盘）",
+    "zh-TW": "把 GameCube 版《傳說的共生》靜態重編譯成 Windows 和 Android 上能原生執行的程式（用你自己的盤）",
+    "ja": "ゲームキューブ版 テイルズ オブ シンフォニア を、自分のディスクから Windows と Android でネイティブに動くプログラムに再コンパイルした",
+    "ko": "게임큐브판 테일즈 오브 심포니아를 자신의 디스크로 Windows와 Android에서 네이티브로 실행되는 프로그램으로 재컴파일함"
+  },
+  "Rule of Rose PS2 decomp": {
+    "en": "Almost complete matching decompilation of the PS2 horror game Rule of Rose into C++ for native ports",
+    "zh-CN": "把 PS2 恐怖游戏《Rule of Rose》几乎完整地逐字节反编译成 C++，用来做原生移植",
+    "zh-TW": "把 PS2 恐怖遊戲《Rule of Rose》幾乎完整地逐位元組反編譯成 C++，用來做原生移植",
+    "ja": "PS2 のホラーゲーム Rule of Rose をほぼ完全にバイト一致で C++ に逆コンパイルして、ネイティブ移植の基礎にした",
+    "ko": "PS2 호러 게임 Rule of Rose를 거의 완전한 바이트 일치 디컴파일로 C++로 만들어 네이티브 포트의 기초로 삼음"
+  },
+  "Maikiller/d3-decomp": {
+    "en": "Matching decompilation of the closed-source Diablo III 2.8.0 Windows client into readable C/C++ that compiles back to the original bytes.",
+    "zh-CN": "把闭源的《暗黑破坏神 III》2.8.0 Windows 客户端逐函数反编译成可读的 C/C++，编译后能和原版字节完全一致。",
+    "zh-TW": "把閉源的《暗黑破壞神 III》2.8.0 Windows 用戶端逐函數反編譯成可讀的 C/C++，編譯後能和原版位元組完全一致。",
+    "ja": "クローズドソースの Diablo III 2.8.0 Windows クライアントを関数ごとに可読な C/C++ に逆コンパイルし、元のバイトと一致するビルドを目指す。",
+    "ko": "클로즈드 소스인 디아블로 III 2.8.0 Windows 클라이언트를 함수 단위로 읽을 수 있는 C/C++로 디컴파일하여 원본과 바이트 단위로 일치하는 빌드를 목표로 한다."
+  },
+  "jnmartin84/waverace64-decomp": {
+    "en": "Complete matching decompilation of the closed-source Nintendo 64 game Wave Race 64 (USA Rev A) into C that rebuilds the original ROM byte for byte.",
+    "zh-CN": "把闭源的任天堂 64 游戏《水上摩托 64》（美国 Rev A）完整反编译成 C 代码，能逐字节重建原版 ROM。",
+    "zh-TW": "把閉源的任天堂 64 遊戲《水上摩托 64》（美國 Rev A）完整反編譯成 C 程式碼，能逐位元組重建原版 ROM。",
+    "ja": "クローズドソースの N64 ゲーム Wave Race 64（USA Rev A）を完全に C に逆コンパイルし、元の ROM をバイト単位で再構築する。",
+    "ko": "클로즈드 소스인 닌텐도 64 게임 웨이브 레이스 64(미국 Rev A)를 완전한 C 코드로 디컴파일하여 원본 ROM을 바이트 단위로 재구축한다."
+  },
+  "Megami-Decomps/p5r-decomp": {
+    "en": "Work-in-progress matching decompilation of the closed-source Nintendo Switch game Persona 5 Royal into C that rebuilds the main executable byte for byte.",
+    "zh-CN": "正在进行的《女神异闻录5 皇家版》任天堂 Switch 闭源主程序匹配反编译，目标是编译后和原版字节完全一致。",
+    "zh-TW": "正在進行的《女神異聞錄5 皇家版》任天堂 Switch 閉源主程式匹配反編譯，目標是編譯後和原版位元組完全一致。",
+    "ja": "クローズドソースの Switch 版 Persona 5 Royal のメイン実行ファイルを、バイト単位で一致する C に逆コンパイルする進行中のプロジェクト。",
+    "ko": "클로즈드 소스인 닌텐도 스위치 페르소나 5 로얄의 메인 실행 파일을 바이트 단위로 일치하는 C로 디컴파일하는 진행 중인 프로젝트."
+  },
+  "BenGlut/Wipeout3Recomp": {
+    "en": "Static recompilation of the closed-source PlayStation game Wipeout 3 Special Edition into a native program for Windows, macOS and Linux. Bring your own disc.",
+    "zh-CN": "把闭源的 PlayStation 游戏《Wipeout 3 Special Edition》静态重编译成可在 Windows、macOS 和 Linux 上原生运行的程序。需要自己的光盘。",
+    "zh-TW": "把閉源的 PlayStation 遊戲《Wipeout 3 Special Edition》靜態重編譯成可在 Windows、macOS 和 Linux 上原生運行的程式。需要自己的光碟。",
+    "ja": "クローズドソースの PlayStation ゲーム Wipeout 3 Special Edition を、Windows / macOS / Linux でネイティブに動くプログラムへ静的再コンパイル。ディスクは自分で用意。",
+    "ko": "클로즈드 소스인 PlayStation 게임 Wipeout 3 Special Edition을 Windows, macOS, Linux에서 네이티브로 실행되는 프로그램으로 정적 리컴파일. 자신의 디스크가 필요하다."
+  },
+  "HUNK2/silent-hill-3-decomp": {
+    "en": "Turned the PlayStation 2 horror game Silent Hill 3 into readable C code that compiles back to the exact original bytes.",
+    "zh-CN": "把 PlayStation 2 恐怖游戏《寂静岭3》反编译成可读的 C 代码，编译后和原版二进制完全一致。",
+    "zh-TW": "把 PlayStation 2 恐怖遊戲《寂靜嶺3》反編譯成可讀的 C 程式碼，編譯後和原版二進位完全一致。",
+    "ja": "PlayStation 2 のホラーゲーム『サイレントヒル3』を、元のバイナリと完全に一致する C コードに逆コンパイルしたプロジェクト。",
+    "ko": "PlayStation 2 공포 게임 사일런트 힐 3을 원본 바이너리와 완전히 같은 C 코드로 디컴파일한 프로젝트."
+  },
+  "summers-aaron/halo-3-xbox-360": {
+    "en": "Fully reverse-engineered Halo 3 on Xbox 360 into C that matches every original byte.",
+    "zh-CN": "把 Xbox 360 上的《光环3》完全反编译成和原版字节完全一致的 C 代码。",
+    "zh-TW": "把 Xbox 360 上的《最後一戰3》完全反編譯成和原版位元組完全一致的 C 程式碼。",
+    "ja": "Xbox 360 版『Halo 3』を、元のバイトと完全に一致する C に完全逆コンパイル。",
+    "ko": "Xbox 360의 헤일로 3을 원본 바이트와 완전히 일치하는 C로 완전 디컴파일."
+  },
+  "taumpp/moorhuhn-decomp": {
+    "en": "Decompiled the classic 1999 PC shooting game Moorhuhnjagd into C that rebuilds the original machine code.",
+    "zh-CN": "把 1999 年经典 PC 射击游戏《 Moorhuhnjagd》反编译成能编译回原版机器码的 C 代码。",
+    "zh-TW": "把 1999 年經典 PC 射擊遊戲《 Moorhuhnjagd》反編譯成能編譯回原版機器碼的 C 程式碼。",
+    "ja": "1999年のクラシックPCシューティング『Moorhuhnjagd』を、元のマシンコードに戻る C に逆コンパイル。",
+    "ko": "1999년 클래식 PC 슈팅 게임 Moorhuhnjagd를 원본 머신 코드로 돌아가는 C로 디컴파일."
+  },
+  "thatuniversaltv/chroisen2r": {
+    "en": "Turned the old Korean mobile RPG The Chronicles of Chroisen 2 into readable C that matches the original byte for byte, and made a Linux/Android port.",
+    "zh-CN": "把老韩国手机 RPG《The Chronicles of Chroisen 2》反编译成逐字节一致的可读 C，并做了 Linux/Android 移植。",
+    "zh-TW": "把老韓國手機 RPG《The Chronicles of Chroisen 2》反編譯成逐位元組一致的可讀 C，並做了 Linux/Android 移植。",
+    "ja": "古い韓国製モバイルRPG『The Chronicles of Chroisen 2』をバイト単位で一致する C に逆コンパイルし、Linux/Android ポートも作成。",
+    "ko": "오래된 한국 모바일 RPG The Chronicles of Chroisen 2를 바이트 단위로 일치하는 C로 디컴파일하고 Linux/Android 포트를 만듦."
+  },
+  "CBOC-Vita-Lab/mario-party-4-vita": {
+    "en": "Made Mario Party 4 run natively on PS Vita and PS TV with widescreen and multiplayer, no emulator needed. Bring your own disc.",
+    "zh-CN": "让《马里奥派对4》原生运行在 PS Vita 和 PS TV 上，支持宽屏和多人，不用模拟器。需要自备光盘。",
+    "zh-TW": "讓《瑪利歐派對4》原生運行在 PS Vita 和 PS TV 上，支援寬螢幕和多人，不用模擬器。需要自備光碟。",
+    "ja": "『マリオパーティ4』をエミュレーターなしで PS Vita / PS TV 上でネイティブ動作させ、ワイドスクリーンとマルチプレイ対応。ディスクは自分で用意。",
+    "ko": "에뮬레이터 없이 PS Vita와 PS TV에서 마리오 파티 4를 네이티브로 실행, 와이드스크린과 멀티플레이 지원. 디스크는 직접 준비."
+  },
+  "opensagadev/lij2": {
+    "en": "Matching decompilation of the PC version of LEGO Indiana Jones 2: The Adventure Continues.",
+    "zh-CN": "把 PC 版《乐高印第安纳琼斯2：冒险继续》反编译成和原版匹配的代码。",
+    "zh-TW": "把 PC 版《樂高印第安納瓊斯2：冒險繼續》反編譯成和原版匹配的程式碼。",
+    "ja": "PC版『LEGO インディ・ジョーンズ2』のマッチング逆コンパイル。",
+    "ko": "PC 버전 레고 인디아나 존스 2의 매칭 디컴파일."
+  },
+  "CTR-tools/ctr-native": {
+    "en": "Matching decompilation and native PC port of the 1999 PlayStation game Crash Team Racing; shared source builds byte-exact original PS1 binaries and Windows/Linux native builds.",
+    "zh-CN": "1999 年 PlayStation 游戏《古惑狼赛车》的逐字节匹配反编译与原生 PC 移植；同一套源码既能生成与原版完全一致的 PS1 二进制，也能构建 Windows/Linux 原生可执行文件。",
+    "zh-TW": "1999 年 PlayStation 遊戲《古惑狼賽車》的逐位元組匹配反編譯與原生 PC 移植；同一套原始碼既能生成與原版完全一致的 PS1 二進位，也能建置 Windows/Linux 原生執行檔。",
+    "ja": "1999年のPlayStationゲーム『クラッシュ・バンディクー レーシング』のバイト一致デコンパイルとネイティブPCポート。同じソースからオリジナルのPS1バイナリとWindows/Linuxネイティブビルドの両方を生成。",
+    "ko": "1999년 PlayStation 게임 《크래시 밴디쿠트 레이싱》의 바이트 단위 일치 디컴파일과 네이티브 PC 포트. 동일한 소스에서 원본 PS1 바이너리와 Windows/Linux 네이티브 빌드를 모두 생성."
+  },
+  "EynaExp/reva": {
+    "en": "Self-hosted reverse engineering workbench that runs real tools (via REA MCP) inside a per-file Docker sandbox and lets an AI analyst decompile, disassemble, inspect crypto and keep evidence-backed findings.",
+    "zh-CN": "自托管的逆向工程工作台：每个文件在独立 Docker 沙箱中运行真实工具（通过 REA MCP），AI 分析师可进行反编译、反汇编、加密检查，并保留带证据的发现。",
+    "zh-TW": "自托管的逆向工程工作台：每個檔案在獨立 Docker 沙箱中執行真實工具（透過 REA MCP），AI 分析師可進行反編譯、反組譯、加密檢查，並保留帶證據的發現。",
+    "ja": "自己ホスト型のリバースエンジニアリング作業台。ファイルごとのDockerサンドボックス内でREA MCP経由の実ツールを動かし、AIアナリストがデコンパイル・逆アセンブル・暗号検査を行い、証拠付きの発見を保持。",
+    "ko": "자체 호스팅 리버스 엔지니어링 작업대. 파일별 Docker 샌드박스에서 REA MCP를 통해 실제 도구를 실행하고, AI 분석가가 디컴파일·디스어셈블·암호화 검사를 수행하며 증거 기반 발견을 유지."
+  },
+  "px86-dev/Encore-Lite": {
+    "en": "Patches App Store apps on the fly so programs that need newer iOS can still run on older jailbroken iPhones and iPads.",
+    "zh-CN": "在越狱设备上改写 App Store 应用，让需要更高 iOS 版本的程序也能在旧系统上跑起来。",
+    "zh-TW": "在越獄裝置上改寫 App Store 應用，讓需要更高 iOS 版本的程式也能在舊系統上跑起來。",
+    "ja": "ジェイルブレイクした古い iPhone/iPad 上で、より新しい iOS が必要な App Store アプリを動かできるようにバイナリを書き換える。",
+    "ko": "탈옥된 구형 iPhone/iPad에서 더 높은 iOS가 필요한 App Store 앱을 실행할 수 있도록 바이너리를 수정함."
+  },
+  "N0zoM1z0/th128": {
+    "en": "Reconstructs the source code of Touhou 12.8 Fairy Wars so it can be rebuilt and studied from your own copy.",
+    "zh-CN": "把东方三月精（妖精大战争）的源码从零还原出来，让你可以用自己的游戏文件重新编译和研究。",
+    "zh-TW": "把東方三月精（妖精大戰爭）的原始碼從零還原出來，讓你可以用自己的遊戲檔案重新編譯和研究。",
+    "ja": "東方三月精（妖精大戦争）のソースコードをゼロから復元し、自分のコピーから再ビルドして研究できるようにする。",
+    "ko": "동방 3월정（요정 대전쟁）의 소스 코드를 처음부터 복원해서 자신의 복사본으로 다시 빌드하고 연구할 수 있게 함."
+  },
+  "luohoa97/cordial": {
+    "en": "An open-source way to run the official Roblox client natively on Linux without Wine or emulators.",
+    "zh-CN": "不用 Wine 也不用模拟器，直接在 Linux 上原生运行官方 Roblox 客户端的开源方案。",
+    "zh-TW": "不用 Wine 也不用模擬器，直接在 Linux 上原生執行官方 Roblox 客戶端的開源方案。",
+    "ja": "Wine やエミュレータなしで、Linux 上で公式 Roblox クライアントをネイティブに動かすオープンソースの方法。",
+    "ko": "Wine이나 에뮬레이터 없이 Linux에서 공식 Roblox 클라이언트를 네이티브로 실행하는 오픈소스 방법."
+  },
+  "giogosgame8/AnyPSP": {
+    "en": "Turns decrypted PSP game executables into native Windows and Linux programs without running a full emulator.",
+    "zh-CN": "把解密后的 PSP 游戏可执行文件静态重编译成原生 Windows/Linux 程序，不用完整模拟器。",
+    "zh-TW": "把解密後的 PSP 遊戲可執行檔靜態重編譯成原生 Windows/Linux 程式，不用完整模擬器。",
+    "ja": "復号した PSP の実行ファイルを、完全なエミュレータを使わずにネイティブの Windows/Linux プログラムに静的再コンパイルする。",
+    "ko": "복호화된 PSP 실행 파일을 전체 에뮬레이터 없이 네이티브 Windows/Linux 프로그램으로 정적 재컴파일함."
+  },
+  "kuzituri/kaido3-recomp": {
+    "en": "Rebuilds the racing game KAIDO (Tokyo Xtreme Racer: Drift 2) as a native PC program that reads your own disc.",
+    "zh-CN": "把街机赛车游戏 KAIDO（东京极限赛：漂移2）从零重写成原生 PC 程序，读取你自己的光盘数据。",
+    "zh-TW": "把街機賽車遊戲 KAIDO（東京極限賽：漂移2）從零重寫成原生 PC 程式，讀取你自己的光碟資料。",
+    "ja": "レーシングゲーム KAIDO（東京エクストリームレーサー：ドリフト2）をネイティブ PC プログラムとしてゼロから再実装し、自分のディスクを読む。",
+    "ko": "레이싱 게임 KAIDO（도쿄 익스트림 레이서: 드리프트 2）를 네이티브 PC 프로그램으로 처음부터 다시 구현하여 자신의 디스크를 읽음."
+  },
+  "2Jet2Set/Jet2Decomp": {
+    "en": "Fully decompiles Jet Set Radio Future so the Xbox game can be rebuilt from source matching the original bytes.",
+    "zh-CN": "把《喷射组合未来》完整反编译回源码，可以重新编译出和原版 Xbox 完全一致的文件。",
+    "zh-TW": "把《噴射組合未來》完整反編譯回原始碼，可以重新編譯出和原版 Xbox 完全一致的檔案。",
+    "ja": "ジェットセットラジオフューチャーを完全にデコンパイルし、元の Xbox と同じバイト列に再ビルドできるようにする。",
+    "ko": "제트셋 라디오 퓨처를 완전히 디컴파일하여 원본 Xbox와 동일한 바이트로 다시 빌드할 수 있게 함."
+  },
+  "RedMadKnight/sablewood": {
+    "en": "An unofficial offline single-player engine for Diablo IV built in Godot, meant for modding your own copy.",
+    "zh-CN": "用 Godot 从零写的非官方离线单机暗黑破坏神4引擎，方便你改自己的游戏文件。",
+    "zh-TW": "用 Godot 從零寫的非官方離線單機暗黑破壞神4引擎，方便你改自己的遊戲檔案。",
+    "ja": "Godot でゼロから作った非公式のオフライン・シングルプレイヤー用 Diablo IV エンジン。自分のコピーを改造するためのもの。",
+    "ko": "Godot으로 처음부터 만든 비공식 오프라인 싱글플레이어 디아블로 IV 엔진. 자신의 복사본을 모드할 수 있게 함."
+  },
+  "yuyoi/Sp-808-rosetta-looper-OS-": {
+    "en": "Custom firmware that turns the Roland SP-808 sampler into a guitar looper and MPC-style beat machine after reverse-engineering its OS.",
+    "zh-CN": "逆向工程了罗兰 SP-808 采样器的系统后，做成可以当吉他循环器和 MPC 风格鼓机用的自定义固件。",
+    "zh-TW": "逆向工程了羅蘭 SP-808 採樣器的系統後，做成可以當吉他循環器和 MPC 風格鼓機用的自訂韌體。",
+    "ja": "Roland SP-808 の OS をリバースエンジニアリングして、ギタールーパーや MPC スタイルのサンプラーとして使えるカスタムファームウェアを作った。",
+    "ko": "Roland SP-808의 OS를 리버스 엔지니어링한 후, 기타 루퍼와 MPC 스타일 비트 머신으로 쓸 수 있는 커스텀 펌웨어."
+  },
+  "zhendongjia/feishu-open-client": {
+    "en": "An independent open-source client that reimplements the Feishu (Lark) desktop protocol so you can connect without the official app.",
+    "zh-CN": "独立重写了飞书桌面端协议的开源客户端，不用官方软件也能连接。",
+    "zh-TW": "獨立重寫了飛書桌面端協定的開源客戶端，不用官方軟體也能連線。",
+    "ja": "Feishu（Lark）のデスクトッププロトコルを独立に再実装したオープンソースクライアント。公式アプリなしで接続できる。",
+    "ko": "Feishu(Lark) 데스크톱 프로토콜을 독립적으로 재구현한 오픈소스 클라이언트. 공식 앱 없이 연결 가능."
+  },
+  "ViewtifulSlayer/rs1-baserom": {
+    "en": "Tools to extract, verify and plan the restoration of the Super Famicom game Romancing SaGa from your own ROM.",
+    "zh-CN": "用来从自己的 ROM 提取、校验并规划如何还原超级任天堂游戏《浪漫沙加》的工具链。",
+    "zh-TW": "用來從自己的 ROM 提取、校驗並規劃如何還原超級任天堂遊戲《浪漫沙加》的工具鏈。",
+    "ja": "自分の ROM からスーパーファミコンの『ロマンシング サ・ガ』を抽出・検証し、復元を計画するためのツール。",
+    "ko": "자신의 ROM에서 슈퍼 패미컴 게임 로맨싱 사가를 추출·검증하고 복원을 계획하는 도구 모음."
+  },
+  "nihilus/DecompilationCraft": {
+    "en": "A free open-source tool written from scratch in Rust that looks and works like Ghidra or IDA Pro for disassembling and decompiling programs.",
+    "zh-CN": "用 Rust 从零写了一个免费开源的反汇编和反编译工具，界面和功能类似 Ghidra 或 IDA Pro。",
+    "zh-TW": "用 Rust 從零寫了一個免費開源的反組譯和反編譯工具，介面和功能類似 Ghidra 或 IDA Pro。",
+    "ja": "Rust でゼロから作った、Ghidra や IDA Pro のような無料のオープンソース逆アセンブラ／デコンパイラ。",
+    "ko": "Rust로 처음부터 만든, Ghidra나 IDA Pro처럼 생긴 무료 오픈소스 디스어셈블러/디컴파일러."
+  },
+  "Simon3Sarkis/resistance-fall-of-man-pc-recomp": {
+    "en": "Turns the original PS3 game Resistance: Fall of Man into a native PC program that runs without an emulator, with modern features like high frame rates and upscaling. Bring your own copy.",
+    "zh-CN": "把原来的 PS3 游戏《Resistance: Fall of Man》用静态重编译做成了不用模拟器就能在电脑上原生运行的版本，还加了高帧率和超分辨率等现代功能。需要自备游戏文件。",
+    "zh-TW": "把原來的 PS3 遊戲《Resistance: Fall of Man》用靜態重編譯做成了不用模擬器就能在電腦上原生執行的版本，還加了高幀率和超解析度等現代功能。需要自備遊戲檔案。",
+    "ja": "PS3 の『Resistance: Fall of Man』を静的再コンパイルでエミュレータなしのネイティブ PC 版にし、高フレームレートやアップスケーリングなどの現代機能を追加。ゲームファイルは自分で用意。",
+    "ko": "PS3의 Resistance: Fall of Man을 정적 재컴파일로 에뮬레이터 없이 네이티브 PC에서 돌아가게 만들고, 고프레임과 업스케일링 같은 현대 기능을 추가. 게임 파일은 본인 것 필요."
+  },
+  "MDashK/Daytona-USA-PC-Recomp": {
+    "en": "Static recompilation of the old Windows 95 version of Daytona USA (the Saturn racing game port) so it runs natively on modern Windows, PS Vita, and Xbox 360. Bring your own copy.",
+    "zh-CN": "把老旧的 Windows 95 版《Daytona USA》（土星赛车游戏的 PC 移植版）用静态重编译做成能在现代电脑、PS Vita 和 Xbox 360 上原生运行的版本。需要自备游戏。",
+    "zh-TW": "把老舊的 Windows 95 版《Daytona USA》（土星賽車遊戲的 PC 移植版）用靜態重編譯做成能在現代電腦、PS Vita 和 Xbox 360 上原生執行的版本。需要自備遊戲。",
+    "ja": "Windows 95 版『Daytona USA』（サターンの移植版）を静的再コンパイルで現代の Windows、PS Vita、Xbox 360 でネイティブに動くようにした。ゲームは自分で用意。",
+    "ko": "Windows 95판 Daytona USA(세가 새턴 이식판)을 정적 재컴파일로 현대 Windows, PS Vita, Xbox 360에서 네이티브로 돌아가게 함. 게임 파일 본인 것 필요."
+  },
+  "tworth801/eviltwin-recomp": {
+    "en": "A modern native Windows port of the 2001 game Evil Twin: Cyprien's Chronicles, with better graphics options and controls. Bring your own copy of the original.",
+    "zh-CN": "把 2001 年的游戏《Evil Twin: Cyprien's Chronicles》做成了现代原生 Windows 版，支持更好的画质和操作。需要自备原版游戏。",
+    "zh-TW": "把 2001 年的遊戲《Evil Twin: Cyprien's Chronicles》做成了現代原生 Windows 版，支援更好的畫質和操作。需要自備原版遊戲。",
+    "ja": "2001 年のゲーム『Evil Twin: Cyprien's Chronicles』を現代的なネイティブ Windows 版に移植し、グラフィックと操作を改善。オリジナルは自分で用意。",
+    "ko": "2001년 게임 Evil Twin: Cyprien's Chronicles를 현대 네이티브 Windows 포트로 만들고 그래픽과 조작을 개선. 원본은 본인 것 필요."
+  },
+  "fire-emblem-decomp/fepor": {
+    "en": "Byte-matching decompilation of the GameCube strategy game Fire Emblem Path of Radiance, plus a PC port using the Aurora engine.",
+    "zh-CN": "对 GameCube 上的战略游戏《火焰纹章 苍炎之轨迹》进行字节匹配反编译，并提供用 Aurora 引擎做的 PC 移植版。",
+    "zh-TW": "對 GameCube 上的戰略遊戲《火焰紋章 蒼炎之軌跡》進行位元組匹配反編譯，並提供用 Aurora 引擎做的 PC 移植版。",
+    "ja": "ゲームキューブの戦略ゲーム『ファイアーエムブレム 蒼炎の軌跡』のバイト一致デコンパイルと、Aurora を使った PC 移植。",
+    "ko": "게임큐브 전략 게임 Fire Emblem Path of Radiance의 바이트 매칭 디컴파일과 Aurora 엔진을 사용한 PC 포트."
+  },
+  "davetha/Open82": {
+    "en": "A free open-source clean-room reimplementation of the engine for the 1999 vehicular combat game Interstate '82, written in Rust and runnable in the browser via WebAssembly. Bring your own game files.",
+    "zh-CN": "用 Rust 从零重写了一个类似 1999 年车辆对战游戏《Interstate '82》的免费开源引擎，还支持通过 WebAssembly 在浏览器里运行。需要自备游戏文件。",
+    "zh-TW": "用 Rust 從零重寫了一個類似 1999 年車輛對戰遊戲《Interstate '82》的免費開源引擎，還支援透過 WebAssembly 在瀏覽器裡執行。需要自備遊戲檔案。",
+    "ja": "1999 年の車輌戦闘ゲーム『Interstate '82』のエンジンを Rust でクリーンルーム再実装した無料オープンソース版。WebAssembly でブラウザでも動く。ゲームファイルは自分で用意。",
+    "ko": "1999년 차량 전투 게임 Interstate '82 엔진을 Rust로 클린룸 재구현한 무료 오픈소스. WebAssembly로 브라우저에서도 실행. 게임 파일은 본인 것 필요."
+  },
+  "dbalsom/uPD765": {
+    "en": "Reverse engineering of the classic NEC μPD765 floppy disk controller chip used in many old computers.",
+    "zh-CN": "对许多老电脑里用过的经典 NEC μPD765 软盘控制器芯片进行逆向工程。",
+    "zh-TW": "對許多老電腦裡用過的經典 NEC μPD765 軟碟控制器晶片進行逆向工程。",
+    "ja": "多くの古いパソコンで使われた古典的な NEC μPD765 フロッピーディスクコントローラのリバースエンジニアリング。",
+    "ko": "많은 오래된 컴퓨터에서 쓰인 고전적인 NEC μPD765 플로피 디스크 컨트롤러 칩의 리버스 엔지니어링."
+  },
+  "asprintf/EspressifDecomp": {
+    "en": "Byte-matching decompilation of the BootROM from the ESP32-H2 microcontroller.",
+    "zh-CN": "对 ESP32-H2 微控制器的 BootROM 进行字节匹配反编译。",
+    "zh-TW": "對 ESP32-H2 微控制器的 BootROM 進行位元組匹配反編譯。",
+    "ja": "ESP32-H2 マイクロコントローラの BootROM のバイト一致デコンパイル。",
+    "ko": "ESP32-H2 마이크로컨트롤러의 BootROM에 대한 바이트 매칭 디컴파일."
+  },
+  "d4n3436/as2-decomp": {
+    "en": "Matching decompilation of the PC game Alien Shooter 2.",
+    "zh-CN": "对电脑游戏《Alien Shooter 2》进行匹配反编译。",
+    "zh-TW": "對電腦遊戲《Alien Shooter 2》進行匹配反編譯。",
+    "ja": "PC ゲーム『Alien Shooter 2』のマッチングデコンパイル。",
+    "ko": "PC 게임 Alien Shooter 2의 매칭 디컴파일."
+  },
+  "cnobis/rayman-saturn-decomp": {
+    "en": "Decompilation of the 1995 platformer Rayman for the Sega Saturn.",
+    "zh-CN": "对 1995 年世嘉土星平台游戏《雷曼》进行反编译。",
+    "zh-TW": "對 1995 年世嘉土星平台遊戲《雷曼》進行反編譯。",
+    "ja": "1995 年のセガサターン用プラットフォームゲーム『レイマン』のデコンパイル。",
+    "ko": "1995년 세가 새턴 플랫포머 게임 Rayman의 디컴파일."
+  },
+  "pivasik-decomp/postal2-decomp": {
+    "en": "Unofficial matching decompilation of the PC game Postal 2.",
+    "zh-CN": "对电脑游戏《Postal 2》进行非官方的匹配反编译。",
+    "zh-TW": "對電腦遊戲《Postal 2》進行非官方的匹配反編譯。",
+    "ja": "PC ゲーム『Postal 2』の非公式マッチングデコンパイル。",
+    "ko": "PC 게임 Postal 2의 비공식 매칭 디컴파일."
+  },
+  "Shank-Mods/Rock-Raiders-Decomp": {
+    "en": "Complete byte-matched decompilation of the PC game Lego Rock Raiders.",
+    "zh-CN": "对电脑游戏《Lego Rock Raiders》进行完整的字节匹配反编译。",
+    "zh-TW": "對電腦遊戲《Lego Rock Raiders》進行完整的位元組匹配反編譯。",
+    "ja": "PC ゲーム『Lego Rock Raiders』の完全なバイト一致デコンパイル。",
+    "ko": "PC 게임 Lego Rock Raiders의 완전한 바이트 매칭 디컴파일."
+  },
+  "PotatoRecomp/UltramanNexus-PS2Recomp": {
+    "en": "Unofficial native PC and Android port of the closed-source PS2 game Ultraman Nexus, rebuilt via static recompilation. Bring your own game files.",
+    "zh-CN": "用静态重编译把闭源的 PS2 游戏《奥特曼 Nexus》做成能在电脑和安卓上原生运行的版本。需要自己提供游戏文件。",
+    "zh-TW": "用靜態重編譯把閉源的 PS2 遊戲《超人力霸王 Nexus》做成能在電腦和安卓上原生執行的版本。需要自己提供遊戲檔案。",
+    "ja": "非公式の静的再コンパイルで、クローズドソースの PS2 ゲーム『ウルトラマンネクサス』を PC と Android でネイティブに動くようにしたポート。自分のゲームファイルが必要です。",
+    "ko": "비공식 정적 재컴파일로 클로즈드 소스 PS2 게임 《울트라맨 넥서스》를 PC와 안드로이드에서 네이티브로 실행되게 한 포트. 본인 게임 파일이 필요합니다."
+  },
+  "PotatoRecomp/MotoGP08-PS2Recomp": {
+    "en": "Unofficial native Android and PC port of the closed-source PS2 game MotoGP 08, rebuilt via static recompilation. Bring your own game files.",
+    "zh-CN": "用静态重编译把闭源的 PS2 游戏《MotoGP 08》做成能在安卓和电脑上原生运行的版本。需要自己提供游戏文件。",
+    "zh-TW": "用靜態重編譯把閉源的 PS2 遊戲《MotoGP 08》做成能在安卓和電腦上原生執行的版本。需要自己提供遊戲檔案。",
+    "ja": "非公式の静的再コンパイルで、クローズドソースの PS2 ゲーム『MotoGP 08』を Android と PC でネイティブに動くようにしたポート。自分のゲームファイルが必要です。",
+    "ko": "비공식 정적 재컴파일로 클로즈드 소스 PS2 게임 《MotoGP 08》를 안드로이드와 PC에서 네이티브로 실행되게 한 포트. 본인 게임 파일이 필요합니다."
+  },
+  "PotatoRecomp/Attack-on-Titan-Recomp": {
+    "en": "Unofficial native Android port of the closed-source PS Vita game Attack on Titan, rebuilt via static recompilation. Bring your own copy of the game.",
+    "zh-CN": "用静态重编译把闭源的 PS Vita 游戏《进击的巨人》做成能在安卓上原生运行的版本。需要自己提供游戏文件。",
+    "zh-TW": "用靜態重編譯把閉源的 PS Vita 遊戲《進擊的巨人》做成能在安卓上原生執行的版本。需要自己提供遊戲檔案。",
+    "ja": "非公式の静的再コンパイルで、クローズドソースの PS Vita ゲーム『進撃の巨人』を Android でネイティブに動くようにしたポート。自分のゲームファイルが必要です。",
+    "ko": "비공식 정적 재컴파일로 클로즈드 소스 PS Vita 게임 《진격의 거인》을 안드로이드에서 네이티브로 실행되게 한 포트. 본인 게임 파일이 필요합니다."
+  },
+  "BanhMi93P/watchdogs-nx": {
+    "en": "Play Watch Dogs from your Xbox 360 disc natively on Nintendo Switch",
+    "zh-CN": "用你自己的 Xbox 360 光盘，在任天堂 Switch 上原生运行看门狗",
+    "zh-TW": "用你自己的 Xbox 360 光碟，在任天堂 Switch 上原生運行看門狗",
+    "ja": "自分の Xbox 360 ディスクから、ニンテンドースイッチでウォッチドッグスをネイティブ実行",
+    "ko": "자신의 Xbox 360 디스크로 닌텐도 스위치에서 와치독스를 네이티브로 실행"
+  },
+  "nikolaygorb/WetRecomp": {
+    "en": "Play the 2009 Xbox 360 game WET natively on Windows or Linux from your own disc",
+    "zh-CN": "用你自己的光盘，在 Windows 或 Linux 上原生运行 2009 年 Xbox 360 游戏 WET",
+    "zh-TW": "用你自己的光碟，在 Windows 或 Linux 上原生運行 2009 年 Xbox 360 遊戲 WET",
+    "ja": "自分のディスクから、Windows や Linux で 2009 年の Xbox 360 ゲーム WET をネイティブ実行",
+    "ko": "자신의 디스크로 Windows 또는 Linux에서 2009년 Xbox 360 게임 WET를 네이티브로 실행"
+  },
+  "noprompt/rood-boi": {
+    "en": "Play Vagrant Story natively on PC with modern Vulkan graphics, from the byte-matching decompilation",
+    "zh-CN": "基于逐字节匹配的反编译，在 PC 上用现代 Vulkan 光追图形原生运行《放浪者》",
+    "zh-TW": "基於逐位元組匹配的反編譯，在 PC 上用現代 Vulkan 光追圖形原生運行《放浪者》",
+    "ja": "バイト単位で一致するデコンパイルを基に、モダンな Vulkan レイトレーシングで PC 上でヴァグラントストーリーをネイティブ実行",
+    "ko": "바이트 단위 일치 디컴파일을 기반으로 현대적인 Vulkan 레이 트레이싱으로 PC에서 배그런트 스토리를 네이티브로 실행"
+  },
   "PipeKnight/drig-race-driver": {
     "en": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
     "zh-CN": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",

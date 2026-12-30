@@ -7745,6 +7745,382 @@
   ],
   [
     "pc",
+    "decomp",
+    "Dead Cells v35 decomp",
+    "https://github.com/N3rdL0rd/DeadCellsDecomp",
+    "No",
+    "Matching Haxe decompilation of Dead Cells v35 for PC."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Illbleed (Dreamcast) recomp",
+    "https://github.com/DCRecomp/IllbleedRecomp",
+    "No",
+    "Illbleed (Dreamcast) recompiled to native C++ for Windows from your own disc."
+  ],
+  [
+    "pc",
+    "decomp",
+    "LEGO Star Wars II PC decomp",
+    "https://github.com/opensagadev/lsw2",
+    "No",
+    "Matching decompilation of LEGO Star Wars II: The Original Trilogy (PC version)."
+  ],
+  [
+    "app",
+    "",
+    "corehost",
+    "https://github.com/YexuanXiao/corehost",
+    "No",
+    "Reimplementation of Windows conhost (console host)."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "Full Auto Xbox 360 recomp",
+    "https://github.com/BlashtedPC/Full-Auto-Xbox-360-Recompilation",
+    "No",
+    "Native PC recompilation of Full Auto (Xbox 360, 2006) from your own disc."
+  ],
+  [
+    "gc",
+    "recomp",
+    "Tales of Symphonia GC recomp",
+    "https://github.com/MolotovMan1263/competingworlds-recomp",
+    "No",
+    "Unofficial recompilation of Tales of Symphonia (GameCube, USA) for Windows and Android. Bring your own discs."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "Rule of Rose PS2 decomp",
+    "https://github.com/notmanrivera/ruleofrose-decomp",
+    "No",
+    "Full matching decompilation of Rule of Rose (PS2) into C++ as basis for native ports."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Maikiller/d3-decomp",
+    "https://github.com/Maikiller/d3-decomp",
+    "No",
+    "Matching decompilation of Diablo III 2.8.0 (Windows x64) client. MIT."
+  ],
+  [
+    "n64",
+    "decomp",
+    "jnmartin84/waverace64-decomp",
+    "https://github.com/jnmartin84/waverace64-decomp",
+    "No",
+    "Complete matching decompilation of Wave Race 64 (USA Rev A)."
+  ],
+  [
+    "switch",
+    "decomp",
+    "Megami-Decomps/p5r-decomp",
+    "https://github.com/Megami-Decomps/p5r-decomp",
+    "No",
+    "Matching decompilation of Persona 5 Royal (Nintendo Switch)."
+  ],
+  [
+    "ps1",
+    "recomp",
+    "BenGlut/Wipeout3Recomp",
+    "https://github.com/BenGlut/Wipeout3Recomp",
+    "No",
+    "Static recompilation of Wipeout 3 Special Edition (PAL) to native PC. Bring your own disc."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "HUNK2/silent-hill-3-decomp",
+    "https://github.com/HUNK2/silent-hill-3-decomp",
+    "No",
+    "Matching decompilation of Silent Hill 3 (PS2 USA) that builds to the original bytes. Game not included."
+  ],
+  [
+    "xbox",
+    "decomp",
+    "summers-aaron/halo-3-xbox-360",
+    "https://github.com/summers-aaron/halo-3-xbox-360",
+    "No",
+    "100% byte-matching decompilation of Halo 3 for Xbox 360."
+  ],
+  [
+    "pc",
+    "decomp",
+    "taumpp/moorhuhn-decomp",
+    "https://github.com/taumpp/moorhuhn-decomp",
+    "No",
+    "Decompilation of the 1999 PC game Moorhuhnjagd; C that compiles to the original machine code."
+  ],
+  [
+    "app",
+    "decomp",
+    "thatuniversaltv/chroisen2r",
+    "https://github.com/thatuniversaltv/chroisen2r",
+    "No",
+    "Byte-for-byte decompilation of the Korean mobile RPG The Chronicles of Chroisen 2, plus Linux/Android port. Bring your own APK."
+  ],
+  [
+    "gc",
+    "recomp",
+    "CBOC-Vita-Lab/mario-party-4-vita",
+    "https://github.com/CBOC-Vita-Lab/mario-party-4-vita",
+    "No",
+    "Native port of Mario Party 4 to PS Vita/PS TV: widescreen, multiplayer, no emulator. Bring your own disc."
+  ],
+  [
+    "pc",
+    "decomp",
+    "opensagadev/lij2",
+    "https://github.com/opensagadev/lij2",
+    "No",
+    "Matching decompilation of LEGO Indiana Jones 2: The Adventure Continues (PC)."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "CTR-tools/ctr-native",
+    "https://github.com/CTR-tools/ctr-native",
+    "No",
+    "Matching decompilation and native PC port of Crash Team Racing (PS1, 1999); builds byte-exact NTSC-U 926 PS1 binaries and Windows/Linux native builds from shared source. Bring your own disc."
+  ],
+  [
+    "tooling",
+    "tools",
+    "EynaExp/reva",
+    "https://github.com/EynaExp/reva",
+    "Yes",
+    "Self-hosted reverse engineering workbench with AI analyst, per-file Docker sandbox, and REA MCP toolchain for decompilation, disassembly, xrefs, crypto inspection and evidence-backed analysis of binaries and firmware."
+  ],
+  [
+    "app",
+    "tools",
+    "px86-dev/Encore-Lite",
+    "https://github.com/px86-dev/Encore-Lite",
+    "No",
+    "Binary rewriting and compatibility shim layer that lets App Store apps requiring newer iOS run on jailbroken iOS 16/17 by rewriting Mach-O imports and linking against shared compatibility libraries."
+  ],
+  [
+    "pc",
+    "decomp",
+    "N0zoM1z0/th128",
+    "https://github.com/N0zoM1z0/th128",
+    "No",
+    "Touhou 12.8 (Fairy Wars) 1.00a source reconstruction; matching against own copy with Ghidra."
+  ],
+  [
+    "app",
+    "",
+    "luohoa97/cordial",
+    "https://github.com/luohoa97/cordial",
+    "No",
+    "Open-source Roblox launcher and runtime for Linux; runs official Android client natively."
+  ],
+  [
+    "psp",
+    "recomp",
+    "giogosgame8/AnyPSP",
+    "https://github.com/giogosgame8/AnyPSP",
+    "No",
+    "Static recompiler turning decrypted PSP ELF/PRX into native Windows/Linux executables."
+  ],
+  [
+    "ps2",
+    "recomp",
+    "kuzituri/kaido3-recomp",
+    "https://github.com/kuzituri/kaido3-recomp",
+    "No",
+    "Native PC reimplementation of KAIDO / Tokyo Xtreme Racer: Drift 2; checked against PS2Recomp oracle."
+  ],
+  [
+    "xbox",
+    "decomp",
+    "2Jet2Set/Jet2Decomp",
+    "https://github.com/2Jet2Set/Jet2Decomp",
+    "No",
+    "Full matching decompilation of Jet Set Radio Future (Xbox); rebuilds the original XBE byte-for-byte."
+  ],
+  [
+    "pc",
+    "remake",
+    "RedMadKnight/sablewood",
+    "https://github.com/RedMadKnight/sablewood",
+    "No",
+    "Unofficial offline single-player Diablo IV engine in Godot 4; reads your own installed copy."
+  ],
+  [
+    "firmware",
+    "",
+    "yuyoi/Sp-808-rosetta-looper-OS-",
+    "https://github.com/yuyoi/Sp-808-rosetta-looper-OS-",
+    "No",
+    "Custom firmware for Roland SP-808; reverse-engineered H8S OS turning it into a guitar looper/MPC sampler."
+  ],
+  [
+    "protocol",
+    "",
+    "zhendongjia/feishu-open-client",
+    "https://github.com/zhendongjia/feishu-open-client",
+    "No",
+    "Independent open client and protocol engine for Feishu (Lark) desktop 8.12."
+  ],
+  [
+    "snes",
+    "tools",
+    "ViewtifulSlayer/rs1-baserom",
+    "https://github.com/ViewtifulSlayer/rs1-baserom",
+    "No",
+    "Baserom toolchain for Romancing SaGa (SFC): extraction, rebuild verification, and restoration planning."
+  ],
+  [
+    "tooling",
+    "",
+    "nihilus/DecompilationCraft",
+    "https://github.com/nihilus/DecompilationCraft",
+    "No",
+    "Cross-platform Ghidra/IDA Pro-style disassembler and decompiler GUI written in Rust with egui."
+  ],
+  [
+    "pc",
+    "recomp",
+    "Simon3Sarkis/resistance-fall-of-man-pc-recomp",
+    "https://github.com/Simon3Sarkis/resistance-fall-of-man-pc-recomp",
+    "No",
+    "Native PC port of Resistance: Fall of Man (PS3) by static recompilation with Vulkan, upscalers, and Steam Deck support. Bring your own copy."
+  ],
+  [
+    "pc",
+    "recomp",
+    "MDashK/Daytona-USA-PC-Recomp",
+    "https://github.com/MDashK/Daytona-USA-PC-Recomp",
+    "No",
+    "Static recompilation of Daytona USA (Windows 95 PC port of the Saturn game) to modern Windows, Vita, and Xbox 360. Bring your own copy."
+  ],
+  [
+    "pc",
+    "recomp",
+    "tworth801/eviltwin-recomp",
+    "https://github.com/tworth801/eviltwin-recomp",
+    "No",
+    "Native Windows port of Evil Twin: Cyprien's Chronicles (2001) with modern features. Bring your own copy."
+  ],
+  [
+    "gc",
+    "decomp",
+    "fire-emblem-decomp/fepor",
+    "https://github.com/fire-emblem-decomp/fepor",
+    "No",
+    "Decompilation of Fire Emblem Path of Radiance (GameCube) with PC port using Aurora."
+  ],
+  [
+    "pc",
+    "remake",
+    "davetha/Open82",
+    "https://github.com/davetha/Open82",
+    "No",
+    "Clean-room Rust + WebAssembly engine reimplementation for Interstate '82 (1999) with modern multiplayer. Bring your own game files."
+  ],
+  [
+    "firmware",
+    "",
+    "dbalsom/uPD765",
+    "https://github.com/dbalsom/uPD765",
+    "No",
+    "Reverse-engineering of the NEC μPD765 floppy disk controller."
+  ],
+  [
+    "firmware",
+    "decomp",
+    "asprintf/EspressifDecomp",
+    "https://github.com/asprintf/EspressifDecomp",
+    "No",
+    "Byte-matching decompilation of the ESP32-H2 BootROM."
+  ],
+  [
+    "pc",
+    "decomp",
+    "d4n3436/as2-decomp",
+    "https://github.com/d4n3436/as2-decomp",
+    "No",
+    "Matching decompilation of Alien Shooter 2."
+  ],
+  [
+    "saturn",
+    "decomp",
+    "cnobis/rayman-saturn-decomp",
+    "https://github.com/cnobis/rayman-saturn-decomp",
+    "No",
+    "Decompilation of Rayman (1995) for Sega Saturn."
+  ],
+  [
+    "pc",
+    "decomp",
+    "pivasik-decomp/postal2-decomp",
+    "https://github.com/pivasik-decomp/postal2-decomp",
+    "No",
+    "Unofficial matching C/C++ decompilation of Postal 2."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Shank-Mods/Rock-Raiders-Decomp",
+    "https://github.com/Shank-Mods/Rock-Raiders-Decomp",
+    "No",
+    "Complete byte-matched decompilation of Lego Rock Raiders."
+  ],
+  [
+    "ps2",
+    "recomp",
+    "PotatoRecomp/UltramanNexus-PS2Recomp",
+    "https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp",
+    "No",
+    "Unofficial native PC (Windows x64) and Android (ARM64) port of Ultraman Nexus (PS2) via static recompilation. Bring your own game files."
+  ],
+  [
+    "ps2",
+    "recomp",
+    "PotatoRecomp/MotoGP08-PS2Recomp",
+    "https://github.com/PotatoRecomp/MotoGP08-PS2Recomp",
+    "No",
+    "Unofficial native Android (ARM64) and PC (Windows x64) port of MotoGP 08 (PS2) via static recompilation. Bring your own game files."
+  ],
+  [
+    "psp",
+    "recomp",
+    "PotatoRecomp/Attack-on-Titan-Recomp",
+    "https://github.com/PotatoRecomp/Attack-on-Titan-Recomp",
+    "No",
+    "Unofficial native Android port of Attack on Titan (PS Vita) via static recompilation. Bring your own copy of the game."
+  ],
+  [
+    "switch",
+    "recomp",
+    "BanhMi93P/watchdogs-nx",
+    "https://github.com/BanhMi93P/watchdogs-nx",
+    "No",
+    "Static recompilation of Watch Dogs (Xbox 360) to native Nintendo Switch using ReXGlue and deko3d."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "nikolaygorb/WetRecomp",
+    "https://github.com/nikolaygorb/WetRecomp",
+    "No",
+    "Static recompilation of WET (2009, Xbox 360) to native Windows/Linux with Vulkan renderer via ReXGlue."
+  ],
+  [
+    "ps1",
+    "remake",
+    "noprompt/rood-boi",
+    "https://github.com/noprompt/rood-boi",
+    "No",
+    "Native PC port of Vagrant Story built on the rood-reverse decompilation, with Vulkan ray tracing."
+  ],
+  [
+    "pc",
     "remake",
     "PipeKnight/drig-race-driver",
     "https://github.com/PipeKnight/drig-race-driver",
