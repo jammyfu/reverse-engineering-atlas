@@ -6,7 +6,7 @@
 
 逆解析プロジェクト、ツール、エージェントのワークフローを対象・プラットフォーム・技術別に整理したカタログです。ゲームの逆コンパイルと再コンパイル、アプリの再実装、Android・JavaScript 解析、プロトコル、ファームウェアの既存成果を探せます。
 
-**1012 件の項目 · 1006 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
+**1015 件の項目 · 1009 個の GitHub リポジトリ · 10 種類の skill ワークフロー · 5 言語の README**
 
 Switch 2 は編集上の優先項目であり、人気の実測順位ではありません。各分類は既存の累計 Star スナップショット順で、リアルタイムのトレンドではありません。取得日時は未記録、件数不明の項目は末尾です。全項目を保持しています。
 
@@ -234,6 +234,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
 <tr><td><a href="https://github.com/zWalt01/Country-Box"><img src="images/country-box-og.png" width="160" alt="zWalt01/Country-Box"></a></td><td><a href="https://github.com/zWalt01/Country-Box"><b>Country-Box</b></a><br><sub>zWalt01</sub></td><td>Switch版『ドンキーコング リターンズ HD』と『トロピカルフリーズ』を、自分のダンプからネイティブなLinux/Steam Deck用ゲームに変換する。</td></tr>
 <tr><td><a href="https://github.com/LoLrD/tlou-nx"><img src="https://opengraph.githubassets.com/1/LoLrD/tlou-nx" width="160" alt="LoLrD/tlou-nx"></a></td><td><a href="https://github.com/LoLrD/tlou-nx"><b>tlou-nx</b></a><br><sub>LoLrD</sub></td><td>PS4 版『The Last of Us Remastered』を静的再コンパイルで Nintendo Switch 向けネイティブ移植した非公式プロジェクト（ゲームは各自用意）</td></tr>
+<tr><td><a href="https://github.com/BanhMi93P/watchdogs-nx"><img src="https://opengraph.githubassets.com/1/BanhMi93P/watchdogs-nx" width="160" alt="BanhMi93P/watchdogs-nx"></a></td><td><a href="https://github.com/BanhMi93P/watchdogs-nx"><b>watchdogs-nx</b></a><br><sub>BanhMi93P</sub></td><td>自分の Xbox 360 ディスクから、ニンテンドースイッチでウォッチドッグスをネイティブ実行</td></tr>
 <tr><td><a href="https://github.com/ProjectHorizons/Horizons"><img src="images/horizons-og.png" width="160" alt="ProjectHorizons/Horizons"></a></td><td><a href="https://github.com/ProjectHorizons/Horizons"><b>Horizons</b></a><br><sub>ProjectHorizons</sub></td><td>ニンテンドースイッチの『あつまれ どうぶつの森』を静的再コンパイルで Windows、Linux、macOS、Android 向けネイティブポートにしたファンプロジェクト。</td></tr>
 </table>
 
@@ -723,6 +724,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <table>
 <tr><th width="170">画像</th><th>プロジェクト</th><th>概要</th></tr>
 <tr><td><a href="https://github.com/AndrewAltimit/legend-of-legaia-re"><img src="images/badged/AndrewAltimit-legend-of-legaia-re.webp" alt="AndrewAltimit/legend-of-legaia-re (Windows, Linux, macOS, Web / HTML5)" width="160"></a></td><td><a href="https://github.com/AndrewAltimit/legend-of-legaia-re"><b>legend-of-legaia-re</b></a><br><sub>AndrewAltimit</sub></td><td>Ghidra で逆解析したフォーマットとロジックに基づき、1999年のクローズドソース PS1 ゲーム『レジェンド・オブ・レガイア』を Rust でゼロから再実装したプロジェクト。自分のディスクイメージが必要。</td></tr>
+<tr><td><a href="https://github.com/noprompt/rood-boi"><img src="https://opengraph.githubassets.com/1/noprompt/rood-boi" width="160" alt="noprompt/rood-boi"></a></td><td><a href="https://github.com/noprompt/rood-boi"><b>rood-boi</b></a><br><sub>noprompt</sub></td><td>バイト単位で一致するデコンパイルを基に、モダンな Vulkan レイトレーシングで PC 上でヴァグラントストーリーをネイティブ実行</td></tr>
 <tr><td><a href="https://github.com/leoncon99/Spyro-Recomp-Trilogy"><img src="images/badged/icons/windows.webp" alt="leoncon99/Spyro-Recomp-Trilogy (Windows)"></a></td><td><a href="https://github.com/leoncon99/Spyro-Recomp-Trilogy"><b>Spyro-Recomp-Trilogy</b></a><br><sub>leoncon99</sub></td><td>初代 PlayStation『スパイロ・ザ・ドラゴン』三部作を現代の PC に静的再コンパイル</td></tr>
 <tr><td><a href="https://github.com/Cloudiny/orb-ps5-recomp"><img src="images/badged/Cloudiny-orb-ps5-recomp.webp" alt="Cloudiny/orb-ps5-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/Cloudiny/orb-ps5-recomp"><b>orb-ps5-recomp</b></a><br><sub>Cloudiny</sub></td><td>クローズドソースの PS5 ゲームをネイティブ PC ポートに変換する静的リコンパイルプロジェクト。ゲームファイル、キー、ファームウェアは含まれないため、自分でダンプを用意する必要がある。</td></tr>
 <tr><td></td><td><a href="https://github.com/Feerdus95/dw3-native-port"><b>dw3-native-port</b></a><br><sub>Feerdus95</sub></td><td>逆コンパイルからPS1のデジモンワールド3をネイティブWindows移植にし、ゲームが本物のPCコードとして動く。自分のディスクが必要</td></tr>
@@ -999,6 +1001,7 @@ Ctrl+F / Cmd+F で対象名、所有者/リポジトリ、プラットフォー�
 <tr><td></td><td><a href="https://github.com/mchughalex/skate3recomp"><b>skate3recomp</b></a><br><sub>mchughalex</sub></td><td>Xbox 360のSkate 3をネイティブPC再コンパイルにし、現代のD3D12/Vulkanレンダラー付き。自分のダンプが必要</td></tr>
 <tr><td></td><td><a href="https://github.com/TGP482/BLACK-XBERecomp"><b>BLACK-XBERecomp</b></a><br><sub>TGP482</sub></td><td>オリジナル Xbox ゲーム BLACK（2006）をネイティブ Windows プログラムに静的再コンパイル。自分のゲームファイルが必要です。</td></tr>
 <tr><td><a href="https://github.com/machinebreak/mk9-lauta"><img src="images/mk9-lauta-og.png" width="160" alt="machinebreak/mk9-lauta"></a></td><td><a href="https://github.com/machinebreak/mk9-lauta"><b>mk9-lauta</b></a><br><sub>machinebreak</sub></td><td>Xbox 360版『モータルコンバット9 コンプリートエディション』を、自分のディスクイメージからロールバックネットコード付きのネイティブWindows/Linuxゲームにする。</td></tr>
+<tr><td><a href="https://github.com/nikolaygorb/WetRecomp"><img src="https://opengraph.githubassets.com/1/nikolaygorb/WetRecomp" width="160" alt="nikolaygorb/WetRecomp"></a></td><td><a href="https://github.com/nikolaygorb/WetRecomp"><b>WetRecomp</b></a><br><sub>nikolaygorb</sub></td><td>自分のディスクから、Windows や Linux で 2009 年の Xbox 360 ゲーム WET をネイティブ実行</td></tr>
 <tr><td><a href="https://github.com/TheRealAfsan/Path-of-Neo-Remastered-Recomp"><img src="https://opengraph.githubassets.com/1/TheRealAfsan/Path-of-Neo-Remastered-Recomp" width="160" alt="TheRealAfsan/Path-of-Neo-Remastered-Recomp"></a></td><td><a href="https://github.com/TheRealAfsan/Path-of-Neo-Remastered-Recomp"><b>Path-of-Neo-Remastered-Recomp</b></a><br><sub>TheRealAfsan</sub></td><td>Xbox 版『マトリックス：パス・オブ・ネオ』を静的再コンパイルして現代の PC で遊べるようにした（ディスクは各自用意）</td></tr>
 <tr><td></td><td><a href="https://github.com/Spooky098529/ITC-Recomp"><b>ITC-Recomp (Import Tuner Challenge)</b></a></td><td>クローズドソースの Xbox 360 レースゲーム『Import Tuner Challenge』を、自分のゲームデータを用意すれば Windows と Linux でネイティブに動く無料プログラムに。最初は ReXGlue による静的再コンパイルで始まり、今は独自の Vulkan / Direct3D レンダラーと実験的レイトレーシング付き。</td></tr>
 <tr><td></td><td><a href="https://github.com/fromsoftserve/ACFA-Recomp"><b>ACFA-Recomp (Armored Core: For Answer)</b></a></td><td>クローズドソースの Xbox 360 メカゲーム『アーマード・コア フォーアンサー』を、自分のコピーを用意すれば Windows でネイティブに動かせるように。ReXGlue による静的再コンパイル＋独自ランチャーとオプションの DirectX 12 グラフィック強化。</td></tr>

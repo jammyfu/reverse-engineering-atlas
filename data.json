@@ -8094,5 +8094,29 @@
     "https://github.com/PotatoRecomp/Attack-on-Titan-Recomp",
     "No",
     "Unofficial native Android port of Attack on Titan (PS Vita) via static recompilation. Bring your own copy of the game."
+  ],
+  [
+    "switch",
+    "recomp",
+    "BanhMi93P/watchdogs-nx",
+    "https://github.com/BanhMi93P/watchdogs-nx",
+    "No",
+    "Static recompilation of Watch Dogs (Xbox 360) to native Nintendo Switch using ReXGlue and deko3d."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "nikolaygorb/WetRecomp",
+    "https://github.com/nikolaygorb/WetRecomp",
+    "No",
+    "Static recompilation of WET (2009, Xbox 360) to native Windows/Linux with Vulkan renderer via ReXGlue."
+  ],
+  [
+    "ps1",
+    "remake",
+    "noprompt/rood-boi",
+    "https://github.com/noprompt/rood-boi",
+    "No",
+    "Native PC port of Vagrant Story built on the rood-reverse decompilation, with Vulkan ray tracing."
   ]
 ]

@@ -6,7 +6,7 @@
 
 역공학 프로젝트, 도구와 에이전트 작업 흐름을 대상·플랫폼·기술별로 모은 목록입니다. 게임 디컴파일과 리컴파일, 앱 재구현, Android·JavaScript 분석, 프로토콜과 펌웨어 분야에서 기존 작업을 먼저 찾아보세요.
 
-**목록 1012개 · GitHub 저장소 1006개 · skill 작업 흐름 10종 · README 5개 언어**
+**목록 1015개 · GitHub 저장소 1009개 · skill 작업 흐름 10종 · README 5개 언어**
 
 Switch 2는 편집상 우선순위이며 실측 인기 순위가 아닙니다. 분류 내에서는 기존 누적 Star 스냅샷을 사용하며 실시간 추세가 아닙니다. 수집 시각은 기록되지 않았으며 수치가 없는 항목은 마지막에 표시합니다. 모든 항목은 유지됩니다.
 
@@ -234,6 +234,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
 <tr><td><a href="https://github.com/zWalt01/Country-Box"><img src="images/country-box-og.png" width="160" alt="zWalt01/Country-Box"></a></td><td><a href="https://github.com/zWalt01/Country-Box"><b>Country-Box</b></a><br><sub>zWalt01</sub></td><td>스위치 버전의 동키콩 컨트리 리턴즈 HD와 트로피컬 프리즈를 자신의 덤프에서 네이티브 리눅스/스팀덱 게임으로 만드는 재컴파일 프로젝트.</td></tr>
 <tr><td><a href="https://github.com/LoLrD/tlou-nx"><img src="https://opengraph.githubassets.com/1/LoLrD/tlou-nx" width="160" alt="LoLrD/tlou-nx"></a></td><td><a href="https://github.com/LoLrD/tlou-nx"><b>tlou-nx</b></a><br><sub>LoLrD</sub></td><td>PS4 『라스트 오브 어스 리마스터』를 정적 재컴파일로 닌텐도 스위치에서 네이티브로 실행되게 한 비공식 포트(게임은 직접 준비)</td></tr>
+<tr><td><a href="https://github.com/BanhMi93P/watchdogs-nx"><img src="https://opengraph.githubassets.com/1/BanhMi93P/watchdogs-nx" width="160" alt="BanhMi93P/watchdogs-nx"></a></td><td><a href="https://github.com/BanhMi93P/watchdogs-nx"><b>watchdogs-nx</b></a><br><sub>BanhMi93P</sub></td><td>자신의 Xbox 360 디스크로 닌텐도 스위치에서 와치독스를 네이티브로 실행</td></tr>
 <tr><td><a href="https://github.com/ProjectHorizons/Horizons"><img src="images/horizons-og.png" width="160" alt="ProjectHorizons/Horizons"></a></td><td><a href="https://github.com/ProjectHorizons/Horizons"><b>Horizons</b></a><br><sub>ProjectHorizons</sub></td><td>닌텐도 스위치의 모여봐요 동물의 숲을 정적 재컴파일로 Windows, Linux, macOS, Android용 네이티브 포트로 만든 팬 프로젝트입니다.</td></tr>
 </table>
 
@@ -723,6 +724,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
 <tr><td><a href="https://github.com/AndrewAltimit/legend-of-legaia-re"><img src="images/badged/AndrewAltimit-legend-of-legaia-re.webp" alt="AndrewAltimit/legend-of-legaia-re (Windows, Linux, macOS, Web / HTML5)" width="160"></a></td><td><a href="https://github.com/AndrewAltimit/legend-of-legaia-re"><b>legend-of-legaia-re</b></a><br><sub>AndrewAltimit</sub></td><td>Ghidra로 역공학한 포맷과 로직을 기반으로 1999년 클로즈드 소스 PS1 게임 『레가이아 전설』을 Rust로 처음부터 재구현한 프로젝트. 자신의 디스크 이미지가 필요.</td></tr>
+<tr><td><a href="https://github.com/noprompt/rood-boi"><img src="https://opengraph.githubassets.com/1/noprompt/rood-boi" width="160" alt="noprompt/rood-boi"></a></td><td><a href="https://github.com/noprompt/rood-boi"><b>rood-boi</b></a><br><sub>noprompt</sub></td><td>바이트 단위 일치 디컴파일을 기반으로 현대적인 Vulkan 레이 트레이싱으로 PC에서 배그런트 스토리를 네이티브로 실행</td></tr>
 <tr><td><a href="https://github.com/leoncon99/Spyro-Recomp-Trilogy"><img src="images/badged/icons/windows.webp" alt="leoncon99/Spyro-Recomp-Trilogy (Windows)"></a></td><td><a href="https://github.com/leoncon99/Spyro-Recomp-Trilogy"><b>Spyro-Recomp-Trilogy</b></a><br><sub>leoncon99</sub></td><td>초판 플레이스테이션 『스파이로 더 드래곤』 삼부작을 현대 PC로 정적 재컴파일</td></tr>
 <tr><td><a href="https://github.com/Cloudiny/orb-ps5-recomp"><img src="images/badged/Cloudiny-orb-ps5-recomp.webp" alt="Cloudiny/orb-ps5-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/Cloudiny/orb-ps5-recomp"><b>orb-ps5-recomp</b></a><br><sub>Cloudiny</sub></td><td>클로즈드 소스 PS5 게임을 네이티브 PC 포트로 변환하는 정적 리컴파일 프로젝트. 게임 파일, 키, 펌웨어는 포함되지 않으므로 직접 덤프를 제공해야 합니다.</td></tr>
 <tr><td></td><td><a href="https://github.com/Feerdus95/dw3-native-port"><b>dw3-native-port</b></a><br><sub>Feerdus95</sub></td><td>디컴파일에서 출발해 PS1 디지몬 월드 3를 네이티브 Windows 포트로 만들어 게임이 진짜 PC 코드로 실행됨. 본인 디스크 필요</td></tr>
@@ -999,6 +1001,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td></td><td><a href="https://github.com/mchughalex/skate3recomp"><b>skate3recomp</b></a><br><sub>mchughalex</sub></td><td>Xbox 360 Skate 3를 네이티브 PC 리컴파일로 만들고 현대적인 D3D12/Vulkan 렌더러 포함. 본인 덤프 필요</td></tr>
 <tr><td></td><td><a href="https://github.com/TGP482/BLACK-XBERecomp"><b>BLACK-XBERecomp</b></a><br><sub>TGP482</sub></td><td>오리지널 Xbox 게임 BLACK(2006)을 네이티브 Windows 프로그램으로 정적 재컴파일. 자신의 게임 파일이 필요합니다.</td></tr>
 <tr><td><a href="https://github.com/machinebreak/mk9-lauta"><img src="images/mk9-lauta-og.png" width="160" alt="machinebreak/mk9-lauta"></a></td><td><a href="https://github.com/machinebreak/mk9-lauta"><b>mk9-lauta</b></a><br><sub>machinebreak</sub></td><td>Xbox 360 버전 모탈 컴뱃 9 컴플리트 에디션을 자신의 디스크 이미지로 롤백 넷코드가 있는 네이티브 Windows/Linux 게임으로 실행.</td></tr>
+<tr><td><a href="https://github.com/nikolaygorb/WetRecomp"><img src="https://opengraph.githubassets.com/1/nikolaygorb/WetRecomp" width="160" alt="nikolaygorb/WetRecomp"></a></td><td><a href="https://github.com/nikolaygorb/WetRecomp"><b>WetRecomp</b></a><br><sub>nikolaygorb</sub></td><td>자신의 디스크로 Windows 또는 Linux에서 2009년 Xbox 360 게임 WET를 네이티브로 실행</td></tr>
 <tr><td><a href="https://github.com/TheRealAfsan/Path-of-Neo-Remastered-Recomp"><img src="https://opengraph.githubassets.com/1/TheRealAfsan/Path-of-Neo-Remastered-Recomp" width="160" alt="TheRealAfsan/Path-of-Neo-Remastered-Recomp"></a></td><td><a href="https://github.com/TheRealAfsan/Path-of-Neo-Remastered-Recomp"><b>Path-of-Neo-Remastered-Recomp</b></a><br><sub>TheRealAfsan</sub></td><td>Xbox 게임 『매트릭스: 패스 오브 네오』를 정적 재컴파일로 현대 PC에서 실행할 수 있게 함(디스크는 직접 준비)</td></tr>
 <tr><td></td><td><a href="https://github.com/Spooky098529/ITC-Recomp"><b>ITC-Recomp (Import Tuner Challenge)</b></a></td><td>폐쇄 소스 Xbox 360 레이싱 게임 Import Tuner Challenge를 자신의 게임 파일을 제공하면 Windows와 Linux에서 네이티브로 실행되는 무료 프로그램으로 바꿨습니다. ReXGlue로 정적 재컴파일로 시작했고, 지금은 독립적인 Vulkan/Direct3D 렌더러와 실험적 레이 트레이싱이 있습니다.</td></tr>
 <tr><td></td><td><a href="https://github.com/fromsoftserve/ACFA-Recomp"><b>ACFA-Recomp (Armored Core: For Answer)</b></a></td><td>폐쇄 소스 Xbox 360 메카 게임 Armored Core: For Answer를 자신의 게임 파일을 제공하면 Windows에서 네이티브로 실행되게 했습니다. ReXGlue 정적 재컴파일러로 만들었고, 독립 런처와 선택적 DirectX 12 그래픽 업그레이드가 있습니다.</td></tr>

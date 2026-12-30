@@ -7082,5 +7082,26 @@
     "zh-TW": "用靜態重編譯把閉源的 PS Vita 遊戲《進擊的巨人》做成能在安卓上原生執行的版本。需要自己提供遊戲檔案。",
     "ja": "非公式の静的再コンパイルで、クローズドソースの PS Vita ゲーム『進撃の巨人』を Android でネイティブに動くようにしたポート。自分のゲームファイルが必要です。",
     "ko": "비공식 정적 재컴파일로 클로즈드 소스 PS Vita 게임 《진격의 거인》을 안드로이드에서 네이티브로 실행되게 한 포트. 본인 게임 파일이 필요합니다."
+  },
+  "BanhMi93P/watchdogs-nx": {
+    "en": "Play Watch Dogs from your Xbox 360 disc natively on Nintendo Switch",
+    "zh-CN": "用你自己的 Xbox 360 光盘，在任天堂 Switch 上原生运行看门狗",
+    "zh-TW": "用你自己的 Xbox 360 光碟，在任天堂 Switch 上原生運行看門狗",
+    "ja": "自分の Xbox 360 ディスクから、ニンテンドースイッチでウォッチドッグスをネイティブ実行",
+    "ko": "자신의 Xbox 360 디스크로 닌텐도 스위치에서 와치독스를 네이티브로 실행"
+  },
+  "nikolaygorb/WetRecomp": {
+    "en": "Play the 2009 Xbox 360 game WET natively on Windows or Linux from your own disc",
+    "zh-CN": "用你自己的光盘，在 Windows 或 Linux 上原生运行 2009 年 Xbox 360 游戏 WET",
+    "zh-TW": "用你自己的光碟，在 Windows 或 Linux 上原生運行 2009 年 Xbox 360 遊戲 WET",
+    "ja": "自分のディスクから、Windows や Linux で 2009 年の Xbox 360 ゲーム WET をネイティブ実行",
+    "ko": "자신의 디스크로 Windows 또는 Linux에서 2009년 Xbox 360 게임 WET를 네이티브로 실행"
+  },
+  "noprompt/rood-boi": {
+    "en": "Play Vagrant Story natively on PC with modern Vulkan graphics, from the byte-matching decompilation",
+    "zh-CN": "基于逐字节匹配的反编译，在 PC 上用现代 Vulkan 光追图形原生运行《放浪者》",
+    "zh-TW": "基於逐位元組匹配的反編譯，在 PC 上用現代 Vulkan 光追圖形原生運行《放浪者》",
+    "ja": "バイト単位で一致するデコンパイルを基に、モダンな Vulkan レイトレーシングで PC 上でヴァグラントストーリーをネイティブ実行",
+    "ko": "바이트 단위 일치 디컴파일을 기반으로 현대적인 Vulkan 레이 트레이싱으로 PC에서 배그런트 스토리를 네이티브로 실행"
   }
 }

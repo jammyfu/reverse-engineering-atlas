@@ -6,7 +6,7 @@
 
 按目标、平台和技术整理逆向项目、工具与 Agent 工作流。开始自己动手前，先看看已有成果：游戏反编译与重编译、应用重实现、Android 与 JavaScript 分析、协议、固件及配套工具。
 
-**1012 条目录记录 · 1006 个 GitHub 仓库 · 10 类 skill 工作流 · 5 种 README 语言**
+**1015 条目录记录 · 1009 个 GitHub 仓库 · 10 类 skill 工作流 · 5 种 README 语言**
 
 Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累计 Star 快照排序，不是实时趋势；原快照未记录采集时间，缺失计数排在最后。所有条目均保留。
 
@@ -234,6 +234,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><th width="170">图片</th><th>项目</th><th>简介</th></tr>
 <tr><td><a href="https://github.com/zWalt01/Country-Box"><img src="images/country-box-og.png" width="160" alt="zWalt01/Country-Box"></a></td><td><a href="https://github.com/zWalt01/Country-Box"><b>Country-Box</b></a><br><sub>zWalt01</sub></td><td>把 Switch 版的《大金刚 国家归来 HD》和《大金刚 热带冻原》做成原生 Linux / Steam Deck 游戏，用你自己的卡带提取文件在本地编译。</td></tr>
 <tr><td><a href="https://github.com/LoLrD/tlou-nx"><img src="https://opengraph.githubassets.com/1/LoLrD/tlou-nx" width="160" alt="LoLrD/tlou-nx"></a></td><td><a href="https://github.com/LoLrD/tlou-nx"><b>tlou-nx</b></a><br><sub>LoLrD</sub></td><td>用静态重编译把 PS4 的《最后生还者 重制版》做成能在任天堂 Switch 上原生运行的非官方移植（需要自备游戏）</td></tr>
+<tr><td><a href="https://github.com/BanhMi93P/watchdogs-nx"><img src="https://opengraph.githubassets.com/1/BanhMi93P/watchdogs-nx" width="160" alt="BanhMi93P/watchdogs-nx"></a></td><td><a href="https://github.com/BanhMi93P/watchdogs-nx"><b>watchdogs-nx</b></a><br><sub>BanhMi93P</sub></td><td>用你自己的 Xbox 360 光盘，在任天堂 Switch 上原生运行看门狗</td></tr>
 <tr><td><a href="https://github.com/ProjectHorizons/Horizons"><img src="images/horizons-og.png" width="160" alt="ProjectHorizons/Horizons"></a></td><td><a href="https://github.com/ProjectHorizons/Horizons"><b>Horizons</b></a><br><sub>ProjectHorizons</sub></td><td>粉丝制作的静态重编译项目，把任天堂 Switch 上的《动物森友会：新地平线》做成 Windows、Linux、macOS 和 Android 的原生移植。</td></tr>
 </table>
 
@@ -723,6 +724,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <table>
 <tr><th width="170">图片</th><th>项目</th><th>简介</th></tr>
 <tr><td><a href="https://github.com/AndrewAltimit/legend-of-legaia-re"><img src="images/badged/AndrewAltimit-legend-of-legaia-re.webp" alt="AndrewAltimit/legend-of-legaia-re (Windows, Linux, macOS, Web / HTML5)" width="160"></a></td><td><a href="https://github.com/AndrewAltimit/legend-of-legaia-re"><b>legend-of-legaia-re</b></a><br><sub>AndrewAltimit</sub></td><td>用 Rust 从零重写 1999 年闭源 PS1 游戏《雷盖亚传说》（Legend of Legaia），基于 Ghidra 逆向出的格式和逻辑文档。需要自备光盘镜像。</td></tr>
+<tr><td><a href="https://github.com/noprompt/rood-boi"><img src="https://opengraph.githubassets.com/1/noprompt/rood-boi" width="160" alt="noprompt/rood-boi"></a></td><td><a href="https://github.com/noprompt/rood-boi"><b>rood-boi</b></a><br><sub>noprompt</sub></td><td>基于逐字节匹配的反编译，在 PC 上用现代 Vulkan 光追图形原生运行《放浪者》</td></tr>
 <tr><td><a href="https://github.com/leoncon99/Spyro-Recomp-Trilogy"><img src="images/badged/icons/windows.webp" alt="leoncon99/Spyro-Recomp-Trilogy (Windows)"></a></td><td><a href="https://github.com/leoncon99/Spyro-Recomp-Trilogy"><b>Spyro-Recomp-Trilogy</b></a><br><sub>leoncon99</sub></td><td>把初代 PlayStation《小龙斯派罗》三部曲静态重编译成现代 PC 版</td></tr>
 <tr><td><a href="https://github.com/Cloudiny/orb-ps5-recomp"><img src="images/badged/Cloudiny-orb-ps5-recomp.webp" alt="Cloudiny/orb-ps5-recomp (Windows)" width="160"></a></td><td><a href="https://github.com/Cloudiny/orb-ps5-recomp"><b>orb-ps5-recomp</b></a><br><sub>Cloudiny</sub></td><td>静态重编译项目，把闭源的 PS5 游戏转成原生 PC 移植。不含任何游戏文件、密钥或固件，需自行提供合法转储。</td></tr>
 <tr><td></td><td><a href="https://github.com/Feerdus95/dw3-native-port"><b>dw3-native-port</b></a><br><sub>Feerdus95</sub></td><td>从反编译出发，把 PS1 的《数码宝贝世界3》做成原生 Windows 移植，游戏以真正的 PC 代码运行，需要你自己的光盘</td></tr>
@@ -999,6 +1001,7 @@ Switch 2 按编辑优先级置顶，不代表实测热度。分类内沿用累�
 <tr><td></td><td><a href="https://github.com/mchughalex/skate3recomp"><b>skate3recomp</b></a><br><sub>mchughalex</sub></td><td>把 Xbox 360 的《滑板3》做成原生 PC 重编译，带现代 D3D12/Vulkan 渲染器，需要你自己的游戏转储</td></tr>
 <tr><td></td><td><a href="https://github.com/TGP482/BLACK-XBERecomp"><b>BLACK-XBERecomp</b></a><br><sub>TGP482</sub></td><td>把原版 Xbox 游戏《BLACK》（2006）静态重编译成可在 Windows 上原生运行的程序。需要自备游戏文件。</td></tr>
 <tr><td><a href="https://github.com/machinebreak/mk9-lauta"><img src="images/mk9-lauta-og.png" width="160" alt="machinebreak/mk9-lauta"></a></td><td><a href="https://github.com/machinebreak/mk9-lauta"><b>mk9-lauta</b></a><br><sub>machinebreak</sub></td><td>把 Xbox 360 版《真人快打9 完整版》做成原生 Windows/Linux 游戏，带回滚联机，用你自己的光盘镜像在本地构建。</td></tr>
+<tr><td><a href="https://github.com/nikolaygorb/WetRecomp"><img src="https://opengraph.githubassets.com/1/nikolaygorb/WetRecomp" width="160" alt="nikolaygorb/WetRecomp"></a></td><td><a href="https://github.com/nikolaygorb/WetRecomp"><b>WetRecomp</b></a><br><sub>nikolaygorb</sub></td><td>用你自己的光盘，在 Windows 或 Linux 上原生运行 2009 年 Xbox 360 游戏 WET</td></tr>
 <tr><td><a href="https://github.com/TheRealAfsan/Path-of-Neo-Remastered-Recomp"><img src="https://opengraph.githubassets.com/1/TheRealAfsan/Path-of-Neo-Remastered-Recomp" width="160" alt="TheRealAfsan/Path-of-Neo-Remastered-Recomp"></a></td><td><a href="https://github.com/TheRealAfsan/Path-of-Neo-Remastered-Recomp"><b>Path-of-Neo-Remastered-Recomp</b></a><br><sub>TheRealAfsan</sub></td><td>把 Xbox 上的《黑客帝国：尼奥之路》用静态重编译做成能在现代 PC 上跑的原版（需要自备光盘）</td></tr>
 <tr><td></td><td><a href="https://github.com/Spooky098529/ITC-Recomp"><b>ITC-Recomp (Import Tuner Challenge)</b></a></td><td>把闭源的 Xbox 360 赛车游戏《Import Tuner Challenge》重写成可以在 Windows 和 Linux 上原生运行的免费程序，你需要自己提供游戏文件。最初用 ReXGlue 做静态重编译，现在有独立的 Vulkan 和 Direct3D 渲染器，还带实验性光线追踪。</td></tr>
 <tr><td></td><td><a href="https://github.com/fromsoftserve/ACFA-Recomp"><b>ACFA-Recomp (Armored Core: For Answer)</b></a></td><td>让闭源的 Xbox 360 机甲游戏《装甲核心：答案》在你自己提供游戏文件后能在 Windows 上原生运行。用 ReXGlue 静态重编译器做的，带独立启动器和可选的 DirectX 12 画质增强。</td></tr>
