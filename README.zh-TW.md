@@ -6,7 +6,7 @@
 
 依目標、平台與技術整理逆向專案、工具及 Agent 工作流程。開始實作前先查看既有成果：遊戲反編譯與重編譯、應用程式重新實作、Android 與 JavaScript 分析、協定、韌體及配套工具。
 
-**1015 筆目錄記錄 · 1009 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
+**1016 筆目錄記錄 · 1010 個 GitHub 儲存庫 · 10 類 skill 工作流程 · 5 種 README 語言**
 
 Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內沿用累計 Star 快照排序，並非即時趨勢；原快照未記錄擷取時間，缺少數據者排在最後。所有項目皆保留。
 
@@ -1173,7 +1173,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 </table>
 
 <details>
-<summary>查看此分類的所有專案 (+77)</summary>
+<summary>查看此分類的所有專案 (+78)</summary>
 
 <table>
 <tr><th width="170">圖片</th><th>專案</th><th>簡介</th></tr>
@@ -1254,6 +1254,7 @@ Switch 2 依編輯優先順序置頂，不代表實測熱門程度。分類內�
 <tr><td></td><td><a href="https://github.com/hruayala/openkami"><b>openkami</b></a><br><sub>hruayala</sub></td><td>從零重寫的大神 HD 免費開源引擎，能直接跑你自己的正版 PC 版遊戲檔案，用 SDL3 做渲染。</td></tr>
 <tr><td><a href="https://github.com/eendor/battle-realms-recomp"><img src="images/badged/icons/windows-android.webp" alt="eendor/battle-realms-recomp (Windows, Android)"></a></td><td><a href="https://github.com/eendor/battle-realms-recomp"><b>battle-realms-recomp</b></a><br><sub>eendor</sub></td><td>把閉源的 PC 遊戲《戰神》（Battle Realms）透過程式碼翻譯變成能在安卓上跑的原生程式</td></tr>
 <tr><td><a href="https://github.com/zwaetschge/assassins-creed-revelations-android"><img src="images/badged/icons/android.webp" alt="zwaetschge/assassins-creed-revelations-android (Android)"></a></td><td><a href="https://github.com/zwaetschge/assassins-creed-revelations-android"><b>assassins-creed-revelations-android</b></a><br><sub>zwaetschge</sub></td><td>把閉源的 PC 遊戲《刺客信條：啟示錄》透過潔淨室惰性 JIT 和靜態重編譯做成能在 Android 上原生執行的應用。需要自己的 Steam 副本。</td></tr>
+<tr><td><a href="https://github.com/PipeKnight/drig-race-driver"><img src="images/badged/icons/windows-linux-macos-android.webp" alt="PipeKnight/drig-race-driver (Windows, Linux, macOS, Android)"></a></td><td><a href="https://github.com/PipeKnight/drig-race-driver"><b>drig-race-driver</b></a><br><sub>PipeKnight</sub></td><td>Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.</td></tr>
 </table>
 
 </details>

@@ -6,7 +6,7 @@
 
 A curated map of reverse-engineering projects, tools and agent workflows. Find existing work before starting your own: game decompilations and recompilations, application reimplementations, Android and JavaScript analysis, protocols, firmware and supporting tools.
 
-**1015 catalog entries · 1009 GitHub repositories · 10 skill workflows · 5 README languages**
+**1016 catalog entries · 1010 GitHub repositories · 10 skill workflows · 5 README languages**
 
 Switch 2 is an editorial priority, not a measured popularity claim. Within each section, projects use the existing cumulative Star snapshot, not live trending data. The snapshot has no capture timestamp; missing counts sort last. All entries remain available below.
 
@@ -1173,7 +1173,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 </table>
 
 <details>
-<summary>Browse the complete category (+77)</summary>
+<summary>Browse the complete category (+78)</summary>
 
 <table>
 <tr><th width="170">Image</th><th>Project</th><th>What you get</th></tr>
@@ -1254,6 +1254,7 @@ Ten skill entry points and related projects, grouped by technique. A technical m
 <tr><td></td><td><a href="https://github.com/hruayala/openkami"><b>openkami</b></a><br><sub>hruayala</sub></td><td>Free open-source reimplementation of the Okami HD game engine that runs your own legal PC copy with a modern SDL3 renderer.</td></tr>
 <tr><td><a href="https://github.com/eendor/battle-realms-recomp"><img src="images/badged/icons/windows-android.webp" alt="eendor/battle-realms-recomp (Windows, Android)"></a></td><td><a href="https://github.com/eendor/battle-realms-recomp"><b>battle-realms-recomp</b></a><br><sub>eendor</sub></td><td>Turns the closed-source PC game Battle Realms into a native Android app by translating its code</td></tr>
 <tr><td><a href="https://github.com/zwaetschge/assassins-creed-revelations-android"><img src="images/badged/icons/android.webp" alt="zwaetschge/assassins-creed-revelations-android (Android)"></a></td><td><a href="https://github.com/zwaetschge/assassins-creed-revelations-android"><b>assassins-creed-revelations-android</b></a><br><sub>zwaetschge</sub></td><td>Turns the closed-source PC game Assassin&#x27;s Creed: Revelations into a native Android app using clean-room lazy JIT and static recompilation. You need your own Steam copy.</td></tr>
+<tr><td><a href="https://github.com/PipeKnight/drig-race-driver"><img src="images/badged/icons/windows-linux-macos-android.webp" alt="PipeKnight/drig-race-driver (Windows, Linux, macOS, Android)"></a></td><td><a href="https://github.com/PipeKnight/drig-race-driver"><b>drig-race-driver</b></a><br><sub>PipeKnight</sub></td><td>Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.</td></tr>
 </table>
 
 </details>

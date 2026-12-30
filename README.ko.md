@@ -6,7 +6,7 @@
 
 역공학 프로젝트, 도구와 에이전트 작업 흐름을 대상·플랫폼·기술별로 모은 목록입니다. 게임 디컴파일과 리컴파일, 앱 재구현, Android·JavaScript 분석, 프로토콜과 펌웨어 분야에서 기존 작업을 먼저 찾아보세요.
 
-**목록 1015개 · GitHub 저장소 1009개 · skill 작업 흐름 10종 · README 5개 언어**
+**목록 1016개 · GitHub 저장소 1010개 · skill 작업 흐름 10종 · README 5개 언어**
 
 Switch 2는 편집상 우선순위이며 실측 인기 순위가 아닙니다. 분류 내에서는 기존 누적 Star 스냅샷을 사용하며 실시간 추세가 아닙니다. 수집 시각은 기록되지 않았으며 수치가 없는 항목은 마지막에 표시합니다. 모든 항목은 유지됩니다.
 
@@ -1173,7 +1173,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 </table>
 
 <details>
-<summary>이 분류의 모든 프로젝트 보기 (+77)</summary>
+<summary>이 분류의 모든 프로젝트 보기 (+78)</summary>
 
 <table>
 <tr><th width="170">이미지</th><th>프로젝트</th><th>소개</th></tr>
@@ -1254,6 +1254,7 @@ Ctrl+F / Cmd+F로 대상명, 소유자/저장소, 플랫폼 또는 APK, DEX, Ele
 <tr><td></td><td><a href="https://github.com/hruayala/openkami"><b>openkami</b></a><br><sub>hruayala</sub></td><td>오카미 HD 게임 엔진을 처음부터 다시 작성한 무료 오픈소스 구현. 자신의 정품 PC판 파일을 사용해 SDL3 렌더러로 실행.</td></tr>
 <tr><td><a href="https://github.com/eendor/battle-realms-recomp"><img src="images/badged/icons/windows-android.webp" alt="eendor/battle-realms-recomp (Windows, Android)"></a></td><td><a href="https://github.com/eendor/battle-realms-recomp"><b>battle-realms-recomp</b></a><br><sub>eendor</sub></td><td>폐쇄 소스 PC 게임 Battle Realms를 코드 번역으로 안드로이드 네이티브 앱으로 만듦</td></tr>
 <tr><td><a href="https://github.com/zwaetschge/assassins-creed-revelations-android"><img src="images/badged/icons/android.webp" alt="zwaetschge/assassins-creed-revelations-android (Android)"></a></td><td><a href="https://github.com/zwaetschge/assassins-creed-revelations-android"><b>assassins-creed-revelations-android</b></a><br><sub>zwaetschge</sub></td><td>클로즈드 소스 PC 게임 Assassin&#x27;s Creed: Revelations를 클린룸 레이지 JIT와 정적 재컴파일로 네이티브 Android 앱으로 바꿈. 자신의 Steam 복사본이 필요함.</td></tr>
+<tr><td><a href="https://github.com/PipeKnight/drig-race-driver"><img src="images/badged/icons/windows-linux-macos-android.webp" alt="PipeKnight/drig-race-driver (Windows, Linux, macOS, Android)"></a></td><td><a href="https://github.com/PipeKnight/drig-race-driver"><b>drig-race-driver</b></a><br><sub>PipeKnight</sub></td><td>Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.</td></tr>
 </table>
 
 </details>

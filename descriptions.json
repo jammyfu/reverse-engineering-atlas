@@ -7103,5 +7103,12 @@
     "zh-TW": "基於逐位元組匹配的反編譯，在 PC 上用現代 Vulkan 光追圖形原生運行《放浪者》",
     "ja": "バイト単位で一致するデコンパイルを基に、モダンな Vulkan レイトレーシングで PC 上でヴァグラントストーリーをネイティブ実行",
     "ko": "바이트 단위 일치 디컴파일을 기반으로 현대적인 Vulkan 레이 트레이싱으로 PC에서 배그런트 스토리를 네이티브로 실행"
+  },
+  "PipeKnight/drig-race-driver": {
+    "en": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "zh-CN": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "zh-TW": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "ja": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files.",
+    "ko": "Rust/Bevy reimplementation of Race Driver: GRID (2008), with playable races and ongoing fidelity work. Requires the original PC game files."
   }
 }

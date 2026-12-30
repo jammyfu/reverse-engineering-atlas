@@ -6505,6 +6505,17 @@
       "kind": "game",
       "source": "catalog",
       "evidence": "Added in maintenance; see catalog entry."
+    },
+    "PipeKnight/drig-race-driver": {
+      "systems": [
+        "windows",
+        "linux",
+        "macos",
+        "android"
+      ],
+      "kind": "playable",
+      "source": "catalog+readme",
+      "evidence": "Catalog text plus previously fetched project README/support list."
     }
   }
 }
