@@ -7103,5 +7103,33 @@
     "zh-TW": "基於逐位元組匹配的反編譯，在 PC 上用現代 Vulkan 光追圖形原生運行《放浪者》",
     "ja": "バイト単位で一致するデコンパイルを基に、モダンな Vulkan レイトレーシングで PC 上でヴァグラントストーリーをネイティブ実行",
     "ko": "바이트 단위 일치 디컴파일을 기반으로 현대적인 Vulkan 레이 트레이싱으로 PC에서 배그런트 스토리를 네이티브로 실행"
+  },
+  "decompteam/decompdecomp": {
+    "en": "A desktop app where AI agents help you decompile games you own into C code that matches the original binary exactly.",
+    "zh-CN": "一款桌面应用，让 AI 助手帮你把拥有的游戏反编译成与原版二进制完全一致的 C 代码。",
+    "zh-TW": "一款桌面應用，讓 AI 助手幫你把擁有的遊戲反編譯成與原版二進位完全一致的 C 程式碼。",
+    "ja": "自分の持っているゲームを、元のバイナリと完全に一致するCコードにAIエージェントが手伝って逆コンパイルするデスクトップアプリ。",
+    "ko": "소유한 게임을 AI 에이전트가 도와 원본 바이너리와 정확히 일치하는 C 코드로 디컴파일하는 데스크톱 앱."
+  },
+  "RetroReversing/milos-astro-lanes-n64-decomp": {
+    "en": "From-scratch matching decompilation of the closed-source N64 game Milo's Astro Lanes: C code that the original compiler turns back into the exact original bytes.",
+    "zh-CN": "从零重写的闭源 N64 游戏《Milo's Astro Lanes》逐字节匹配反编译：用原编译器编译后与原版字节完全一致的 C 代码。",
+    "zh-TW": "從零重寫的閉源 N64 遊戲《Milo's Astro Lanes》逐位元組匹配反編譯：用原編譯器編譯後與原版位元組完全一致的 C 程式碼。",
+    "ja": "クローズドソースのN64ゲーム「Milo's Astro Lanes」のゼロからのマッチング逆コンパイル。元のコンパイラでコンパイルすると元のバイトと完全一致するCコード。",
+    "ko": "클로즈드 소스 N64 게임 Milo's Astro Lanes를 처음부터 바이트 단위로 매칭한 디컴파일: 원본 컴파일러로 컴파일하면 원본 바이트와 정확히 일치하는 C 코드."
+  },
+  "RetroReversing/gt64-n64-decomp": {
+    "en": "Matching decompilation of the closed-source N64 racing game GT64: functions rewritten in C so the period compiler produces the original machine code.",
+    "zh-CN": "闭源 N64 赛车游戏 GT64 的逐字节匹配反编译：用 C 重写函数，原时期编译器能生成与原版完全一致的机器码。",
+    "zh-TW": "閉源 N64 賽車遊戲 GT64 的逐位元組匹配反編譯：用 C 重寫函數，原時期編譯器能生成與原版完全一致的機器碼。",
+    "ja": "クローズドソースのN64レーシングゲーム「GT64」のマッチング逆コンパイル。関数をCで書き直し、当時のコンパイラが元のマシンコードを生成する。",
+    "ko": "클로즈드 소스 N64 레이싱 게임 GT64의 바이트 매칭 디컴파일: 함수를 C로 다시 써서 당시 컴파일러가 원본 기계어를 생성하도록 함."
+  },
+  "RetroReversing/tarzan-n64-decomp": {
+    "en": "Nearly complete matching decompilation of the closed-source N64 game Tarzan: most functions now compile to the exact original bytes with the game's own compiler.",
+    "zh-CN": "闭源 N64 游戏《人猿泰山》几乎完成的逐字节匹配反编译：大部分函数已能用游戏原编译器编译出与原版完全一致的字节。",
+    "zh-TW": "閉源 N64 遊戲《人猿泰山》幾乎完成的逐位元組匹配反編譯：大部分函數已能用遊戲原編譯器編譯出與原版完全一致的位元組。",
+    "ja": "クローズドソースのN64ゲーム「ターザン」のほぼ完成したマッチング逆コンパイル。ほとんどの関数がゲーム本来のコンパイラで元のバイトと完全一致する。",
+    "ko": "클로즈드 소스 N64 게임 타잔의 거의 완성된 바이트 매칭 디컴파일: 대부분의 함수가 게임 자체 컴파일러로 원본 바이트와 정확히 일치하게 컴파일됨."
   }
 }

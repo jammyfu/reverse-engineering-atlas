@@ -3421,5 +3421,10 @@
   "noprompt/rood-boi": [
     "card",
     "https://opengraph.githubassets.com/1/noprompt/rood-boi"
+  ],
+  "decompteam/decompdecomp": [
+    "og",
+    "images/decompteam-decompdecomp-og.png",
+    "Official GitHub opengraph image for decompteam/decompdecomp"
   ]
 }

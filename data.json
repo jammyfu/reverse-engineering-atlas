@@ -8118,5 +8118,37 @@
     "https://github.com/noprompt/rood-boi",
     "No",
     "Native PC port of Vagrant Story built on the rood-reverse decompilation, with Vulkan ray tracing."
+  ],
+  [
+    "tooling",
+    "tools",
+    "decompteam/decompdecomp",
+    "https://github.com/decompteam/decompdecomp",
+    "No",
+    "Desktop app that lets AI agents decompile games you own into matching C/C++ that rebuilds the original binary byte for byte."
+  ],
+  [
+    "n64",
+    "decomp",
+    "RetroReversing/milos-astro-lanes-n64-decomp",
+    "https://github.com/RetroReversing/milos-astro-lanes-n64-decomp",
+    "No",
+    "Matching decompilation of Milo's Astro Lanes (N64). AI agents in decompdecomp wrote C that the original compiler turns back into the exact original bytes."
+  ],
+  [
+    "n64",
+    "decomp",
+    "RetroReversing/gt64-n64-decomp",
+    "https://github.com/RetroReversing/gt64-n64-decomp",
+    "No",
+    "Matching decompilation of GT64 (N64). Functions are rebuilt in C so the period compiler produces the original machine code."
+  ],
+  [
+    "n64",
+    "decomp",
+    "RetroReversing/tarzan-n64-decomp",
+    "https://github.com/RetroReversing/tarzan-n64-decomp",
+    "No",
+    "Matching decompilation of Tarzan (N64). Nearly complete: most functions compile to the exact original bytes using the game's own compiler."
   ]
 ]
