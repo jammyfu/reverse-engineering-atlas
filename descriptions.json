@@ -7131,5 +7131,33 @@
     "zh-TW": "閉源 N64 遊戲《人猿泰山》幾乎完成的逐位元組匹配反編譯：大部分函數已能用遊戲原編譯器編譯出與原版完全一致的位元組。",
     "ja": "クローズドソースのN64ゲーム「ターザン」のほぼ完成したマッチング逆コンパイル。ほとんどの関数がゲーム本来のコンパイラで元のバイトと完全一致する。",
     "ko": "클로즈드 소스 N64 게임 타잔의 거의 완성된 바이트 매칭 디컴파일: 대부분의 함수가 게임 자체 컴파일러로 원본 바이트와 정확히 일치하게 컴파일됨."
+  },
+  "Sonic Riders Recomp": {
+    "en": "Play Sonic Riders (the 2006 GameCube hoverboard racing game) natively on PC, Switch, Android and more, without an emulator. You need your own disc dump.",
+    "zh-CN": "把 2006 年 GameCube 上的滑板竞速游戏《索尼克滑板》用静态重编译做成原生程序，能在电脑、Switch、安卓等设备上直接玩，不用模拟器。需要自备游戏镜像。",
+    "zh-TW": "把 2006 年 GameCube 上的滑板競速遊戲《索尼克滑板》用靜態重編譯做成原生程式，能在電腦、Switch、安卓等裝置上直接玩，不用模擬器。需要自備遊戲映像檔。",
+    "ja": "2006年のゲームキューブ用ホバーボードレース『ソニックライダーズ』を静的再コンパイルでネイティブ化。PCやSwitch、Androidなどでエミュなしで遊べる。自分のディスクイメージが必要。",
+    "ko": "2006년 게임큐브용 호버보드 레이싱 게임 소닉 라이더스를 정적 재컴파일로 네이티브 포팅. PC, 스위치, 안드로이드 등에서 에뮬레이터 없이 플레이. 본인 디스크 이미지 필요."
+  },
+  "Marvel vs. Capcom 2 Recomp": {
+    "en": "Turn the original Xbox version of Marvel vs. Capcom 2 into a native game for Windows, Linux and Android, with online multiplayer. Bring your own disc.",
+    "zh-CN": "把原版 Xbox 上的《漫威对卡普空2》用静态重编译做成能在 Windows、Linux 和安卓上直接运行的原生游戏，还带联机对战。需要自备光盘。",
+    "zh-TW": "把原版 Xbox 上的《漫威對卡普空2》用靜態重編譯做成能在 Windows、Linux 和安卓上直接運行的原生遊戲，還帶連線對戰。需要自備光碟。",
+    "ja": "オリジナルXbox版『マーヴルVSカプコン2』を静的再コンパイルでWindows・Linux・Android向けネイティブゲームに。オンライン対戦付き。自分のディスクが必要。",
+    "ko": "오리지널 Xbox 버전 마블 vs 캡콤 2를 정적 재컴파일로 Windows, Linux, 안드로이드용 네이티브 게임으로. 온라인 멀티플레이 포함. 본인 디스크 필요."
+  },
+  "Cristalis (Crystal Defenders Recomp)": {
+    "en": "An unofficial native PC port of the Xbox 360 tower-defense game Crystal Defenders, made by static recompilation. You need your own copy of the game.",
+    "zh-CN": "用静态重编译把 Xbox 360 上的塔防游戏《水晶守卫者》做成电脑原生移植版。需要自备游戏文件。",
+    "zh-TW": "用靜態重編譯把 Xbox 360 上的塔防遊戲《水晶守衛者》做成電腦原生移植版。需要自備遊戲檔案。",
+    "ja": "Xbox 360のタワーディフェンス『クリスタルディフェンダーズ』を静的再コンパイルでPCネイティブ移植。自分のゲームコピーが必要。",
+    "ko": "Xbox 360 타워 디펜스 게임 크리스탈 디펜더스를 정적 재컴파일로 PC 네이티브 포팅. 본인 게임 파일 필요."
+  },
+  "Maximo vs. Army of Zin Recomp": {
+    "en": "Research project turning the PS2 action game Maximo vs. Army of Zin into a native recompilation. Bring your own copy of the game.",
+    "zh-CN": "研究项目：把 PS2 动作游戏《Maximo vs. Army of Zin》做成原生重编译版本。需要自备游戏。",
+    "zh-TW": "研究專案：把 PS2 動作遊戲《Maximo vs. Army of Zin》做成原生重編譯版本。需要自備遊戲。",
+    "ja": "PS2アクションゲーム『マキシモ vs ジン軍』のネイティブ再コンパイル研究プロジェクト。自分のゲームが必要。",
+    "ko": "PS2 액션 게임 Maximo vs. Army of Zin을 네이티브 재컴파일로 만드는 연구 프로젝트. 본인 게임 필요."
   }
 }

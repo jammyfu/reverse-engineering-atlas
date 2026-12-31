@@ -8150,5 +8150,37 @@
     "https://github.com/RetroReversing/tarzan-n64-decomp",
     "No",
     "Matching decompilation of Tarzan (N64). Nearly complete: most functions compile to the exact original bytes using the game's own compiler."
+  ],
+  [
+    "gc",
+    "recomp",
+    "Sonic Riders Recomp",
+    "https://github.com/teclilla18/sonic-riders-recomp",
+    "No",
+    "Native multi-platform port of Sonic Riders (GameCube, 2006) by static recompilation. Bring your own disc image."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "Marvel vs. Capcom 2 Recomp",
+    "https://github.com/dalves408/mvsc2-recomp",
+    "No",
+    "Native port of Marvel vs. Capcom 2 (Original Xbox) for Windows, Linux and Android via static recompilation, with online play. Bring your own disc."
+  ],
+  [
+    "xbox",
+    "recomp",
+    "Cristalis (Crystal Defenders Recomp)",
+    "https://github.com/Claudio5702/Cristalis",
+    "No",
+    "Unofficial native PC port of Crystal Defenders (Xbox 360) by static recompilation. Bring your own copy of the game."
+  ],
+  [
+    "ps2",
+    "recomp",
+    "Maximo vs. Army of Zin Recomp",
+    "https://github.com/jyjubileu/PS2Native-Maximo-Recomp",
+    "No",
+    "Native recompilation research for Maximo vs. Army of Zin (PS2). Bring your own copy."
   ]
 ]
