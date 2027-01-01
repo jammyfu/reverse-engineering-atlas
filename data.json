@@ -8182,5 +8182,69 @@
     "https://github.com/jyjubileu/PS2Native-Maximo-Recomp",
     "No",
     "Native recompilation research for Maximo vs. Army of Zin (PS2). Bring your own copy."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Midnight Club 2 PC decomp",
+    "https://github.com/Torisutan/club2-pc-decomp",
+    "No",
+    "Work-in-progress byte-matching decompilation of Midnight Club 2 (PC, 2003). No game files included."
+  ],
+  [
+    "wii",
+    "decomp",
+    "MLB Power Pros 2008 decomp",
+    "https://github.com/HopeAero/mlbpp08-decomp",
+    "No",
+    "Complete matching decompilation of MLB Power Pros 2008 for Nintendo Wii. Needs your own copy."
+  ],
+  [
+    "pc",
+    "decomp",
+    "Hexplore decomp",
+    "https://github.com/Madderose/hexplore-decomp",
+    "No",
+    "Clean-room byte-exact matching decompilation of Hexplore (1998 PC)."
+  ],
+  [
+    "ps2",
+    "decomp",
+    "Armored Core 2 decomp",
+    "https://github.com/Aftonstjarna/armored-core-2-decomp",
+    "No",
+    "Byte-matching C decompilation of Armored Core 2 (PS2 USA)."
+  ],
+  [
+    "ps1",
+    "decomp",
+    "Beavis and Butt-Head: Virtual Stupidity decomp",
+    "https://github.com/fmil95/bbvirtual-decomp",
+    "No",
+    "Matching decompilation of Beavis and Butt-Head: Virtual Stupidity (PS1)."
+  ],
+  [
+    "pc",
+    "remake",
+    "Kingdom Hearts Recomp",
+    "https://github.com/ADHD-TISM/Kingdom-Hearts-Recomp",
+    "No",
+    "Native Windows recompilation of Kingdom Hearts (PS2). WIP, plays to first save. No game data included."
+  ],
+  [
+    "ds",
+    "remake",
+    "Tales of Hearts Recomp",
+    "https://github.com/To-Recomp/toh-recomp",
+    "No",
+    "Static recompilation of Tales of Hearts (Nintendo DS) to native PC. Bring your own dump."
+  ],
+  [
+    "pc",
+    "remake",
+    "Afrika PS3 Recompiled",
+    "https://github.com/jeremybris/Afrika-PS3-Recompiled",
+    "No",
+    "Unofficial native Windows port of Afrika (PlayStation 3) by static recompilation. Bring your own copy."
   ]
 ]

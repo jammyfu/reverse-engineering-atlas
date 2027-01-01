@@ -7159,5 +7159,61 @@
     "zh-TW": "研究專案：把 PS2 動作遊戲《Maximo vs. Army of Zin》做成原生重編譯版本。需要自備遊戲。",
     "ja": "PS2アクションゲーム『マキシモ vs ジン軍』のネイティブ再コンパイル研究プロジェクト。自分のゲームが必要。",
     "ko": "PS2 액션 게임 Maximo vs. Army of Zin을 네이티브 재컴파일로 만드는 연구 프로젝트. 본인 게임 필요."
+  },
+  "Midnight Club 2 PC decomp": {
+    "en": "Turns the 2003 PC racing game Midnight Club 2 into matching C++ source that rebuilds the original executable. Bring your own copy.",
+    "zh-CN": "把 2003 年 PC 赛车游戏《午夜俱乐部 2》反编译成能逐字节匹配原版的 C++ 源码。需要自备游戏。",
+    "zh-TW": "把 2003 年 PC 賽車遊戲《午夜俱樂部 2》反編譯成能逐位元組匹配原版的 C++ 原始碼。需要自備遊戲。",
+    "ja": "2003年のPCレーシングゲーム『Midnight Club 2』を、元の実行ファイルとバイト単位で一致するC++ソースに復元。自分のコピーが必要。",
+    "ko": "2003년 PC 레이싱 게임 미드나잇 클럽 2를 원본 실행 파일과 바이트 단위로 일치하는 C++ 소스로 복원. 자신의 게임 필요."
+  },
+  "MLB Power Pros 2008 decomp": {
+    "en": "Complete matching decompilation of the Nintendo Wii baseball game MLB Power Pros 2008. Every function rebuilt in C. Needs your own disc.",
+    "zh-CN": "把任天堂 Wii 棒球游戏《MLB Power Pros 2008》完整反编译成能匹配原版的 C 源码。需要自备光盘。",
+    "zh-TW": "把任天堂 Wii 棒球遊戲《MLB Power Pros 2008》完整反編譯成能匹配原版的 C 原始碼。需要自備光碟。",
+    "ja": "Wii の野球ゲーム『MLB Power Pros 2008』を完全にマッチする C ソースに復元。自分のディスクが必要。",
+    "ko": "닌텐도 Wii 야구 게임 MLB Power Pros 2008을 원본과 일치하는 C 소스로 완전 복원. 자신의 디스크 필요."
+  },
+  "Hexplore decomp": {
+    "en": "Clean-room byte-exact decompilation of the 1998 PC action-RPG Hexplore into matching source.",
+    "zh-CN": "把 1998 年 PC 动作 RPG《Hexplore》以洁净室方式反编译成能逐字节匹配的源码。",
+    "zh-TW": "把 1998 年 PC 動作 RPG《Hexplore》以潔淨室方式反編譯成能逐位元組匹配的原始碼。",
+    "ja": "1998年のPCアクションRPG『Hexplore』をクリーンルームでバイト単位一致のソースに復元。",
+    "ko": "1998년 PC 액션 RPG Hexplore를 클린룸 방식으로 바이트 단위 일치하는 소스로 복원."
+  },
+  "Armored Core 2 decomp": {
+    "en": "Byte-matching C decompilation of the PlayStation 2 mecha game Armored Core 2 (USA version).",
+    "zh-CN": "把 PlayStation 2 机甲游戏《装甲核心 2》（美版）反编译成能匹配原版的 C 源码。",
+    "zh-TW": "把 PlayStation 2 機甲遊戲《裝甲核心 2》（美版）反編譯成能匹配原版的 C 原始碼。",
+    "ja": "PlayStation 2 のメカゲーム『アーマード・コア 2』（北米版）をバイト単位で一致する C ソースに復元。",
+    "ko": "PlayStation 2 메카 게임 아머드 코어 2 (북미판)를 바이트 단위로 일치하는 C 소스로 복원."
+  },
+  "Beavis and Butt-Head: Virtual Stupidity decomp": {
+    "en": "Matching decompilation of the PlayStation 1 adventure game Beavis and Butt-Head: Virtual Stupidity.",
+    "zh-CN": "把 PlayStation 1 冒险游戏《Beavis and Butt-Head: Virtual Stupidity》反编译成能匹配原版的源码。",
+    "zh-TW": "把 PlayStation 1 冒險遊戲《Beavis and Butt-Head: Virtual Stupidity》反編譯成能匹配原版的原始碼。",
+    "ja": "PlayStation 1 のアドベンチャーゲーム『Beavis and Butt-Head: Virtual Stupidity』をマッチするソースに復元。",
+    "ko": "PlayStation 1 어드벤처 게임 Beavis and Butt-Head: Virtual Stupidity를 원본과 일치하는 소스로 복원."
+  },
+  "Kingdom Hearts Recomp": {
+    "en": "Turns Kingdom Hearts (PlayStation 2) into a native Windows program via static recompilation. WIP that plays to the first save point. Bring your own disc.",
+    "zh-CN": "通过静态重编译把 PlayStation 2 游戏《王国之心》变成能直接在 Windows 上跑的原生程序。目前能玩到第一个存档点。需要自备光盘。",
+    "zh-TW": "透過靜態重編譯把 PlayStation 2 遊戲《王國之心》變成能直接在 Windows 上跑的原生程式。目前能玩到第一個存檔點。需要自備光碟。",
+    "ja": "PlayStation 2 の『キングダム ハーツ』を静的再コンパイルでネイティブ Windows プログラムに。最初のセーブポイントまで動作。自分のディスクが必要。",
+    "ko": "정적 재컴파일로 PlayStation 2 게임 킹덤 하츠를 네이티브 Windows 프로그램으로 변환. 첫 저장 지점까지 플레이 가능. 자신의 디스크 필요."
+  },
+  "Tales of Hearts Recomp": {
+    "en": "Static recompilation of the Nintendo DS RPG Tales of Hearts into a native PC program. Bring your own dump.",
+    "zh-CN": "把任天堂 DS RPG《心灵传说》通过静态重编译变成能直接在 PC 上跑的原生程序。需要自备 ROM。",
+    "zh-TW": "把任天堂 DS RPG《心靈傳說》透過靜態重編譯變成能直接在 PC 上跑的原生程式。需要自備 ROM。",
+    "ja": "ニンテンドーDSのRPG『テイルズ オブ ハーツ』を静的再コンパイルでネイティブPCプログラムに。自分のダンプが必要。",
+    "ko": "정적 재컴파일로 닌텐도 DS RPG 테일즈 오브 하츠를 네이티브 PC 프로그램으로 변환. 자신의 덤프 필요."
+  },
+  "Afrika PS3 Recompiled": {
+    "en": "Unofficial native Windows port of the PlayStation 3 photo-safari game Afrika, made by static recompilation. Bring your own copy.",
+    "zh-CN": "通过静态重编译把 PlayStation 3 摄影狩猎游戏《Afrika》变成能直接在 Windows 上跑的非官方原生程序。需要自备游戏。",
+    "zh-TW": "透過靜態重編譯把 PlayStation 3 攝影狩獵遊戲《Afrika》變成能直接在 Windows 上跑的非官方原生程式。需要自備遊戲。",
+    "ja": "PlayStation 3 のフォトサファリゲーム『Afrika』を静的再コンパイルで非公式ネイティブ Windows ポートに。自分のコピーが必要。",
+    "ko": "정적 재컴파일로 PlayStation 3 사진 사파리 게임 Afrika를 비공식 네이티브 Windows 포트로 변환. 자신의 게임 필요."
   }
 }
