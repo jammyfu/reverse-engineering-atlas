@@ -7215,5 +7215,54 @@
     "zh-TW": "透過靜態重編譯把 PlayStation 3 攝影狩獵遊戲《Afrika》變成能直接在 Windows 上跑的非官方原生程式。需要自備遊戲。",
     "ja": "PlayStation 3 のフォトサファリゲーム『Afrika』を静的再コンパイルで非公式ネイティブ Windows ポートに。自分のコピーが必要。",
     "ko": "정적 재컴파일로 PlayStation 3 사진 사파리 게임 Afrika를 비공식 네이티브 Windows 포트로 변환. 자신의 게임 필요."
+  },
+  "TechLovin/zelda-four-swords-decomp": {
+    "en": "Matching decompilation of Nintendo's Zelda: Four Swords for GameCube — rebuilds the original main.dol byte-for-byte from your own copy",
+    "zh-CN": "任天堂《塞尔达传说：四支剑》GameCube 版的匹配反编译，用你自己的游戏光盘把 main.dol 逐字节还原",
+    "zh-TW": "任天堂《薩爾達傳說：四支劍》GameCube 版的匹配反編譯，用你自己的遊戲光碟把 main.dol 逐位元組還原",
+    "ja": "任天堂の『ゼルダの伝説 4つの剣』GameCube版のマッチング逆コンパイル。自分のディスクから main.dol をバイト単位で復元",
+    "ko": "닌텐도 『젤다의 전설: 네 개의 검』 GameCube 버전 매칭 디컴파일. 본인 게임 디스크로 main.dol을 바이트 단위로 복원"
+  },
+  "nerooo190/metal-storm-recomp": {
+    "en": "Unofficial enhanced Android port of the NES game Metal Storm, made by static 6502-to-C recompilation with true widescreen and up to 4K",
+    "zh-CN": "NES 游戏《金属风暴》的非官方增强安卓移植，通过静态 6502 到 C 重编译实现，支持真宽屏和最高 4K",
+    "zh-TW": "NES 遊戲《金屬風暴》的非官方增強安卓移植，通過靜態 6502 到 C 重編譯實現，支援真寬屏和最高 4K",
+    "ja": "NES ゲーム『メタルストーム』の非公式強化 Android 移植。静的 6502→C 再コンパイルで、真のワイドスクリーンと最大 4K に対応",
+    "ko": "NES 게임 『메탈 스톰』의 비공식 강화 안드로이드 포트. 정적 6502→C 리컴파일로 진정한 와이드스크린과 최대 4K 지원"
+  },
+  "Furion-93/lamorn-archive": {
+    "en": "Unofficial decompilation and native PC port of Metroid Prime 4: Beyond for Windows and Linux — 4K, high FPS, ultrawide, mouse & keyboard from your own Switch dump",
+    "zh-CN": "《密特罗德 Prime 4：超越》的非官方反编译与原生 PC 移植（Windows/Linux），支持 4K、高帧率、超宽屏和键鼠，需自备 Switch 转储",
+    "zh-TW": "《密特羅德 Prime 4：超越》的非官方反編譯與原生 PC 移植（Windows/Linux），支援 4K、高幀率、超寬屏和鍵鼠，需自備 Switch 轉儲",
+    "ja": "『メトロイドプライム4 ビヨンド』の非公式逆コンパイルとネイティブ PC 移植（Windows/Linux）。4K・高フレームレート・ウルトラワイド・キーボード＆マウス対応。自分の Switch ダンプが必要",
+    "ko": "『메트로이드 프라임 4: 비욘드』의 비공식 디컴파일 및 네이티브 PC 포트(Windows/Linux). 4K, 고프레임, 울트라와이드, 마우스&키보드 지원. 본인 Switch 덤프 필요"
+  },
+  "forgoneops/blood-craft-anything": {
+    "en": "BloodCraft Anything: a clean-room reverse-engineering engine written in pure Blood with 104+ MCP and CLI tools to inspect binaries, packages, firmware or games and rebuild them natively",
+    "zh-CN": "BloodCraft Anything：用纯 Blood 语言写的洁净室逆向工程引擎，带 104+ 个 MCP 和命令行工具，能查看二进制、包、固件或游戏怎么工作，然后原生重写",
+    "zh-TW": "BloodCraft Anything：用純 Blood 語言寫的潔淨室逆向工程引擎，帶 104+ 個 MCP 和命令列工具，能查看二進位、套件、韌體或遊戲怎麼工作，然後原生重寫",
+    "ja": "BloodCraft Anything：純粋な Blood 言語で書かれたクリーンルーム逆工学エンジン。104 以上の MCP と CLI ツールでバイナリ・パッケージ・ファームウェア・ゲームを調べ、ネイティブに再構築",
+    "ko": "BloodCraft Anything: 순수 Blood 언어로 작성된 클린룸 리버스 엔지니어링 엔진. 104개 이상의 MCP 및 CLI 도구로 바이너리, 패키지, 펌웨어 또는 게임을 검사하고 네이티브로 재구축"
+  },
+  "jeremybris/Mercenaries2-PS3-Recompiled": {
+    "en": "Unofficial native Windows port of Mercenaries 2: World in Flames (PlayStation 3) by static recompilation, with split-screen and online co-op. Bring your own copy",
+    "zh-CN": "《雇佣兵2：战火世界》PlayStation 3 版的非官方原生 Windows 移植，通过静态重编译实现，支持分屏和在线合作。需自备游戏",
+    "zh-TW": "《傭兵2：戰火世界》PlayStation 3 版的非官方原生 Windows 移植，通過靜態重編譯實現，支援分屏和線上合作。需自備遊戲",
+    "ja": "『マーセナリーズ2 ワールド イン フレームス』PlayStation 3 版の非公式ネイティブ Windows 移植。静的再コンパイルで、スプリットスクリーンとオンライン協力に対応。自分のコピーが必要",
+    "ko": "『머서너리즈 2: 월드 인 플레임스』 PlayStation 3 버전의 비공식 네이티브 Windows 포트. 정적 리컴파일로 분할 화면과 온라인 협동 지원. 본인 게임 필요"
+  },
+  "isneoz1/opsis": {
+    "en": "Opsis: open reverse-engineering platform for humans and AI agents — MCP server, CLI and web UI with embedded Ghidra decompiler and support for Rust, .NET, Java/Android and more, no Java or Python needed",
+    "zh-CN": "Opsis：给人和 AI 代理用的开源逆向工程平台。带 MCP 服务器、命令行和网页界面，内嵌 Ghidra 反编译器，支持 Rust、.NET、Java/Android 等，不需要装 Java 或 Python",
+    "zh-TW": "Opsis：給人和 AI 代理用的開源逆向工程平台。帶 MCP 伺服器、命令列和網頁介面，內嵌 Ghidra 反編譯器，支援 Rust、.NET、Java/Android 等，不需要裝 Java 或 Python",
+    "ja": "Opsis：人間と AI エージェントのためのオープン逆工学プラットフォーム。MCP サーバー・CLI・Web UI を備え、Ghidra デコンパイラを内蔵。Rust・.NET・Java/Android などに対応。Java や Python 不要",
+    "ko": "Opsis: 인간과 AI 에이전트를 위한 오픈 리버스 엔지니어링 플랫폼. MCP 서버, CLI, 웹 UI를 제공하며 내장 Ghidra 디컴파일러와 Rust, .NET, Java/Android 등 지원. Java나 Python 불필요"
+  },
+  "Ald3b4r4n/Etheria": {
+    "en": "Native Android and Windows reimplementation of the Warlords Battlecry III engine, written from scratch in C++20 and Vulkan with AMD FSR, touch controls and mods. Your own game data required",
+    "zh-CN": "《战神战争3》引擎的原生安卓和 Windows 重写，从零用 C++20 和 Vulkan 写成，支持 AMD FSR、触控和模组。需自备游戏数据",
+    "zh-TW": "《戰神戰爭3》引擎的原生安卓和 Windows 重寫，從零用 C++20 和 Vulkan 寫成，支援 AMD FSR、觸控和模組。需自備遊戲資料",
+    "ja": "『ウォーロード バトルクライ III』エンジンのネイティブ Android・Windows 再実装。C++20 と Vulkan で一から書き、AMD FSR・タッチ操作・モッドに対応。自分のゲームデータが必要",
+    "ko": "『워로드 배틀크라이 III』 엔진의 네이티브 안드로이드 및 Windows 재구현. C++20과 Vulkan으로 처음부터 작성, AMD FSR, 터치 컨트롤, 모드 지원. 본인 게임 데이터 필요"
   }
 }

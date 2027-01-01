@@ -8246,5 +8246,61 @@
     "https://github.com/jeremybris/Afrika-PS3-Recompiled",
     "No",
     "Unofficial native Windows port of Afrika (PlayStation 3) by static recompilation. Bring your own copy."
+  ],
+  [
+    "gc",
+    "decomp",
+    "TechLovin/zelda-four-swords-decomp",
+    "https://github.com/TechLovin/zelda-four-swords-decomp",
+    "No",
+    "Matching decompilation of The Legend of Zelda: Four Swords for GameCube. Started with decomp.wtf; builds main.dol byte-for-byte against your own copy."
+  ],
+  [
+    "nes",
+    "recomp",
+    "nerooo190/metal-storm-recomp",
+    "https://github.com/nerooo190/metal-storm-recomp",
+    "No",
+    "Unofficial enhanced Metal Storm (NES) port for Android via static 6502-to-C recompilation. True widescreen, up to 4K/120 Hz, shaders. Bring your own ROM."
+  ],
+  [
+    "switch",
+    "recomp",
+    "Furion-93/lamorn-archive",
+    "https://github.com/Furion-93/lamorn-archive",
+    "No",
+    "Metroid Prime 4: Beyond decompilation and native PC port for Windows and Linux. 4K, 120+ FPS, ultrawide, mouse & keyboard. Unofficial; your own dump required."
+  ],
+  [
+    "tooling",
+    "",
+    "forgoneops/blood-craft-anything",
+    "https://github.com/forgoneops/blood-craft-anything",
+    "No",
+    "BloodCraft Anything: clean-room reverse-engineering engine in pure Blood with 104+ MCP and CLI tools. See how binaries, packages, firmware or games work, then rebuild natively."
+  ],
+  [
+    "pc",
+    "recomp",
+    "jeremybris/Mercenaries2-PS3-Recompiled",
+    "https://github.com/jeremybris/Mercenaries2-PS3-Recompiled",
+    "No",
+    "Unofficial native Windows port of Mercenaries 2: World in Flames (PlayStation 3) by static recompilation. Split-screen and online co-op. Bring your own copy."
+  ],
+  [
+    "tooling",
+    "",
+    "isneoz1/opsis",
+    "https://github.com/isneoz1/opsis",
+    "No",
+    "Opsis: open reverse-engineering platform for humans and AI agents. MCP server, CLI and web UI with embedded Ghidra decompiler (235 processors), Rust decompiler, .NET, Java/Android and more. No Java or Python required."
+  ],
+  [
+    "pc",
+    "remake",
+    "Ald3b4r4n/Etheria",
+    "https://github.com/Ald3b4r4n/Etheria",
+    "No",
+    "Native Android and Windows reimplementation of the Warlords Battlecry III engine, written from scratch in C++20 and Vulkan. AMD FSR, touch controls, mods. Your own game data required."
   ]
 ]
