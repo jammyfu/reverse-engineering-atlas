@@ -8302,5 +8302,53 @@
     "https://github.com/Ald3b4r4n/Etheria",
     "No",
     "Native Android and Windows reimplementation of the Warlords Battlecry III engine, written from scratch in C++20 and Vulkan. AMD FSR, touch controls, mods. Your own game data required."
+  ],
+  [
+    "pc",
+    "recomp",
+    "zhangmu34/RR7Recomp",
+    "https://github.com/zhangmu34/RR7Recomp",
+    "No",
+    "Unofficial Windows x64 static recompilation of Ridge Racer 7 (PS3). Vulkan and Direct3D 12 backends. Bring your own disc."
+  ],
+  [
+    "pc",
+    "recomp",
+    "PabloVSouza/typex2-recomp",
+    "https://github.com/PabloVSouza/typex2-recomp",
+    "No",
+    "Static recompilation of Taito Type X/X2 arcade games to native Android, macOS and more. Bring your own games."
+  ],
+  [
+    "saturn",
+    "recomp",
+    "goodshepherd23/Baroque-SaturnRecomp",
+    "https://github.com/goodshepherd23/Baroque-SaturnRecomp",
+    "No",
+    "Native Windows port of Baroque (Sega Saturn, 1998) via SaturnRecomp runtime. Bring your own disc and BIOS."
+  ],
+  [
+    "app",
+    "decomp",
+    "OpenGangstar/grio-decomp",
+    "https://github.com/OpenGangstar/grio-decomp",
+    "No",
+    "Matching decompilation of the Android native library of Gangstar Rio: City of Saints (Gameloft)."
+  ],
+  [
+    "app",
+    "decomp",
+    "Naxeron/snakes-decomp",
+    "https://github.com/Naxeron/snakes-decomp",
+    "No",
+    "Clean-room C decompilation and HD OpenGL port of Snakes (Nokia N-Gage). Bring your own copy."
+  ],
+  [
+    "pc",
+    "recomp",
+    "mathewdouglas/Project-Tourline-5",
+    "https://github.com/mathewdouglas/Project-Tourline-5",
+    "No",
+    "Unofficial playable PC port of Gran Turismo 5 (PS3) by static recompilation, with DLSS/FSR and hardware ray tracing. Bring your own disc."
   ]
 ]

@@ -7264,5 +7264,47 @@
     "zh-TW": "《戰神戰爭3》引擎的原生安卓和 Windows 重寫，從零用 C++20 和 Vulkan 寫成，支援 AMD FSR、觸控和模組。需自備遊戲資料",
     "ja": "『ウォーロード バトルクライ III』エンジンのネイティブ Android・Windows 再実装。C++20 と Vulkan で一から書き、AMD FSR・タッチ操作・モッドに対応。自分のゲームデータが必要",
     "ko": "『워로드 배틀크라이 III』 엔진의 네이티브 안드로이드 및 Windows 재구현. C++20과 Vulkan으로 처음부터 작성, AMD FSR, 터치 컨트롤, 모드 지원. 본인 게임 데이터 필요"
+  },
+  "zhangmu34/RR7Recomp": {
+    "en": "Unofficial PC port of the PS3 racing game Ridge Racer 7, running natively with Vulkan or Direct3D 12. You need your own game disc.",
+    "zh-CN": "把 PS3 上的赛车游戏《山脊赛车7》做成了能在 Windows 上原生跑的版本，支持 Vulkan 和 Direct3D 12。需要你自己准备游戏光盘。",
+    "zh-TW": "把 PS3 上的賽車遊戲《山脊賽車7》做成了能在 Windows 上原生跑的版本，支援 Vulkan 和 Direct3D 12。需要你自己準備遊戲光碟。",
+    "ja": "PS3のレースゲーム『リッジレーサー7』をWindows上でネイティブ動作させる非公式移植。VulkanまたはDirect3D 12対応。自分のゲームディスクが必要です。",
+    "ko": "PS3 레이싱 게임 리지 레이서 7을 Windows에서 네이티브로 실행하는 비공식 포트. Vulkan 또는 Direct3D 12 지원. 자신의 게임 디스크가 필요합니다."
+  },
+  "PabloVSouza/typex2-recomp": {
+    "en": "Turns Taito Type X and Type X2 arcade games into native apps that run on Android tablets, Macs and more, without an emulator. Bring your own game dumps.",
+    "zh-CN": "把泰东 Type X / Type X2 街机游戏重编译成能在安卓平板、Mac 等设备上原生运行的程序，不需要模拟器。需要自备游戏文件。",
+    "zh-TW": "把泰東 Type X / Type X2 街機遊戲重編譯成能在安卓平板、Mac 等裝置上原生運行的程式，不需要模擬器。需要自備遊戲檔案。",
+    "ja": "タイトーのType X / Type X2アーケードゲームを、エミュレータなしでAndroidタブレットやMacなどでネイティブ動作するアプリに変換します。自分のゲームデータが必要です。",
+    "ko": "타이토 Type X / Type X2 아케이드 게임을 에뮬레이터 없이 안드로이드 태블릿, Mac 등에서 네이티브로 실행하는 앱으로 만듭니다. 자신의 게임 덤프가 필요합니다."
+  },
+  "goodshepherd23/Baroque-SaturnRecomp": {
+    "en": "Play the 1998 Sega Saturn dungeon crawler Baroque natively on Windows using a Saturn runtime. Requires your own disc and BIOS.",
+    "zh-CN": "让你在 Windows 上原生玩 1998 年世嘉土星地下城游戏《巴洛克》。需要自备游戏光盘和 BIOS。",
+    "zh-TW": "讓你在 Windows 上原生玩 1998 年世嘉土星地下城遊戲《巴洛克》。需要自備遊戲光碟和 BIOS。",
+    "ja": "1998年のセガサターンダンジョンゲーム『バロック』をWindows上でネイティブに遊べるようにしたもの。自分のディスクとBIOSが必要です。",
+    "ko": "1998년 세가 새턴 던전 게임 바로크를 Windows에서 네이티브로 플레이할 수 있게 해줍니다. 자신의 디스크와 BIOS가 필요합니다."
+  },
+  "OpenGangstar/grio-decomp": {
+    "en": "Matching decompilation of the Android game Gangstar Rio: City of Saints, turning its closed native library back into readable C/C++ source that can be verified against the original binary.",
+    "zh-CN": "对安卓游戏《Gangstar Rio: City of Saints》的原生库进行匹配反编译，把它变回可以和原二进制逐字节对比的可读 C/C++ 源码。",
+    "zh-TW": "對安卓遊戲《Gangstar Rio: City of Saints》的原生函式庫進行匹配反編譯，把它變回可以和原二進位逐位元組比對的可讀 C/C++ 原始碼。",
+    "ja": "Androidゲーム『Gangstar Rio: City of Saints』のネイティブライブラリをマッチング逆コンパイルし、元のバイナリとバイト単位で照合できる読みやすいC/C++ソースに戻すプロジェクト。",
+    "ko": "안드로이드 게임 Gangstar Rio: City of Saints의 네이티브 라이브러리를 매칭 디컴파일하여 원본 바이너리와 바이트 단위로 검증 가능한 읽기 쉬운 C/C++ 소스코드로 되돌리는 프로젝트."
+  },
+  "Naxeron/snakes-decomp": {
+    "en": "Clean-room decompilation of the old Nokia N-Gage game Snakes, plus a modern HD OpenGL port you can play on PC and Android with your own game files.",
+    "zh-CN": "对老款诺基亚 N-Gage 游戏《Snakes》做的干净室反编译，并附带一个能在电脑和安卓上玩的高清 OpenGL 移植版。需要自备游戏文件。",
+    "zh-TW": "對老款諾基亞 N-Gage 遊戲《Snakes》做的乾淨室反編譯，並附帶一個能在電腦和安卓上玩的高清 OpenGL 移植版。需要自備遊戲檔案。",
+    "ja": "古いNokia N-Gageゲーム『Snakes』のクリーンルーム逆コンパイルと、PCやAndroidで自分のゲームファイルを使って遊べるHD OpenGL移植。",
+    "ko": "오래된 노키아 N-Gage 게임 Snakes의 클린룸 디컴파일과, 자신의 게임 파일로 PC와 안드로이드에서 플레이할 수 있는 HD OpenGL 포트."
+  },
+  "mathewdouglas/Project-Tourline-5": {
+    "en": "Unofficial native PC port of the PS3 racing game Gran Turismo 5, with 60 FPS, DLSS/FSR and experimental hardware ray tracing. Bring your own disc.",
+    "zh-CN": "把 PS3 赛车游戏《GT赛车5》做成能在电脑上原生跑的版本，支持 60 帧、DLSS/FSR 和实验性硬件光追。需要自备光盘。",
+    "zh-TW": "把 PS3 賽車遊戲《GT賽車5》做成能在電腦上原生跑的版本，支援 60 幀、DLSS/FSR 和實驗性硬體光追。需要自備光碟。",
+    "ja": "PS3のレースゲーム『グランツーリスモ5』の非公式ネイティブPC移植。60FPS、DLSS/FSR、実験的なハードウェレイトレーシング対応。自分のディスクが必要です。",
+    "ko": "PS3 레이싱 게임 그란 투리스모 5의 비공식 네이티브 PC 포트. 60FPS, DLSS/FSR, 실험적 하드웨어 레이 트레이싱 지원. 자신의 디스크가 필요합니다."
   }
 }
